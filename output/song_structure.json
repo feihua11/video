@@ -1,0 +1,90 @@
+{
+  "duration": 320.4,
+  "interpretation": "按重复歌词、乐段回归与人声进出划分；起止为剪辑用音乐结构估计。",
+  "sections": [
+    {
+      "name": "前奏",
+      "start": 0,
+      "boundary_basis": "音频开始",
+      "boundary_uncertain": false,
+      "end": 31.18
+    },
+    {
+      "name": "主歌一",
+      "start": 31.18,
+      "boundary_basis": "歌词第1句起唱",
+      "boundary_uncertain": false,
+      "end": 61.12
+    },
+    {
+      "name": "预副歌一",
+      "start": 61.12,
+      "boundary_basis": "歌词第8句起唱",
+      "boundary_uncertain": false,
+      "end": 77.12
+    },
+    {
+      "name": "副歌一",
+      "start": 77.12,
+      "boundary_basis": "歌词第13句起唱",
+      "boundary_uncertain": false,
+      "end": 120.15
+    },
+    {
+      "name": "间奏",
+      "start": 120.15,
+      "boundary_basis": "歌词第28句收尾",
+      "boundary_uncertain": true,
+      "end": 135.62
+    },
+    {
+      "name": "主歌二",
+      "start": 135.62,
+      "boundary_basis": "歌词第29句起唱",
+      "boundary_uncertain": false,
+      "end": 149.71
+    },
+    {
+      "name": "预副歌二",
+      "start": 149.71,
+      "boundary_basis": "歌词第32句起唱",
+      "boundary_uncertain": true,
+      "end": 165.6
+    },
+    {
+      "name": "副歌二",
+      "start": 165.6,
+      "boundary_basis": "歌词第37句起唱",
+      "boundary_uncertain": false,
+      "end": 210.19
+    },
+    {
+      "name": "桥段",
+      "start": 210.19,
+      "boundary_basis": "歌词第53句起唱",
+      "boundary_uncertain": false,
+      "end": 232.44
+    },
+    {
+      "name": "预副歌再现",
+      "start": 232.44,
+      "boundary_basis": "歌词第63句起唱",
+      "boundary_uncertain": true,
+      "end": 248.48
+    },
+    {
+      "name": "最终副歌",
+      "start": 248.48,
+      "boundary_basis": "歌词第68句起唱",
+      "boundary_uncertain": false,
+      "end": 292.17
+    },
+    {
+      "name": "尾奏",
+      "start": 292.17,
+      "boundary_basis": "歌词第83句收尾",
+      "boundary_uncertain": true,
+      "end": 320.4
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "file": "song.mp3",
+  "sha256": "6c15f19912205aaba03049b088a12c10b78bfed159722259f66843db65daff7b",
+  "title": "我不难过",
+  "artist": "孙燕姿",
+  "format": "MP3",
+  "bitrate_bps": 320000,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "decoded_samples_per_channel": 14129640,
+  "duration_seconds": 320.4,
+  "container_duration_seconds": 320.444082,
+  "duration_basis": "解码后可播放的 PCM，排除 MP3 编码延迟及尾填充。",
+  "bpm": 127.95,
+  "half_time_bpm": 63.97,
+  "bpm_method": "22.05 kHz 单声道、220 采样跳距，五频带谱通量正差分，30 至 290 秒起音包络自相关。两个强峰对应宽拍及其二倍细分。",
+  "tempo_candidates_bpm_and_correlation": [
+    [
+      63.97,
+      0.601
+    ],
+    [
+      127.95,
+      0.568
+    ],
+    [
+      42.65,
+      0.539
+    ],
+    [
+      85.91,
+      0.404
+    ],
+    [
+      51.4,
+      0.39
+    ]
+  ],
+  "validated_full_decode": true
+}
