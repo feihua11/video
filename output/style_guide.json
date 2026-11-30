@@ -1,0 +1,95 @@
+{
+  "version": "1.0",
+  "project": "我不难过 · 把信交给河流",
+  "source_files": {
+    "audio_analysis": "audio_analysis.json",
+    "song_structure": "song_structure.json",
+    "character_profile": "characters/character_profile.json"
+  },
+  "duration_seconds": 320.4,
+  "art_direction": {
+    "keywords": [
+      "日系二维动画",
+      "电影式留白",
+      "细致写实空间",
+      "水彩纸纹",
+      "柔和赛璐珞上色",
+      "低饱和冷暖过渡"
+    ],
+    "setting": "雨夜河城。旧公寓门廊、湿石巷、河岸和晨雾形成同一个可步行的街区。",
+    "mood": "从等一句答复时的克制，经雨中失落，到留在晨光里的释然。"
+  },
+  "palette": {
+    "character_rule": "角色固有色来自中性光设定图。各段只叠加场景色温、环境反光与湿度变化。",
+    "night": {
+      "deep_indigo": "#233044",
+      "slate_rain": "#637181",
+      "wet_stone": "#526268",
+      "muted_teal": "#57777C"
+    },
+    "warm_practical": {
+      "window_amber": "#C49A66",
+      "interior_linen": "#C9B498"
+    },
+    "dawn": {
+      "mist_gray": "#B7C2C3",
+      "pale_peach": "#DBAE96",
+      "soft_cream": "#E9D2AD"
+    },
+    "identity_accent": {
+      "brick_red_scarf": "#854C42",
+      "indigo_raincoat": "#303C50"
+    },
+    "application": "以灰蓝铺环境，用砖红识别林，以门灯反射和晨光提供小面积暖色。副歌提高局部明暗与冷暖差，尾奏抬高中间调并收低对比。"
+  },
+  "lighting": {
+    "primary": "阴雨漫射天光与有明确来源的门灯、台灯或窗光。按空间位置给人物和环境同方向投光。",
+    "shadow": "阴影落在同一冷色环境里，保留肤色层次和线稿可读性。阴影交界保持柔和，接触边缘可以稍硬。",
+    "weather": "湿地反射指向对应的灯位，颗粒与远景雨丝随距离变细。雨后用轻薄晨雾拉开层次。",
+    "continuity": "相邻机位记录光源方向、主辅光比例与湿润程度。跨到暖色处沿动作或反射交接。"
+  },
+  "background": {
+    "rendering": "同质铅笔轮廓与轻薄水彩纸纹。近景表现石板接缝、门漆磨损、玻璃挂雨。远处降低细节频率和对比。",
+    "composition": "用门框、窗沿、屋檐和栏杆提供前中后层次，保留人物的明暗轮廓，湿地拉开纵深。",
+    "anchors": [
+      "木门上的黄铜门件",
+      "深灰石板",
+      "细杆路灯",
+      "低矮河栏",
+      "雨夜暖窗"
+    ],
+    "character_integration": "统一透视、环境反光、纸纹粗细和脚下接触阴影。人物边线比同景深的背景轮廓清晰一档。"
+  },
+  "camera": {
+    "frame": "16:9，电影构图。用视线留白、门框近景和水面纵深组织画面。",
+    "verse": "平视固定中景或轻推近。延长视线停留，用遮挡显露关系。",
+    "chorus": "增加近景和跟移，用脚步、手指与水面承担情绪变化。落在歌词完成和乐句转折处。",
+    "bridge": "收近手和纸船，适度减慢移动，表现犹豫到松开的动作。",
+    "outro": "放宽视野，稳定远景，让河面和晨雾延续呼吸感。"
+  },
+  "character_rendering": {
+    "line": "细铅笔感线条。外轮廓用深靛灰，受光边更淡，五官和衣褶线更细，转折处短线收笔。",
+    "color": "平涂固有色，覆盖一层浅色块阴影与一层最深接触阴影。面部与天气反光处用小幅柔过渡。",
+    "texture": "纸纹轻而均匀，人物布料、墙面和地面使用相近颗粒尺度。五官保留干净形状。",
+    "identity_check": [
+      "同视角对比发型轮廓与下颌形状",
+      "检查左太阳穴发夹和左眼外侧下方的小痣",
+      "核对围巾、雨衣结构、扣件和鞋型",
+      "按七头身目标核对成年体态",
+      "确认人物与环境的投光和透视一致"
+    ]
+  },
+  "generation_reference": {
+    "character_sheet": "characters/character_sheet_main.png",
+    "expressions_sheet": "characters/expressions_sheet.png",
+    "prompt_core": "林，二十多岁东亚女性，蓝黑偏分齐下颌短发，左太阳穴单枚黄铜发夹，琥珀棕杏眼，左眼外侧下方一枚小痣，深靛蓝带帽三扣雨衣，砖红流苏围巾，米白衬衣，炭灰宽裤，黑皮短靴。日系二维动画，细铅笔线，水彩纸纹，柔和赛璐珞色块，低饱和光色，写实空间。以角色三视图校核面部、服装和比例。",
+    "per_shot_fields": [
+      "视角",
+      "表情",
+      "姿态",
+      "空间与光线来源",
+      "色温",
+      "天气及湿度"
+    ]
+  }
+}
