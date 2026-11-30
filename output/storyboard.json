@@ -1,0 +1,5179 @@
+{
+  "title": "我不难过",
+  "storyTitle": "把信交给河流",
+  "artist": "孙燕姿",
+  "sourceAudio": "song.mp3",
+  "fps": 30,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "audio": {
+    "duration": 320.4,
+    "containerDuration": 320.444082,
+    "decodedSamples": 14129640,
+    "sampleRate": 44100,
+    "channels": 2,
+    "bpm": 127.95,
+    "halfTimeBpm": 63.97,
+    "method": "分频谱通量自相关和瞬态峰值。较疏的拍感约 64 BPM，卡点可用约 128 BPM 的双倍网格。主歌和前奏的低能量片段使用局部峰值。"
+  },
+  "story": "雨夜，林带着信来到任的门口。门内的暖光和另一个人的身影让她明白这段关系已经结束。她沿河离开，透过空茶杯、两人旧日的身影与被雨打散的倒影，承认自己也曾缺席。她把未送出的信折成纸船，最终松开手。清晨，她自己走过桥，纸船驶向下游。",
+  "characters": [
+    {
+      "name": "林",
+      "design": "深蓝短发、琥珀棕眼、左侧黄铜发卡、靛蓝雨衣、砖红围巾、黑靴。",
+      "role": "带信来的女主角，主动放下关系。"
+    },
+    {
+      "name": "任",
+      "design": "深棕自然卷、赭色针织开衫、白衬衫。",
+      "role": "林的前任。"
+    },
+    {
+      "name": "窗内身影",
+      "design": "雾玻璃后的浅灰紫色剪影。",
+      "role": "任的新伴侣，以远景出现。"
+    }
+  ],
+  "sections": [
+    {
+      "start": 0,
+      "end": 30,
+      "name": "前奏",
+      "tempoCandidates": [
+        [
+          62.0,
+          0.45
+        ],
+        [
+          127.95,
+          0.264
+        ],
+        [
+          49.7,
+          0.208
+        ],
+        [
+          83.52,
+          0.198
+        ],
+        [
+          52.29,
+          0.185
+        ],
+        [
+          78.1,
+          0.18
+        ]
+      ],
+      "rmsDb": -28.6,
+      "lowEnergy": 8.08,
+      "mood": "几乎无声的开始，逐渐显露键盘与脉冲"
+    },
+    {
+      "start": 30,
+      "end": 58.255,
+      "name": "主歌一",
+      "tempoCandidates": [
+        [
+          63.3,
+          0.205
+        ],
+        [
+          69.12,
+          0.121
+        ],
+        [
+          130.73,
+          0.118
+        ],
+        [
+          78.1,
+          0.078
+        ],
+        [
+          85.91,
+          0.065
+        ],
+        [
+          57.27,
+          0.064
+        ]
+      ],
+      "rmsDb": -21.9,
+      "lowEnergy": 17.56,
+      "mood": "伴奏稀疏，人声近而克制"
+    },
+    {
+      "start": 58.255,
+      "end": 75.821,
+      "name": "预副歌一",
+      "tempoCandidates": [
+        [
+          63.97,
+          0.274
+        ],
+        [
+          127.95,
+          0.225
+        ],
+        [
+          42.65,
+          0.073
+        ],
+        [
+          93.96,
+          0.042
+        ],
+        [
+          84.7,
+          0.022
+        ],
+        [
+          51.84,
+          0.005
+        ]
+      ],
+      "rmsDb": -13.1,
+      "lowEnergy": 1064.88,
+      "mood": "低频增强，情绪从陈述转向理解"
+    },
+    {
+      "start": 75.821,
+      "end": 122.53,
+      "name": "副歌一",
+      "tempoCandidates": [
+        [
+          63.97,
+          0.375
+        ],
+        [
+          125.28,
+          0.355
+        ],
+        [
+          42.35,
+          0.241
+        ],
+        [
+          50.96,
+          0.099
+        ],
+        [
+          85.91,
+          0.075
+        ],
+        [
+          182.23,
+          0.024
+        ]
+      ],
+      "rmsDb": -12.9,
+      "lowEnergy": 1052.63,
+      "mood": "声场扩大，勉强镇定逐步被打破"
+    },
+    {
+      "start": 122.53,
+      "end": 134.62,
+      "name": "间奏",
+      "tempoCandidates": [
+        [
+          127.95,
+          0.337
+        ],
+        [
+          63.3,
+          0.302
+        ],
+        [
+          42.35,
+          0.153
+        ],
+        [
+          84.7,
+          0.066
+        ],
+        [
+          50.96,
+          0.033
+        ],
+        [
+          58.96,
+          -0.035
+        ]
+      ],
+      "rmsDb": -20.0,
+      "lowEnergy": 141.34,
+      "mood": "人声退场，节奏与动作收小"
+    },
+    {
+      "start": 134.62,
+      "end": 149.143,
+      "name": "主歌二",
+      "tempoCandidates": [
+        [
+          63.97,
+          0.379
+        ],
+        [
+          127.95,
+          0.31
+        ],
+        [
+          42.65,
+          0.209
+        ],
+        [
+          85.91,
+          0.109
+        ],
+        [
+          51.4,
+          0.074
+        ],
+        [
+          77.1,
+          -0.043
+        ]
+      ],
+      "rmsDb": -15.5,
+      "lowEnergy": 387.68,
+      "mood": "旋律重返，逐步引入对往事的回看"
+    },
+    {
+      "start": 149.143,
+      "end": 164.548,
+      "name": "预副歌二",
+      "tempoCandidates": [
+        [
+          63.97,
+          0.431
+        ],
+        [
+          127.95,
+          0.3
+        ],
+        [
+          42.65,
+          0.228
+        ],
+        [
+          84.7,
+          0.097
+        ],
+        [
+          51.4,
+          0.034
+        ],
+        [
+          171.82,
+          -0.096
+        ]
+      ],
+      "rmsDb": -10.9,
+      "lowEnergy": 1666.19,
+      "mood": "低音与鼓点再次抬高，积累第二次爆发"
+    },
+    {
+      "start": 164.548,
+      "end": 209.34,
+      "name": "副歌二",
+      "tempoCandidates": [
+        [
+          63.97,
+          0.498
+        ],
+        [
+          127.95,
+          0.469
+        ],
+        [
+          42.65,
+          0.445
+        ],
+        [
+          50.96,
+          0.171
+        ],
+        [
+          85.91,
+          0.168
+        ]
+      ],
+      "rmsDb": -11.4,
+      "lowEnergy": 1392.88,
+      "mood": "重复动机加密，动作加速"
+    },
+    {
+      "start": 209.34,
+      "end": 232.897,
+      "name": "桥段",
+      "tempoCandidates": [
+        [
+          63.97,
+          0.503
+        ],
+        [
+          127.95,
+          0.501
+        ],
+        [
+          42.65,
+          0.478
+        ],
+        [
+          84.7,
+          0.346
+        ],
+        [
+          50.96,
+          0.281
+        ],
+        [
+          57.27,
+          -0.117
+        ]
+      ],
+      "rmsDb": -10.7,
+      "lowEnergy": 1712.1,
+      "mood": "句子紧密，情绪由痛感转向接纳"
+    },
+    {
+      "start": 232.897,
+      "end": 262.51,
+      "name": "最终副歌",
+      "tempoCandidates": [
+        [
+          63.97,
+          0.514
+        ],
+        [
+          42.65,
+          0.46
+        ],
+        [
+          127.95,
+          0.424
+        ],
+        [
+          85.91,
+          0.401
+        ],
+        [
+          51.4,
+          0.321
+        ],
+        [
+          167.05,
+          -0.157
+        ]
+      ],
+      "rmsDb": -11.0,
+      "lowEnergy": 1344.52,
+      "mood": "高潮回归，镜头从回望转为行动"
+    },
+    {
+      "start": 262.51,
+      "end": 292.94,
+      "name": "最终副歌变奏",
+      "tempoCandidates": [
+        [
+          127.95,
+          0.597
+        ],
+        [
+          63.97,
+          0.559
+        ],
+        [
+          42.65,
+          0.531
+        ],
+        [
+          51.4,
+          0.355
+        ],
+        [
+          85.91,
+          0.35
+        ]
+      ],
+      "rmsDb": -11.0,
+      "lowEnergy": 1337.16,
+      "mood": "乐句延续，释放纸船与朝阳完成抉择"
+    },
+    {
+      "start": 292.94,
+      "end": 320.4,
+      "name": "尾奏",
+      "tempoCandidates": [
+        [
+          62.64,
+          0.497
+        ],
+        [
+          125.28,
+          0.364
+        ],
+        [
+          82.38,
+          0.267
+        ],
+        [
+          49.7,
+          0.232
+        ],
+        [
+          53.22,
+          0.157
+        ],
+        [
+          46.26,
+          0.147
+        ]
+      ],
+      "rmsDb": -28.4,
+      "lowEnergy": 10.02,
+      "mood": "人声退出、低频和响度回落，保留环境动作"
+    }
+  ],
+  "shots": [
+    {
+      "id": "01",
+      "start": 0.0,
+      "plannedCut": 0.0,
+      "plate": "room",
+      "action": "letterDesk",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "灯亮着，林在窗前迟疑，桌上摆着原本要交给任的信。",
+      "end": 6.1,
+      "lyricCueIds": [],
+      "startFrame": 0,
+      "endFrameExclusive": 183
+    },
+    {
+      "id": "02",
+      "start": 6.1,
+      "plannedCut": 6.1,
+      "plate": "roomFace",
+      "action": "blinkRoom",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "林把信贴近胸口，望向背后的雨窗。",
+      "end": 13.14,
+      "lyricCueIds": [],
+      "startFrame": 183,
+      "endFrameExclusive": 394
+    },
+    {
+      "id": "03",
+      "start": 13.14,
+      "plannedCut": 13.14,
+      "plate": "alley",
+      "action": "walk",
+      "camera": "分层横移与跟拍",
+      "transition": "节奏切换",
+      "description": "第一轮重音把镜头带到街上，林沿河走向公寓。",
+      "end": 17.949,
+      "lyricCueIds": [],
+      "startFrame": 394,
+      "endFrameExclusive": 538
+    },
+    {
+      "id": "04",
+      "start": 17.949,
+      "plannedCut": 18.0,
+      "plate": "boots",
+      "action": "step",
+      "camera": "低位跟拍与贴水视差",
+      "transition": "形状匹配切换",
+      "description": "低机位跟随脚步，靴尖掠过积水和窗光。",
+      "end": 23.756,
+      "lyricCueIds": [],
+      "startFrame": 538,
+      "endFrameExclusive": 713,
+      "renderAssets": [
+        "scenes/pavement.jpg",
+        "characters/lin-boot-a.png",
+        "characters/lin-boot-b.png",
+        "characters/lin-boot-c.png",
+        "characters/lin-boot-d.png"
+      ]
+    },
+    {
+      "id": "05",
+      "start": 23.756,
+      "plannedCut": 23.756,
+      "plate": "hall",
+      "action": "approach",
+      "camera": "分层横移与跟拍",
+      "transition": "节奏切换",
+      "description": "林进入有雨棚的外廊，向暖光下的门走去。",
+      "end": 28.2,
+      "lyricCueIds": [],
+      "startFrame": 713,
+      "endFrameExclusive": 846
+    },
+    {
+      "id": "06",
+      "start": 28.2,
+      "plannedCut": 28.2,
+      "plate": "hall",
+      "action": "knock",
+      "camera": "克制推拉与局部视差",
+      "transition": "形状匹配切换",
+      "description": "她抬手停在门前，迟疑片刻才叩门。",
+      "end": 33.393,
+      "lyricCueIds": [
+        1
+      ],
+      "startFrame": 846,
+      "endFrameExclusive": 1002
+    },
+    {
+      "id": "07",
+      "start": 33.393,
+      "plannedCut": 33.393,
+      "plate": "doorTalk",
+      "action": "door",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "门开了，两人隔着门槛沉默。",
+      "end": 39.869,
+      "lyricCueIds": [
+        2,
+        3
+      ],
+      "startFrame": 1002,
+      "endFrameExclusive": 1196
+    },
+    {
+      "id": "08",
+      "start": 39.869,
+      "plannedCut": 39.957,
+      "plate": "envelope",
+      "action": "hesitate",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "折信的边缘被手指捏皱，她等待迟迟没有到来的回应。",
+      "end": 44.896,
+      "lyricCueIds": [
+        3,
+        4
+      ],
+      "startFrame": 1196,
+      "endFrameExclusive": 1347
+    },
+    {
+      "id": "09",
+      "start": 44.896,
+      "plannedCut": 44.896,
+      "plate": "window",
+      "action": "shadows",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "任终于开口，窗上浮出室内另一个人的身影。",
+      "end": 51.034,
+      "lyricCueIds": [
+        5
+      ],
+      "startFrame": 1347,
+      "endFrameExclusive": 1531
+    },
+    {
+      "id": "10",
+      "start": 51.034,
+      "plannedCut": 51.159,
+      "plate": "hands",
+      "action": "touch",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "门槛两侧的手短暂相握，指尖停在将松未松的位置。",
+      "end": 55.205,
+      "lyricCueIds": [
+        5,
+        6,
+        7
+      ],
+      "startFrame": 1531,
+      "endFrameExclusive": 1656
+    },
+    {
+      "id": "11",
+      "start": 55.205,
+      "plannedCut": 55.063,
+      "plate": "doorTalk",
+      "action": "turn",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "任移开视线，林收回没能递出的信。",
+      "end": 58.255,
+      "lyricCueIds": [
+        7
+      ],
+      "startFrame": 1656,
+      "endFrameExclusive": 1748
+    },
+    {
+      "id": "12",
+      "start": 58.255,
+      "plannedCut": 58.255,
+      "plate": "tea",
+      "action": "memory",
+      "camera": "克制推拉与局部视差",
+      "transition": "形状匹配切换",
+      "description": "在暖色回忆里，任把一杯茶推到对面。",
+      "end": 64.084,
+      "lyricCueIds": [
+        8,
+        9
+      ],
+      "startFrame": 1748,
+      "endFrameExclusive": 1923
+    },
+    {
+      "id": "13",
+      "start": 64.084,
+      "plannedCut": 64.2,
+      "plate": "teaRoom",
+      "action": "steam",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "雾气从第二杯茶散开，另一把椅子空着。",
+      "end": 69.203,
+      "lyricCueIds": [
+        9,
+        10
+      ],
+      "startFrame": 1923,
+      "endFrameExclusive": 2076
+    },
+    {
+      "id": "14",
+      "start": 69.203,
+      "plannedCut": 69.2,
+      "plate": "alley",
+      "action": "pastWalk",
+      "camera": "分层横移与跟拍",
+      "transition": "节奏切换",
+      "description": "回忆里林匆匆经过亮着灯的窗，没有看到等着她的人。",
+      "end": 75.821,
+      "lyricCueIds": [
+        10,
+        11,
+        12
+      ],
+      "startFrame": 2076,
+      "endFrameExclusive": 2275
+    },
+    {
+      "id": "15",
+      "start": 75.821,
+      "plannedCut": 75.821,
+      "plate": "doorTalk",
+      "action": "door",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "回到门口，任还想说话，林的肩已经转向街上。",
+      "end": 80.487,
+      "lyricCueIds": [
+        13,
+        14
+      ],
+      "startFrame": 2275,
+      "endFrameExclusive": 2415
+    },
+    {
+      "id": "16",
+      "start": 80.487,
+      "plannedCut": 80.518,
+      "plate": "tear",
+      "action": "blinkTear",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "她抬起眼睛，努力让脸上的表情平静。",
+      "end": 85.615,
+      "lyricCueIds": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "startFrame": 2415,
+      "endFrameExclusive": 2568
+    },
+    {
+      "id": "17",
+      "start": 85.615,
+      "plannedCut": 85.417,
+      "plate": "tear",
+      "action": "tear",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "一句自我安慰之后，泪水终于沿脸颊落下。",
+      "end": 89.636,
+      "lyricCueIds": [
+        18,
+        19
+      ],
+      "startFrame": 2568,
+      "endFrameExclusive": 2689
+    },
+    {
+      "id": "18",
+      "start": 89.636,
+      "plannedCut": 89.753,
+      "plate": "hall",
+      "action": "leave",
+      "camera": "分层横移与跟拍",
+      "transition": "节奏切换",
+      "description": "林从门口向暗处转身，向楼外走去。",
+      "end": 94.066,
+      "lyricCueIds": [
+        19,
+        20,
+        21
+      ],
+      "startFrame": 2689,
+      "endFrameExclusive": 2822
+    },
+    {
+      "id": "19",
+      "start": 94.066,
+      "plannedCut": 94.2,
+      "plate": "alleyFace",
+      "action": "wind",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "迎面的雨吹开围巾，她低头继续走。",
+      "end": 97.329,
+      "lyricCueIds": [
+        21
+      ],
+      "startFrame": 2822,
+      "endFrameExclusive": 2920
+    },
+    {
+      "id": "20",
+      "start": 97.329,
+      "plannedCut": 97.371,
+      "plate": "tea",
+      "action": "memory",
+      "camera": "克制推拉与局部视差",
+      "transition": "形状匹配切换",
+      "description": "街边橱窗映出曾经熟悉的两人同桌的情景。",
+      "end": 102.018,
+      "lyricCueIds": [
+        22,
+        23
+      ],
+      "startFrame": 2920,
+      "endFrameExclusive": 3061
+    },
+    {
+      "id": "21",
+      "start": 102.018,
+      "plannedCut": 102.0,
+      "plate": "alley",
+      "action": "walk",
+      "camera": "分层横移与跟拍",
+      "transition": "节奏切换",
+      "description": "灯影与人影一同在她身边后退。",
+      "end": 107.9,
+      "lyricCueIds": [
+        23,
+        24
+      ],
+      "startFrame": 3061,
+      "endFrameExclusive": 3237
+    },
+    {
+      "id": "22",
+      "start": 107.9,
+      "plannedCut": 107.9,
+      "plate": "boots",
+      "action": "step",
+      "camera": "低位跟拍与贴水视差",
+      "transition": "形状匹配切换",
+      "description": "脚步从迟疑恢复到稳定，在路面留下一个个涟漪。",
+      "end": 112.315,
+      "lyricCueIds": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "startFrame": 3237,
+      "endFrameExclusive": 3369,
+      "renderAssets": [
+        "scenes/pavement.jpg",
+        "characters/lin-boot-a.png",
+        "characters/lin-boot-b.png",
+        "characters/lin-boot-c.png",
+        "characters/lin-boot-d.png"
+      ]
+    },
+    {
+      "id": "23",
+      "start": 112.315,
+      "plannedCut": 112.25,
+      "plate": "bridge",
+      "action": "hold",
+      "camera": "分层横移与跟拍",
+      "transition": "节奏切换",
+      "description": "林走到河畔长椅，握着信停下来。",
+      "end": 117.892,
+      "lyricCueIds": [
+        27,
+        28
+      ],
+      "startFrame": 3369,
+      "endFrameExclusive": 3537
+    },
+    {
+      "id": "24",
+      "start": 117.892,
+      "plannedCut": 117.9,
+      "plate": "fold",
+      "action": "foldStart",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "她坐下，把信摊在掌中。",
+      "end": 122.53,
+      "lyricCueIds": [
+        28
+      ],
+      "startFrame": 3537,
+      "endFrameExclusive": 3676
+    },
+    {
+      "id": "25",
+      "start": 122.53,
+      "plannedCut": 122.53,
+      "plate": "envelope",
+      "action": "unfold",
+      "camera": "克制推拉与局部视差",
+      "transition": "短叠化",
+      "description": "人声暂歇，拇指拨开信的折角。",
+      "end": 126.752,
+      "lyricCueIds": [],
+      "startFrame": 3676,
+      "endFrameExclusive": 3803
+    },
+    {
+      "id": "26",
+      "start": 126.752,
+      "plannedCut": 126.7,
+      "plate": "fold",
+      "action": "fold",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "林逐步把纸收拢成船，重新整理信留下的折痕。",
+      "end": 131.441,
+      "lyricCueIds": [],
+      "startFrame": 3803,
+      "endFrameExclusive": 3943
+    },
+    {
+      "id": "27",
+      "start": 131.441,
+      "plannedCut": 131.5,
+      "plate": "water",
+      "action": "reflection",
+      "camera": "低位跟拍与贴水视差",
+      "transition": "短叠化",
+      "description": "一滴水在河面荡开，折好的纸船和先前的门窗彼此叠映。",
+      "end": 134.62,
+      "lyricCueIds": [],
+      "startFrame": 3943,
+      "endFrameExclusive": 4039
+    },
+    {
+      "id": "28",
+      "start": 134.62,
+      "plannedCut": 134.62,
+      "plate": "window",
+      "action": "shadows",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "水纹勾起刚才的谈话，室内模糊的人影再次显现。",
+      "end": 140.78,
+      "lyricCueIds": [
+        29,
+        30
+      ],
+      "startFrame": 4039,
+      "endFrameExclusive": 4223
+    },
+    {
+      "id": "29",
+      "start": 140.78,
+      "plannedCut": 140.628,
+      "plate": "hands",
+      "action": "touch",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "记忆里的手指仍在相触，门前两人却各自看向别处。",
+      "end": 144.532,
+      "lyricCueIds": [
+        30,
+        31
+      ],
+      "startFrame": 4223,
+      "endFrameExclusive": 4336
+    },
+    {
+      "id": "30",
+      "start": 144.532,
+      "plannedCut": 144.389,
+      "plate": "doorTalk",
+      "action": "turn",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "门的暖光停在两人之间，林把目光移回手中的纸船。",
+      "end": 149.143,
+      "lyricCueIds": [
+        31
+      ],
+      "startFrame": 4336,
+      "endFrameExclusive": 4474
+    },
+    {
+      "id": "31",
+      "start": 149.143,
+      "plannedCut": 149.143,
+      "plate": "teaRoom",
+      "action": "steam",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "空椅和变凉的茶说明那段关系里早就有沉默。",
+      "end": 156.015,
+      "lyricCueIds": [
+        32,
+        33,
+        34
+      ],
+      "startFrame": 4474,
+      "endFrameExclusive": 4680
+    },
+    {
+      "id": "32",
+      "start": 156.015,
+      "plannedCut": 155.963,
+      "plate": "room",
+      "action": "lampOff",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "回忆切到她自己的房间，窗边的台灯仍亮着，桌上积着没及时送出的信。",
+      "end": 160.695,
+      "lyricCueIds": [
+        34,
+        35
+      ],
+      "startFrame": 4680,
+      "endFrameExclusive": 4821
+    },
+    {
+      "id": "33",
+      "start": 160.695,
+      "plannedCut": 160.737,
+      "plate": "tea",
+      "action": "memoryLost",
+      "camera": "克制推拉与局部视差",
+      "transition": "短叠化",
+      "description": "靠窗的两个人影渐渐被雨幕收回。",
+      "end": 164.548,
+      "lyricCueIds": [
+        35,
+        36
+      ],
+      "startFrame": 4821,
+      "endFrameExclusive": 4936
+    },
+    {
+      "id": "34",
+      "start": 164.548,
+      "plannedCut": 164.548,
+      "plate": "fold",
+      "action": "boatHold",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "回到岸边，她合上手掌遮住纸船。",
+      "end": 169.375,
+      "lyricCueIds": [
+        37,
+        38
+      ],
+      "startFrame": 4936,
+      "endFrameExclusive": 5081
+    },
+    {
+      "id": "35",
+      "start": 169.375,
+      "plannedCut": 169.382,
+      "plate": "tear",
+      "action": "blinkTear",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "她试着挤出笑容，眼睛先一步出卖自己。",
+      "end": 174.257,
+      "lyricCueIds": [
+        39,
+        40,
+        41
+      ],
+      "startFrame": 5081,
+      "endFrameExclusive": 5228
+    },
+    {
+      "id": "36",
+      "start": 174.257,
+      "plannedCut": 174.257,
+      "plate": "water",
+      "action": "drop",
+      "camera": "低位跟拍与贴水视差",
+      "transition": "形状匹配切换",
+      "description": "泪落进水面，倒影沿涟漪拆散。",
+      "end": 178.744,
+      "lyricCueIds": [
+        42,
+        43
+      ],
+      "startFrame": 5228,
+      "endFrameExclusive": 5362
+    },
+    {
+      "id": "37",
+      "start": 178.744,
+      "plannedCut": 178.79,
+      "plate": "alley",
+      "action": "run",
+      "camera": "分层横移与跟拍",
+      "transition": "节奏切换",
+      "description": "林离开长椅，从屋檐下跑向河桥。",
+      "end": 181.797,
+      "lyricCueIds": [
+        44
+      ],
+      "startFrame": 5362,
+      "endFrameExclusive": 5454
+    },
+    {
+      "id": "38",
+      "start": 181.797,
+      "plannedCut": 181.899,
+      "plate": "running",
+      "action": "rush",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "围巾被风拉开，街灯在身后快速远去。",
+      "end": 186.017,
+      "lyricCueIds": [
+        44,
+        45
+      ],
+      "startFrame": 5454,
+      "endFrameExclusive": 5581
+    },
+    {
+      "id": "39",
+      "start": 186.017,
+      "plannedCut": 186.041,
+      "plate": "tea",
+      "action": "memory",
+      "camera": "克制推拉与局部视差",
+      "transition": "形状匹配切换",
+      "description": "曾经坐在一起的画面在她经过窗玻璃时一闪而过。",
+      "end": 189.321,
+      "lyricCueIds": [
+        46
+      ],
+      "startFrame": 5581,
+      "endFrameExclusive": 5680
+    },
+    {
+      "id": "40",
+      "start": 189.321,
+      "plannedCut": 189.321,
+      "plate": "alleyFace",
+      "action": "wind",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "她不再回头，呼吸变急，步幅逐渐变大。",
+      "end": 194.446,
+      "lyricCueIds": [
+        47
+      ],
+      "startFrame": 5680,
+      "endFrameExclusive": 5833
+    },
+    {
+      "id": "41",
+      "start": 194.446,
+      "plannedCut": 194.446,
+      "plate": "boots",
+      "action": "runStep",
+      "camera": "低位跟拍与贴水视差",
+      "transition": "节奏切换",
+      "description": "低处的脚步切过积水，雨花随着落脚散开。",
+      "end": 199.407,
+      "lyricCueIds": [
+        48,
+        49
+      ],
+      "startFrame": 5833,
+      "endFrameExclusive": 5982,
+      "renderAssets": [
+        "scenes/pavement.jpg",
+        "characters/lin-boot-a.png",
+        "characters/lin-boot-b.png",
+        "characters/lin-boot-c.png",
+        "characters/lin-boot-d.png"
+      ]
+    },
+    {
+      "id": "42",
+      "start": 199.407,
+      "plannedCut": 199.441,
+      "plate": "bridge",
+      "action": "slow",
+      "camera": "分层横移与跟拍",
+      "transition": "节奏切换",
+      "description": "桥上的灯把两侧雨水照亮，林在石阶处慢下来。",
+      "end": 204.046,
+      "lyricCueIds": [
+        50,
+        51
+      ],
+      "startFrame": 5982,
+      "endFrameExclusive": 6121
+    },
+    {
+      "id": "43",
+      "start": 204.046,
+      "plannedCut": 203.9,
+      "plate": "fold",
+      "action": "boatHold",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "她把小船贴在胸口，为旧日的温柔留一个位置。",
+      "end": 209.34,
+      "lyricCueIds": [
+        52
+      ],
+      "startFrame": 6121,
+      "endFrameExclusive": 6280
+    },
+    {
+      "id": "44",
+      "start": 209.34,
+      "plannedCut": 209.34,
+      "plate": "tear",
+      "action": "near",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "她合眼抱紧折好的信，忍了很久的情绪松动。",
+      "end": 212.507,
+      "lyricCueIds": [
+        53,
+        54,
+        55
+      ],
+      "startFrame": 6280,
+      "endFrameExclusive": 6375
+    },
+    {
+      "id": "45",
+      "start": 212.507,
+      "plannedCut": 212.503,
+      "plate": "water",
+      "action": "tremble",
+      "camera": "低位跟拍与贴水视差",
+      "transition": "节奏切换",
+      "description": "风压过河水，两个不同的倒影在水上相碰又散开。",
+      "end": 216.717,
+      "lyricCueIds": [
+        55,
+        56
+      ],
+      "startFrame": 6375,
+      "endFrameExclusive": 6502
+    },
+    {
+      "id": "46",
+      "start": 216.717,
+      "plannedCut": 216.719,
+      "plate": "tea",
+      "action": "memoryLost",
+      "camera": "克制推拉与局部视差",
+      "transition": "短叠化",
+      "description": "回忆里两个人同时放下杯子，画面保留一点暖光。",
+      "end": 220.0,
+      "lyricCueIds": [
+        57
+      ],
+      "startFrame": 6502,
+      "endFrameExclusive": 6600
+    },
+    {
+      "id": "47",
+      "start": 220.0,
+      "plannedCut": 220.064,
+      "plate": "hands",
+      "action": "separate",
+      "camera": "克制推拉与局部视差",
+      "transition": "形状匹配切换",
+      "description": "触碰的两只手缓缓分开。",
+      "end": 224.23,
+      "lyricCueIds": [
+        57,
+        58,
+        59,
+        60,
+        61
+      ],
+      "startFrame": 6600,
+      "endFrameExclusive": 6727
+    },
+    {
+      "id": "48",
+      "start": 224.23,
+      "plannedCut": 224.18,
+      "plate": "bridge",
+      "action": "reset",
+      "camera": "分层横移与跟拍",
+      "transition": "节奏切换",
+      "description": "林睁开眼，转向河流下游，雨势开始减弱。",
+      "end": 227.982,
+      "lyricCueIds": [
+        61,
+        62
+      ],
+      "startFrame": 6727,
+      "endFrameExclusive": 6839
+    },
+    {
+      "id": "49",
+      "start": 227.982,
+      "plannedCut": 228.0,
+      "plate": "dawn",
+      "action": "firstLight",
+      "camera": "分层横移与跟拍",
+      "transition": "短叠化",
+      "description": "桥那头的天空第一次露出冷蓝之外的颜色。",
+      "end": 232.897,
+      "lyricCueIds": [
+        62
+      ],
+      "startFrame": 6839,
+      "endFrameExclusive": 6987
+    },
+    {
+      "id": "50",
+      "start": 232.897,
+      "plannedCut": 232.897,
+      "plate": "window",
+      "action": "lastWindow",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "最后一次回望那扇窗，室内的影子退回屋里。",
+      "end": 237.82,
+      "lyricCueIds": [
+        63,
+        64
+      ],
+      "startFrame": 6987,
+      "endFrameExclusive": 7135
+    },
+    {
+      "id": "51",
+      "start": 237.82,
+      "plannedCut": 237.9,
+      "plate": "bridge",
+      "action": "walkBoat",
+      "camera": "分层横移与跟拍",
+      "transition": "节奏切换",
+      "description": "纸船被她双手捧着，林走向桥下石阶。",
+      "end": 242.499,
+      "lyricCueIds": [
+        64,
+        65
+      ],
+      "startFrame": 7135,
+      "endFrameExclusive": 7275
+    },
+    {
+      "id": "52",
+      "start": 242.499,
+      "plannedCut": 242.4,
+      "plate": "teaRoom",
+      "action": "steam",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "回忆里的两只杯子留在屋里，空椅不再被近景强调。",
+      "end": 247.787,
+      "lyricCueIds": [
+        65,
+        66,
+        67,
+        68
+      ],
+      "startFrame": 7275,
+      "endFrameExclusive": 7434
+    },
+    {
+      "id": "53",
+      "start": 247.787,
+      "plannedCut": 247.697,
+      "plate": "alleyFace",
+      "action": "wind",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "她轻轻摇头，决定听完这阵风就走。",
+      "end": 253.065,
+      "lyricCueIds": [
+        68,
+        69,
+        70
+      ],
+      "startFrame": 7434,
+      "endFrameExclusive": 7592
+    },
+    {
+      "id": "54",
+      "start": 253.065,
+      "plannedCut": 252.998,
+      "plate": "tear",
+      "action": "tear",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "林让眼泪停在脸上，眼神已不再追问。",
+      "end": 258.203,
+      "lyricCueIds": [
+        70,
+        71,
+        72,
+        73
+      ],
+      "startFrame": 7592,
+      "endFrameExclusive": 7746
+    },
+    {
+      "id": "55",
+      "start": 258.203,
+      "plannedCut": 258.121,
+      "plate": "water",
+      "action": "reflection",
+      "camera": "低位跟拍与贴水视差",
+      "transition": "短叠化",
+      "description": "她低头看水，水里只剩自己的影子。",
+      "end": 262.51,
+      "lyricCueIds": [
+        73,
+        74
+      ],
+      "startFrame": 7746,
+      "endFrameExclusive": 7875
+    },
+    {
+      "id": "56",
+      "start": 262.51,
+      "plannedCut": 262.51,
+      "plate": "release",
+      "action": "reach",
+      "camera": "低位跟拍与贴水视差",
+      "transition": "节奏切换",
+      "description": "她蹲到水边，把船首转向水流。",
+      "end": 265.926,
+      "lyricCueIds": [
+        75,
+        76
+      ],
+      "startFrame": 7875,
+      "endFrameExclusive": 7978
+    },
+    {
+      "id": "57",
+      "start": 265.926,
+      "plannedCut": 265.789,
+      "plate": "water",
+      "action": "lowerBoat",
+      "camera": "低位跟拍与贴水视差",
+      "transition": "节奏切换",
+      "description": "折纸碰到水面，水纹带动船身，手仍托着船尾。",
+      "end": 269.917,
+      "lyricCueIds": [
+        76
+      ],
+      "startFrame": 7978,
+      "endFrameExclusive": 8098
+    },
+    {
+      "id": "58",
+      "start": 269.917,
+      "plannedCut": 269.926,
+      "plate": "release",
+      "action": "reach",
+      "camera": "低位跟拍与贴水视差",
+      "transition": "节奏切换",
+      "description": "手指在水边停顿半拍。",
+      "end": 272.99,
+      "lyricCueIds": [
+        77
+      ],
+      "startFrame": 8098,
+      "endFrameExclusive": 8190
+    },
+    {
+      "id": "59",
+      "start": 272.99,
+      "plannedCut": 273.064,
+      "plate": "hands",
+      "action": "separate",
+      "camera": "克制推拉与局部视差",
+      "transition": "形状匹配切换",
+      "description": "旧日握手的动作与眼前张开手指的动作相扣。",
+      "end": 276.482,
+      "lyricCueIds": [
+        77,
+        78
+      ],
+      "startFrame": 8190,
+      "endFrameExclusive": 8294
+    },
+    {
+      "id": "60",
+      "start": 276.482,
+      "plannedCut": 276.4,
+      "plate": "release",
+      "action": "release",
+      "camera": "低位跟拍与贴水视差",
+      "transition": "节奏切换",
+      "description": "纸船从指尖脱开，随着第一个有力的重音驶入水中。",
+      "end": 280.922,
+      "lyricCueIds": [
+        78,
+        79,
+        80
+      ],
+      "startFrame": 8294,
+      "endFrameExclusive": 8428
+    },
+    {
+      "id": "61",
+      "start": 280.922,
+      "plannedCut": 280.904,
+      "plate": "water",
+      "action": "boatAway",
+      "camera": "低位跟拍与贴水视差",
+      "transition": "形状匹配切换",
+      "description": "纸船越过倒影，朝没有人的桥洞漂去。",
+      "end": 283.506,
+      "lyricCueIds": [
+        80
+      ],
+      "startFrame": 8428,
+      "endFrameExclusive": 8505
+    },
+    {
+      "id": "62",
+      "start": 283.506,
+      "plannedCut": 283.597,
+      "plate": "dawn",
+      "action": "walkDawn",
+      "camera": "分层横移与跟拍",
+      "transition": "节奏切换",
+      "description": "林起身，沿着桥面朝晨光走去。",
+      "end": 288.295,
+      "lyricCueIds": [
+        80,
+        81,
+        82
+      ],
+      "startFrame": 8505,
+      "endFrameExclusive": 8649
+    },
+    {
+      "id": "63",
+      "start": 288.295,
+      "plannedCut": 288.38,
+      "plate": "dawnFace",
+      "action": "relief",
+      "camera": "克制推拉与局部视差",
+      "transition": "节奏切换",
+      "description": "清晨暖光落到脸上，她慢慢睁开眼。",
+      "end": 292.94,
+      "lyricCueIds": [
+        82,
+        83
+      ],
+      "startFrame": 8649,
+      "endFrameExclusive": 8788
+    },
+    {
+      "id": "64",
+      "start": 292.94,
+      "plannedCut": 292.94,
+      "plate": "dawnLin",
+      "action": "lookUp",
+      "camera": "克制推拉与局部视差",
+      "transition": "短叠化",
+      "description": "人声退场，林在桥顶看向河的下游。",
+      "end": 301.106,
+      "lyricCueIds": [],
+      "startFrame": 8788,
+      "endFrameExclusive": 9033
+    },
+    {
+      "id": "65",
+      "start": 301.106,
+      "plannedCut": 301.0,
+      "plate": "dawn",
+      "action": "exitDawn",
+      "camera": "分层横移与跟拍",
+      "transition": "节奏切换",
+      "description": "她离开桥顶，风掠过原来站着的位置。",
+      "end": 310.2,
+      "lyricCueIds": [],
+      "startFrame": 9033,
+      "endFrameExclusive": 9306
+    },
+    {
+      "id": "66",
+      "start": 310.2,
+      "plannedCut": 310.2,
+      "plate": "waterDawn",
+      "action": "ending",
+      "camera": "低位跟拍与贴水视差",
+      "transition": "短叠化",
+      "description": "纸船驶过亮起来的河面，画面停在水和远方。",
+      "end": 320.4,
+      "lyricCueIds": [],
+      "startFrame": 9306,
+      "endFrameExclusive": 9612
+    }
+  ],
+  "lyrics": [
+    {
+      "id": 1,
+      "start": 30.0,
+      "end": 33.333,
+      "text": "又站在你家的门口"
+    },
+    {
+      "id": 2,
+      "start": 33.393,
+      "end": 35.792,
+      "text": "我们重复沉默"
+    },
+    {
+      "id": 3,
+      "start": 35.852,
+      "end": 39.897,
+      "text": "这样子单方面的守候"
+    },
+    {
+      "id": 4,
+      "start": 39.957,
+      "end": 44.836,
+      "text": "还能多久"
+    },
+    {
+      "id": 5,
+      "start": 44.896,
+      "end": 51.099,
+      "text": "终于你开口向我诉说她有多温柔"
+    },
+    {
+      "id": 6,
+      "start": 51.159,
+      "end": 55.003,
+      "text": "虽然你还握着我的手"
+    },
+    {
+      "id": 7,
+      "start": 55.063,
+      "end": 58.195,
+      "text": "但我已不在你心中"
+    },
+    {
+      "id": 8,
+      "start": 58.255,
+      "end": 60.634,
+      "text": "我真的懂"
+    },
+    {
+      "id": 9,
+      "start": 60.694,
+      "end": 67.494,
+      "text": "你不是喜新厌旧"
+    },
+    {
+      "id": 10,
+      "start": 67.68,
+      "end": 70.551,
+      "text": "是我没有"
+    },
+    {
+      "id": 11,
+      "start": 70.611,
+      "end": 72.167,
+      "text": "陪在你身边"
+    },
+    {
+      "id": 12,
+      "start": 72.227,
+      "end": 75.761,
+      "text": "当你寂寞时候"
+    },
+    {
+      "id": 13,
+      "start": 75.821,
+      "end": 78.1,
+      "text": "别再看着我"
+    },
+    {
+      "id": 14,
+      "start": 78.16,
+      "end": 80.458,
+      "text": "说着你爱过"
+    },
+    {
+      "id": 15,
+      "start": 80.518,
+      "end": 82.375,
+      "text": "别太伤痛"
+    },
+    {
+      "id": 16,
+      "start": 82.435,
+      "end": 83.67,
+      "text": "我不难过"
+    },
+    {
+      "id": 17,
+      "start": 83.73,
+      "end": 85.357,
+      "text": "这不算什么"
+    },
+    {
+      "id": 18,
+      "start": 85.417,
+      "end": 88.267,
+      "text": "只是为什么眼泪会流"
+    },
+    {
+      "id": 19,
+      "start": 88.327,
+      "end": 89.693,
+      "text": "我也不懂"
+    },
+    {
+      "id": 20,
+      "start": 89.753,
+      "end": 92.905,
+      "text": "就让我走"
+    },
+    {
+      "id": 21,
+      "start": 92.965,
+      "end": 97.311,
+      "text": "让我开始享受自由"
+    },
+    {
+      "id": 22,
+      "start": 97.37100000000001,
+      "end": 100.363,
+      "text": "回忆很多"
+    },
+    {
+      "id": 23,
+      "start": 100.423,
+      "end": 105.773,
+      "text": "你的影子也会充满我生活"
+    },
+    {
+      "id": 24,
+      "start": 105.833,
+      "end": 108.11099999999999,
+      "text": "我并不懦弱"
+    },
+    {
+      "id": 25,
+      "start": 108.17099999999999,
+      "end": 110.581,
+      "text": "你比谁都懂"
+    },
+    {
+      "id": 26,
+      "start": 110.64099999999999,
+      "end": 112.197,
+      "text": "虽然寂寞"
+    },
+    {
+      "id": 27,
+      "start": 112.257,
+      "end": 115.67,
+      "text": "这会是我"
+    },
+    {
+      "id": 28,
+      "start": 115.72999999999999,
+      "end": 122.53,
+      "text": "最后的宽容"
+    },
+    {
+      "id": 29,
+      "start": 134.62,
+      "end": 140.568,
+      "text": "终于你开口向我诉说她有多温柔"
+    },
+    {
+      "id": 30,
+      "start": 140.628,
+      "end": 144.329,
+      "text": "虽然你还握着我的手"
+    },
+    {
+      "id": 31,
+      "start": 144.389,
+      "end": 149.083,
+      "text": "但我已不在你心中"
+    },
+    {
+      "id": 32,
+      "start": 149.143,
+      "end": 151.861,
+      "text": "我真的懂"
+    },
+    {
+      "id": 33,
+      "start": 151.921,
+      "end": 155.903,
+      "text": "你不是喜新厌旧"
+    },
+    {
+      "id": 34,
+      "start": 155.963,
+      "end": 159.122,
+      "text": "是我没有"
+    },
+    {
+      "id": 35,
+      "start": 159.18200000000002,
+      "end": 160.737,
+      "text": "陪在你身边"
+    },
+    {
+      "id": 36,
+      "start": 160.797,
+      "end": 164.488,
+      "text": "当你寂寞时候"
+    },
+    {
+      "id": 37,
+      "start": 164.548,
+      "end": 166.835,
+      "text": "别再看着我"
+    },
+    {
+      "id": 38,
+      "start": 166.895,
+      "end": 169.322,
+      "text": "说着你爱过"
+    },
+    {
+      "id": 39,
+      "start": 169.382,
+      "end": 171.007,
+      "text": "别太伤痛"
+    },
+    {
+      "id": 40,
+      "start": 171.067,
+      "end": 172.421,
+      "text": "我不难过"
+    },
+    {
+      "id": 41,
+      "start": 172.481,
+      "end": 174.197,
+      "text": "这不算什么"
+    },
+    {
+      "id": 42,
+      "start": 174.257,
+      "end": 177.035,
+      "text": "只是为什么眼泪会流"
+    },
+    {
+      "id": 43,
+      "start": 177.095,
+      "end": 178.73,
+      "text": "我也不懂"
+    },
+    {
+      "id": 44,
+      "start": 178.79,
+      "end": 181.839,
+      "text": "就让我走"
+    },
+    {
+      "id": 45,
+      "start": 181.899,
+      "end": 185.981,
+      "text": "让我开始享受自由"
+    },
+    {
+      "id": 46,
+      "start": 186.041,
+      "end": 189.261,
+      "text": "回忆很多"
+    },
+    {
+      "id": 47,
+      "start": 189.321,
+      "end": 194.386,
+      "text": "你的影子也会充满我生活"
+    },
+    {
+      "id": 48,
+      "start": 194.446,
+      "end": 196.763,
+      "text": "我并不懦弱"
+    },
+    {
+      "id": 49,
+      "start": 196.823,
+      "end": 199.381,
+      "text": "你比谁都懂"
+    },
+    {
+      "id": 50,
+      "start": 199.441,
+      "end": 200.805,
+      "text": "虽然寂寞"
+    },
+    {
+      "id": 51,
+      "start": 200.865,
+      "end": 204.035,
+      "text": "这会是我"
+    },
+    {
+      "id": 52,
+      "start": 204.095,
+      "end": 209.28,
+      "text": "最后的宽容"
+    },
+    {
+      "id": 53,
+      "start": 209.34,
+      "end": 210.466,
+      "text": "抱紧我"
+    },
+    {
+      "id": 54,
+      "start": 210.526,
+      "end": 212.44299999999998,
+      "text": "再抱紧我"
+    },
+    {
+      "id": 55,
+      "start": 212.503,
+      "end": 213.629,
+      "text": "这一份感动"
+    },
+    {
+      "id": 56,
+      "start": 213.689,
+      "end": 216.659,
+      "text": "请你让我留在胸口"
+    },
+    {
+      "id": 57,
+      "start": 216.719,
+      "end": 220.004,
+      "text": "别再说是你的错"
+    },
+    {
+      "id": 58,
+      "start": 220.064,
+      "end": 221.799,
+      "text": "爱到了尽头"
+    },
+    {
+      "id": 59,
+      "start": 221.859,
+      "end": 222.934,
+      "text": "是非对错"
+    },
+    {
+      "id": 60,
+      "start": 222.994,
+      "end": 224.12,
+      "text": "就让它随风"
+    },
+    {
+      "id": 61,
+      "start": 224.18,
+      "end": 227.799,
+      "text": "忘了所有"
+    },
+    {
+      "id": 62,
+      "start": 227.859,
+      "end": 232.837,
+      "text": "过得比你快活"
+    },
+    {
+      "id": 63,
+      "start": 232.897,
+      "end": 235.392,
+      "text": "我真的懂"
+    },
+    {
+      "id": 64,
+      "start": 235.452,
+      "end": 239.385,
+      "text": "你不是喜新厌旧"
+    },
+    {
+      "id": 65,
+      "start": 239.445,
+      "end": 242.771,
+      "text": "是我没有"
+    },
+    {
+      "id": 66,
+      "start": 242.831,
+      "end": 244.373,
+      "text": "陪在你身边"
+    },
+    {
+      "id": 67,
+      "start": 244.433,
+      "end": 247.637,
+      "text": "当你寂寞时候"
+    },
+    {
+      "id": 68,
+      "start": 247.697,
+      "end": 250.475,
+      "text": "别再看着我"
+    },
+    {
+      "id": 69,
+      "start": 250.535,
+      "end": 252.938,
+      "text": "说着你爱过"
+    },
+    {
+      "id": 70,
+      "start": 252.998,
+      "end": 254.58,
+      "text": "别太伤痛"
+    },
+    {
+      "id": 71,
+      "start": 254.64,
+      "end": 256.215,
+      "text": "我不难过"
+    },
+    {
+      "id": 72,
+      "start": 256.275,
+      "end": 258.061,
+      "text": "这不算什么"
+    },
+    {
+      "id": 73,
+      "start": 258.121,
+      "end": 260.926,
+      "text": "只是为什么眼泪会流"
+    },
+    {
+      "id": 74,
+      "start": 260.986,
+      "end": 262.45,
+      "text": "我也不懂"
+    },
+    {
+      "id": 75,
+      "start": 262.51,
+      "end": 265.729,
+      "text": "不要再说"
+    },
+    {
+      "id": 76,
+      "start": 265.789,
+      "end": 269.866,
+      "text": "或许这是最好的结果"
+    },
+    {
+      "id": 77,
+      "start": 269.926,
+      "end": 273.004,
+      "text": "现在分手"
+    },
+    {
+      "id": 78,
+      "start": 273.064,
+      "end": 278.291,
+      "text": "总好过你不爱我一拖再拖"
+    },
+    {
+      "id": 79,
+      "start": 278.351,
+      "end": 280.844,
+      "text": "松开你的手"
+    },
+    {
+      "id": 80,
+      "start": 280.904,
+      "end": 283.537,
+      "text": "离开你左右"
+    },
+    {
+      "id": 81,
+      "start": 283.597,
+      "end": 284.869,
+      "text": "我向前走"
+    },
+    {
+      "id": 82,
+      "start": 284.929,
+      "end": 288.32,
+      "text": "这会是我"
+    },
+    {
+      "id": 83,
+      "start": 288.38,
+      "end": 292.94,
+      "text": "真正的解脱"
+    }
+  ],
+  "onsets": [
+    {
+      "t": 13.14,
+      "s": 1.32
+    },
+    {
+      "t": 14.068,
+      "s": 1.23
+    },
+    {
+      "t": 14.856,
+      "s": 0.5
+    },
+    {
+      "t": 16.034,
+      "s": 1.12
+    },
+    {
+      "t": 17.001,
+      "s": 1.05
+    },
+    {
+      "t": 17.949,
+      "s": 0.72
+    },
+    {
+      "t": 19.176,
+      "s": 0.56
+    },
+    {
+      "t": 19.466,
+      "s": 0.47
+    },
+    {
+      "t": 19.895,
+      "s": 1.05
+    },
+    {
+      "t": 20.883,
+      "s": 1.04
+    },
+    {
+      "t": 21.85,
+      "s": 0.9
+    },
+    {
+      "t": 23.756,
+      "s": 0.96
+    },
+    {
+      "t": 24.285,
+      "s": 0.53
+    },
+    {
+      "t": 24.784,
+      "s": 0.83
+    },
+    {
+      "t": 25.702,
+      "s": 0.91
+    },
+    {
+      "t": 26.919,
+      "s": 0.53
+    },
+    {
+      "t": 27.627,
+      "s": 0.89
+    },
+    {
+      "t": 30.531,
+      "s": 0.93
+    },
+    {
+      "t": 31.239,
+      "s": 0.67
+    },
+    {
+      "t": 31.459,
+      "s": 0.77
+    },
+    {
+      "t": 31.858,
+      "s": 0.54
+    },
+    {
+      "t": 32.626,
+      "s": 0.49
+    },
+    {
+      "t": 33.165,
+      "s": 0.63
+    },
+    {
+      "t": 33.614,
+      "s": 0.68
+    },
+    {
+      "t": 34.442,
+      "s": 0.72
+    },
+    {
+      "t": 34.841,
+      "s": 0.53
+    },
+    {
+      "t": 35.609,
+      "s": 0.56
+    },
+    {
+      "t": 36.357,
+      "s": 0.53
+    },
+    {
+      "t": 37.485,
+      "s": 0.58
+    },
+    {
+      "t": 38.083,
+      "s": 0.72
+    },
+    {
+      "t": 38.313,
+      "s": 1.47
+    },
+    {
+      "t": 39.021,
+      "s": 0.59
+    },
+    {
+      "t": 39.281,
+      "s": 0.54
+    },
+    {
+      "t": 39.869,
+      "s": 0.63
+    },
+    {
+      "t": 40.239,
+      "s": 0.73
+    },
+    {
+      "t": 41.865,
+      "s": 0.57
+    },
+    {
+      "t": 42.194,
+      "s": 0.9
+    },
+    {
+      "t": 43.132,
+      "s": 0.51
+    },
+    {
+      "t": 44.04,
+      "s": 0.94
+    },
+    {
+      "t": 46.015,
+      "s": 0.92
+    },
+    {
+      "t": 46.534,
+      "s": 0.6
+    },
+    {
+      "t": 46.903,
+      "s": 0.62
+    },
+    {
+      "t": 47.931,
+      "s": 0.99
+    },
+    {
+      "t": 48.32,
+      "s": 0.65
+    },
+    {
+      "t": 48.769,
+      "s": 0.57
+    },
+    {
+      "t": 49.597,
+      "s": 0.49
+    },
+    {
+      "t": 49.857,
+      "s": 0.77
+    },
+    {
+      "t": 50.575,
+      "s": 0.78
+    },
+    {
+      "t": 51.034,
+      "s": 0.56
+    },
+    {
+      "t": 51.782,
+      "s": 0.74
+    },
+    {
+      "t": 52.75,
+      "s": 1.05
+    },
+    {
+      "t": 53.688,
+      "s": 1.19
+    },
+    {
+      "t": 54.127,
+      "s": 0.75
+    },
+    {
+      "t": 54.676,
+      "s": 0.64
+    },
+    {
+      "t": 55.205,
+      "s": 0.63
+    },
+    {
+      "t": 55.604,
+      "s": 0.76
+    },
+    {
+      "t": 56.671,
+      "s": 0.94
+    },
+    {
+      "t": 57.529,
+      "s": 1.28
+    },
+    {
+      "t": 58.457,
+      "s": 1.66
+    },
+    {
+      "t": 58.976,
+      "s": 0.74
+    },
+    {
+      "t": 59.445,
+      "s": 1.06
+    },
+    {
+      "t": 59.884,
+      "s": 0.64
+    },
+    {
+      "t": 60.483,
+      "s": 1.02
+    },
+    {
+      "t": 60.822,
+      "s": 0.76
+    },
+    {
+      "t": 61.101,
+      "s": 3.14
+    },
+    {
+      "t": 61.41,
+      "s": 1.03
+    },
+    {
+      "t": 61.74,
+      "s": 3.45
+    },
+    {
+      "t": 62.139,
+      "s": 1.01
+    },
+    {
+      "t": 62.757,
+      "s": 0.9
+    },
+    {
+      "t": 63.107,
+      "s": 0.93
+    },
+    {
+      "t": 63.366,
+      "s": 2.11
+    },
+    {
+      "t": 64.084,
+      "s": 0.69
+    },
+    {
+      "t": 64.513,
+      "s": 2.97
+    },
+    {
+      "t": 64.972,
+      "s": 2.92
+    },
+    {
+      "t": 65.222,
+      "s": 1.72
+    },
+    {
+      "t": 65.461,
+      "s": 2.36
+    },
+    {
+      "t": 65.701,
+      "s": 0.96
+    },
+    {
+      "t": 65.93,
+      "s": 0.83
+    },
+    {
+      "t": 66.409,
+      "s": 1.2
+    },
+    {
+      "t": 66.878,
+      "s": 0.75
+    },
+    {
+      "t": 67.147,
+      "s": 1.59
+    },
+    {
+      "t": 67.786,
+      "s": 0.84
+    },
+    {
+      "t": 68.035,
+      "s": 2.16
+    },
+    {
+      "t": 68.275,
+      "s": 2.58
+    },
+    {
+      "t": 68.574,
+      "s": 0.9
+    },
+    {
+      "t": 68.814,
+      "s": 0.75
+    },
+    {
+      "t": 69.203,
+      "s": 2.52
+    },
+    {
+      "t": 69.522,
+      "s": 0.68
+    },
+    {
+      "t": 70.131,
+      "s": 1.05
+    },
+    {
+      "t": 70.829,
+      "s": 1.58
+    },
+    {
+      "t": 71.078,
+      "s": 1.88
+    },
+    {
+      "t": 71.537,
+      "s": 0.97
+    },
+    {
+      "t": 72.006,
+      "s": 3.14
+    },
+    {
+      "t": 72.455,
+      "s": 1.66
+    },
+    {
+      "t": 72.964,
+      "s": 2.38
+    },
+    {
+      "t": 73.433,
+      "s": 1.33
+    },
+    {
+      "t": 73.892,
+      "s": 1.04
+    },
+    {
+      "t": 74.541,
+      "s": 0.82
+    },
+    {
+      "t": 74.78,
+      "s": 0.82
+    },
+    {
+      "t": 75.079,
+      "s": 0.72
+    },
+    {
+      "t": 75.309,
+      "s": 2.02
+    },
+    {
+      "t": 75.538,
+      "s": 0.92
+    },
+    {
+      "t": 75.778,
+      "s": 1.68
+    },
+    {
+      "t": 76.237,
+      "s": 2.48
+    },
+    {
+      "t": 76.706,
+      "s": 2.87
+    },
+    {
+      "t": 77.195,
+      "s": 0.91
+    },
+    {
+      "t": 77.634,
+      "s": 1.36
+    },
+    {
+      "t": 78.292,
+      "s": 0.99
+    },
+    {
+      "t": 78.551,
+      "s": 2.19
+    },
+    {
+      "t": 78.811,
+      "s": 0.92
+    },
+    {
+      "t": 79.05,
+      "s": 2.95
+    },
+    {
+      "t": 79.529,
+      "s": 3.39
+    },
+    {
+      "t": 79.998,
+      "s": 2.25
+    },
+    {
+      "t": 80.487,
+      "s": 2.58
+    },
+    {
+      "t": 80.936,
+      "s": 1.21
+    },
+    {
+      "t": 81.375,
+      "s": 1.48
+    },
+    {
+      "t": 81.854,
+      "s": 0.6
+    },
+    {
+      "t": 82.103,
+      "s": 2.05
+    },
+    {
+      "t": 82.343,
+      "s": 3.26
+    },
+    {
+      "t": 82.582,
+      "s": 0.78
+    },
+    {
+      "t": 82.802,
+      "s": 0.96
+    },
+    {
+      "t": 83.041,
+      "s": 0.71
+    },
+    {
+      "t": 83.291,
+      "s": 1.8
+    },
+    {
+      "t": 83.56,
+      "s": 0.78
+    },
+    {
+      "t": 83.79,
+      "s": 0.96
+    },
+    {
+      "t": 84.199,
+      "s": 3.23
+    },
+    {
+      "t": 84.418,
+      "s": 0.98
+    },
+    {
+      "t": 84.907,
+      "s": 0.63
+    },
+    {
+      "t": 85.146,
+      "s": 1.16
+    },
+    {
+      "t": 85.615,
+      "s": 2.38
+    },
+    {
+      "t": 85.845,
+      "s": 2.47
+    },
+    {
+      "t": 86.094,
+      "s": 2.48
+    },
+    {
+      "t": 87.032,
+      "s": 1.39
+    },
+    {
+      "t": 87.471,
+      "s": 3.01
+    },
+    {
+      "t": 87.701,
+      "s": 1.13
+    },
+    {
+      "t": 87.96,
+      "s": 3.46
+    },
+    {
+      "t": 88.429,
+      "s": 1.53
+    },
+    {
+      "t": 88.698,
+      "s": 1.23
+    },
+    {
+      "t": 89.127,
+      "s": 0.83
+    },
+    {
+      "t": 89.407,
+      "s": 0.87
+    },
+    {
+      "t": 89.636,
+      "s": 2.32
+    },
+    {
+      "t": 90.015,
+      "s": 1.06
+    },
+    {
+      "t": 90.285,
+      "s": 2.99
+    },
+    {
+      "t": 90.544,
+      "s": 0.9
+    },
+    {
+      "t": 90.764,
+      "s": 3.97
+    },
+    {
+      "t": 91.243,
+      "s": 3.17
+    },
+    {
+      "t": 91.712,
+      "s": 3.19
+    },
+    {
+      "t": 92.2,
+      "s": 0.77
+    },
+    {
+      "t": 92.659,
+      "s": 0.91
+    },
+    {
+      "t": 93.068,
+      "s": 0.85
+    },
+    {
+      "t": 93.348,
+      "s": 2.49
+    },
+    {
+      "t": 93.577,
+      "s": 1.44
+    },
+    {
+      "t": 93.807,
+      "s": 1.67
+    },
+    {
+      "t": 94.066,
+      "s": 1.82
+    },
+    {
+      "t": 94.615,
+      "s": 1.35
+    },
+    {
+      "t": 94.994,
+      "s": 3.21
+    },
+    {
+      "t": 95.453,
+      "s": 3.09
+    },
+    {
+      "t": 95.932,
+      "s": 0.91
+    },
+    {
+      "t": 96.451,
+      "s": 1.01
+    },
+    {
+      "t": 96.74,
+      "s": 0.73
+    },
+    {
+      "t": 97.099,
+      "s": 1.67
+    },
+    {
+      "t": 97.329,
+      "s": 1.92
+    },
+    {
+      "t": 97.568,
+      "s": 1.17
+    },
+    {
+      "t": 98.027,
+      "s": 1.98
+    },
+    {
+      "t": 98.267,
+      "s": 3.51
+    },
+    {
+      "t": 98.756,
+      "s": 0.95
+    },
+    {
+      "t": 98.975,
+      "s": 0.72
+    },
+    {
+      "t": 99.224,
+      "s": 2.53
+    },
+    {
+      "t": 99.444,
+      "s": 0.65
+    },
+    {
+      "t": 100.162,
+      "s": 1.24
+    },
+    {
+      "t": 100.621,
+      "s": 2.01
+    },
+    {
+      "t": 100.841,
+      "s": 1.86
+    },
+    {
+      "t": 101.09,
+      "s": 2.08
+    },
+    {
+      "t": 101.579,
+      "s": 0.71
+    },
+    {
+      "t": 102.018,
+      "s": 3.73
+    },
+    {
+      "t": 102.467,
+      "s": 1.71
+    },
+    {
+      "t": 102.946,
+      "s": 2.87
+    },
+    {
+      "t": 103.166,
+      "s": 0.93
+    },
+    {
+      "t": 103.445,
+      "s": 1.27
+    },
+    {
+      "t": 103.664,
+      "s": 0.92
+    },
+    {
+      "t": 103.904,
+      "s": 1.28
+    },
+    {
+      "t": 104.423,
+      "s": 0.79
+    },
+    {
+      "t": 104.822,
+      "s": 1.22
+    },
+    {
+      "t": 105.051,
+      "s": 1.47
+    },
+    {
+      "t": 105.271,
+      "s": 2.88
+    },
+    {
+      "t": 105.74,
+      "s": 1.63
+    },
+    {
+      "t": 106.239,
+      "s": 2.65
+    },
+    {
+      "t": 106.478,
+      "s": 0.9
+    },
+    {
+      "t": 106.717,
+      "s": 2.68
+    },
+    {
+      "t": 107.196,
+      "s": 0.74
+    },
+    {
+      "t": 107.655,
+      "s": 1.43
+    },
+    {
+      "t": 108.134,
+      "s": 0.75
+    },
+    {
+      "t": 108.583,
+      "s": 2.08
+    },
+    {
+      "t": 109.052,
+      "s": 2.4
+    },
+    {
+      "t": 109.511,
+      "s": 3.31
+    },
+    {
+      "t": 109.97,
+      "s": 2.57
+    },
+    {
+      "t": 110.459,
+      "s": 3.95
+    },
+    {
+      "t": 110.938,
+      "s": 1.38
+    },
+    {
+      "t": 111.397,
+      "s": 0.99
+    },
+    {
+      "t": 111.806,
+      "s": 1.04
+    },
+    {
+      "t": 112.055,
+      "s": 1.27
+    },
+    {
+      "t": 112.315,
+      "s": 3.7
+    },
+    {
+      "t": 112.784,
+      "s": 0.87
+    },
+    {
+      "t": 113.253,
+      "s": 1.8
+    },
+    {
+      "t": 113.572,
+      "s": 0.84
+    },
+    {
+      "t": 113.901,
+      "s": 0.79
+    },
+    {
+      "t": 114.19,
+      "s": 2.88
+    },
+    {
+      "t": 115.148,
+      "s": 0.97
+    },
+    {
+      "t": 116.126,
+      "s": 2.6
+    },
+    {
+      "t": 117.114,
+      "s": 0.52
+    },
+    {
+      "t": 117.892,
+      "s": 0.7
+    },
+    {
+      "t": 118.421,
+      "s": 0.5
+    },
+    {
+      "t": 119.239,
+      "s": 0.56
+    },
+    {
+      "t": 119.758,
+      "s": 0.52
+    },
+    {
+      "t": 120.177,
+      "s": 1.03
+    },
+    {
+      "t": 121.115,
+      "s": 1.56
+    },
+    {
+      "t": 122.741,
+      "s": 0.59
+    },
+    {
+      "t": 122.98,
+      "s": 1.56
+    },
+    {
+      "t": 123.918,
+      "s": 1.11
+    },
+    {
+      "t": 124.397,
+      "s": 0.72
+    },
+    {
+      "t": 124.846,
+      "s": 1.38
+    },
+    {
+      "t": 126.024,
+      "s": 0.69
+    },
+    {
+      "t": 126.273,
+      "s": 0.93
+    },
+    {
+      "t": 126.752,
+      "s": 2.87
+    },
+    {
+      "t": 127.201,
+      "s": 1.67
+    },
+    {
+      "t": 127.68,
+      "s": 1.96
+    },
+    {
+      "t": 128.129,
+      "s": 0.65
+    },
+    {
+      "t": 128.608,
+      "s": 1.38
+    },
+    {
+      "t": 129.306,
+      "s": 0.66
+    },
+    {
+      "t": 129.775,
+      "s": 0.97
+    },
+    {
+      "t": 130.264,
+      "s": 1.05
+    },
+    {
+      "t": 130.483,
+      "s": 2.21
+    },
+    {
+      "t": 130.743,
+      "s": 0.69
+    },
+    {
+      "t": 130.972,
+      "s": 2.34
+    },
+    {
+      "t": 131.441,
+      "s": 2.68
+    },
+    {
+      "t": 131.89,
+      "s": 0.74
+    },
+    {
+      "t": 132.399,
+      "s": 1.45
+    },
+    {
+      "t": 132.838,
+      "s": 1.42
+    },
+    {
+      "t": 134.235,
+      "s": 0.61
+    },
+    {
+      "t": 135.163,
+      "s": 1.71
+    },
+    {
+      "t": 135.632,
+      "s": 0.7
+    },
+    {
+      "t": 136.091,
+      "s": 1.26
+    },
+    {
+      "t": 136.57,
+      "s": 1.95
+    },
+    {
+      "t": 136.819,
+      "s": 2.51
+    },
+    {
+      "t": 137.049,
+      "s": 1.79
+    },
+    {
+      "t": 137.278,
+      "s": 0.99
+    },
+    {
+      "t": 137.517,
+      "s": 1.05
+    },
+    {
+      "t": 137.996,
+      "s": 1.12
+    },
+    {
+      "t": 138.435,
+      "s": 2.04
+    },
+    {
+      "t": 138.695,
+      "s": 1.56
+    },
+    {
+      "t": 138.924,
+      "s": 2.54
+    },
+    {
+      "t": 139.383,
+      "s": 2.07
+    },
+    {
+      "t": 139.862,
+      "s": 1.22
+    },
+    {
+      "t": 140.102,
+      "s": 1.87
+    },
+    {
+      "t": 140.78,
+      "s": 1.75
+    },
+    {
+      "t": 141.0,
+      "s": 0.83
+    },
+    {
+      "t": 141.269,
+      "s": 2.25
+    },
+    {
+      "t": 141.738,
+      "s": 1.66
+    },
+    {
+      "t": 142.017,
+      "s": 1.05
+    },
+    {
+      "t": 142.666,
+      "s": 3.03
+    },
+    {
+      "t": 143.005,
+      "s": 1.04
+    },
+    {
+      "t": 143.364,
+      "s": 1.61
+    },
+    {
+      "t": 143.614,
+      "s": 2.64
+    },
+    {
+      "t": 143.843,
+      "s": 0.99
+    },
+    {
+      "t": 144.122,
+      "s": 0.83
+    },
+    {
+      "t": 144.532,
+      "s": 2.49
+    },
+    {
+      "t": 145.0,
+      "s": 0.65
+    },
+    {
+      "t": 145.469,
+      "s": 2.34
+    },
+    {
+      "t": 145.709,
+      "s": 1.31
+    },
+    {
+      "t": 145.958,
+      "s": 2.31
+    },
+    {
+      "t": 146.397,
+      "s": 3.99
+    },
+    {
+      "t": 146.617,
+      "s": 0.91
+    },
+    {
+      "t": 146.896,
+      "s": 1.75
+    },
+    {
+      "t": 147.365,
+      "s": 1.59
+    },
+    {
+      "t": 147.684,
+      "s": 0.94
+    },
+    {
+      "t": 148.044,
+      "s": 2.17
+    },
+    {
+      "t": 148.283,
+      "s": 1.95
+    },
+    {
+      "t": 148.522,
+      "s": 2.17
+    },
+    {
+      "t": 148.981,
+      "s": 2.64
+    },
+    {
+      "t": 149.221,
+      "s": 1.51
+    },
+    {
+      "t": 149.45,
+      "s": 3.35
+    },
+    {
+      "t": 149.69,
+      "s": 2.98
+    },
+    {
+      "t": 149.949,
+      "s": 1.44
+    },
+    {
+      "t": 150.179,
+      "s": 2.6
+    },
+    {
+      "t": 150.418,
+      "s": 1.33
+    },
+    {
+      "t": 150.658,
+      "s": 1.48
+    },
+    {
+      "t": 151.097,
+      "s": 2.86
+    },
+    {
+      "t": 151.366,
+      "s": 1.14
+    },
+    {
+      "t": 151.615,
+      "s": 1.14
+    },
+    {
+      "t": 152.034,
+      "s": 3.26
+    },
+    {
+      "t": 152.274,
+      "s": 0.95
+    },
+    {
+      "t": 152.523,
+      "s": 1.47
+    },
+    {
+      "t": 152.962,
+      "s": 3.53
+    },
+    {
+      "t": 153.242,
+      "s": 1.13
+    },
+    {
+      "t": 153.471,
+      "s": 2.16
+    },
+    {
+      "t": 153.91,
+      "s": 3.46
+    },
+    {
+      "t": 154.409,
+      "s": 1.14
+    },
+    {
+      "t": 154.848,
+      "s": 2.94
+    },
+    {
+      "t": 155.337,
+      "s": 0.86
+    },
+    {
+      "t": 155.566,
+      "s": 1.76
+    },
+    {
+      "t": 155.786,
+      "s": 2.85
+    },
+    {
+      "t": 156.015,
+      "s": 1.77
+    },
+    {
+      "t": 156.255,
+      "s": 3.83
+    },
+    {
+      "t": 156.484,
+      "s": 0.7
+    },
+    {
+      "t": 156.714,
+      "s": 2.83
+    },
+    {
+      "t": 156.963,
+      "s": 0.8
+    },
+    {
+      "t": 157.233,
+      "s": 2.43
+    },
+    {
+      "t": 157.452,
+      "s": 2.04
+    },
+    {
+      "t": 157.672,
+      "s": 3.71
+    },
+    {
+      "t": 157.941,
+      "s": 0.93
+    },
+    {
+      "t": 158.33,
+      "s": 0.74
+    },
+    {
+      "t": 158.6,
+      "s": 3.15
+    },
+    {
+      "t": 158.829,
+      "s": 0.99
+    },
+    {
+      "t": 159.068,
+      "s": 3.83
+    },
+    {
+      "t": 159.298,
+      "s": 1.62
+    },
+    {
+      "t": 159.547,
+      "s": 3.62
+    },
+    {
+      "t": 159.797,
+      "s": 1.09
+    },
+    {
+      "t": 160.186,
+      "s": 1.97
+    },
+    {
+      "t": 160.475,
+      "s": 2.7
+    },
+    {
+      "t": 160.695,
+      "s": 0.97
+    },
+    {
+      "t": 160.944,
+      "s": 1.81
+    },
+    {
+      "t": 161.413,
+      "s": 3.19
+    },
+    {
+      "t": 161.663,
+      "s": 1.02
+    },
+    {
+      "t": 161.882,
+      "s": 1.28
+    },
+    {
+      "t": 162.341,
+      "s": 3.12
+    },
+    {
+      "t": 163.02,
+      "s": 2.57
+    },
+    {
+      "t": 163.299,
+      "s": 1.94
+    },
+    {
+      "t": 163.518,
+      "s": 1.09
+    },
+    {
+      "t": 163.758,
+      "s": 3.03
+    },
+    {
+      "t": 163.997,
+      "s": 1.94
+    },
+    {
+      "t": 164.227,
+      "s": 3.7
+    },
+    {
+      "t": 164.496,
+      "s": 0.74
+    },
+    {
+      "t": 164.865,
+      "s": 0.73
+    },
+    {
+      "t": 165.175,
+      "s": 2.65
+    },
+    {
+      "t": 165.604,
+      "s": 1.21
+    },
+    {
+      "t": 166.102,
+      "s": 2.79
+    },
+    {
+      "t": 166.571,
+      "s": 2.3
+    },
+    {
+      "t": 166.801,
+      "s": 1.34
+    },
+    {
+      "t": 167.03,
+      "s": 3.03
+    },
+    {
+      "t": 167.26,
+      "s": 1.18
+    },
+    {
+      "t": 167.509,
+      "s": 3.07
+    },
+    {
+      "t": 167.988,
+      "s": 3.29
+    },
+    {
+      "t": 168.467,
+      "s": 2.28
+    },
+    {
+      "t": 168.916,
+      "s": 4.15
+    },
+    {
+      "t": 169.375,
+      "s": 2.38
+    },
+    {
+      "t": 169.844,
+      "s": 2.85
+    },
+    {
+      "t": 170.343,
+      "s": 1.57
+    },
+    {
+      "t": 170.792,
+      "s": 3.27
+    },
+    {
+      "t": 171.251,
+      "s": 1.03
+    },
+    {
+      "t": 171.49,
+      "s": 0.8
+    },
+    {
+      "t": 171.72,
+      "s": 3.08
+    },
+    {
+      "t": 171.969,
+      "s": 1.7
+    },
+    {
+      "t": 172.199,
+      "s": 2.5
+    },
+    {
+      "t": 172.418,
+      "s": 2.37
+    },
+    {
+      "t": 172.668,
+      "s": 3.17
+    },
+    {
+      "t": 173.137,
+      "s": 1.23
+    },
+    {
+      "t": 173.376,
+      "s": 0.86
+    },
+    {
+      "t": 173.595,
+      "s": 3.21
+    },
+    {
+      "t": 174.044,
+      "s": 1.97
+    },
+    {
+      "t": 174.533,
+      "s": 3.64
+    },
+    {
+      "t": 174.783,
+      "s": 1.95
+    },
+    {
+      "t": 175.002,
+      "s": 3.9
+    },
+    {
+      "t": 175.242,
+      "s": 1.06
+    },
+    {
+      "t": 175.471,
+      "s": 3.06
+    },
+    {
+      "t": 175.96,
+      "s": 1.97
+    },
+    {
+      "t": 176.409,
+      "s": 3.75
+    },
+    {
+      "t": 176.639,
+      "s": 2.04
+    },
+    {
+      "t": 176.878,
+      "s": 2.41
+    },
+    {
+      "t": 177.098,
+      "s": 1.0
+    },
+    {
+      "t": 177.347,
+      "s": 3.05
+    },
+    {
+      "t": 177.576,
+      "s": 1.29
+    },
+    {
+      "t": 177.826,
+      "s": 2.43
+    },
+    {
+      "t": 178.055,
+      "s": 3.42
+    },
+    {
+      "t": 178.295,
+      "s": 2.27
+    },
+    {
+      "t": 178.744,
+      "s": 3.54
+    },
+    {
+      "t": 178.993,
+      "s": 2.05
+    },
+    {
+      "t": 179.223,
+      "s": 3.07
+    },
+    {
+      "t": 179.462,
+      "s": 2.65
+    },
+    {
+      "t": 179.682,
+      "s": 2.61
+    },
+    {
+      "t": 179.921,
+      "s": 1.92
+    },
+    {
+      "t": 180.161,
+      "s": 2.89
+    },
+    {
+      "t": 180.42,
+      "s": 1.29
+    },
+    {
+      "t": 180.699,
+      "s": 1.04
+    },
+    {
+      "t": 181.098,
+      "s": 2.83
+    },
+    {
+      "t": 181.567,
+      "s": 0.95
+    },
+    {
+      "t": 181.797,
+      "s": 2.75
+    },
+    {
+      "t": 182.046,
+      "s": 3.26
+    },
+    {
+      "t": 182.266,
+      "s": 2.48
+    },
+    {
+      "t": 182.495,
+      "s": 2.33
+    },
+    {
+      "t": 182.974,
+      "s": 3.36
+    },
+    {
+      "t": 183.224,
+      "s": 1.1
+    },
+    {
+      "t": 183.443,
+      "s": 2.9
+    },
+    {
+      "t": 183.673,
+      "s": 2.36
+    },
+    {
+      "t": 183.912,
+      "s": 2.41
+    },
+    {
+      "t": 184.391,
+      "s": 1.2
+    },
+    {
+      "t": 184.84,
+      "s": 2.93
+    },
+    {
+      "t": 185.079,
+      "s": 0.79
+    },
+    {
+      "t": 185.359,
+      "s": 1.78
+    },
+    {
+      "t": 185.768,
+      "s": 2.53
+    },
+    {
+      "t": 186.017,
+      "s": 3.8
+    },
+    {
+      "t": 186.247,
+      "s": 2.7
+    },
+    {
+      "t": 186.466,
+      "s": 0.95
+    },
+    {
+      "t": 186.716,
+      "s": 2.67
+    },
+    {
+      "t": 187.195,
+      "s": 2.19
+    },
+    {
+      "t": 187.434,
+      "s": 1.84
+    },
+    {
+      "t": 187.654,
+      "s": 2.95
+    },
+    {
+      "t": 187.963,
+      "s": 0.94
+    },
+    {
+      "t": 188.292,
+      "s": 0.67
+    },
+    {
+      "t": 188.591,
+      "s": 2.77
+    },
+    {
+      "t": 188.831,
+      "s": 1.46
+    },
+    {
+      "t": 189.08,
+      "s": 3.79
+    },
+    {
+      "t": 189.539,
+      "s": 3.04
+    },
+    {
+      "t": 189.998,
+      "s": 2.21
+    },
+    {
+      "t": 190.477,
+      "s": 2.64
+    },
+    {
+      "t": 190.717,
+      "s": 2.25
+    },
+    {
+      "t": 190.966,
+      "s": 2.7
+    },
+    {
+      "t": 191.415,
+      "s": 3.01
+    },
+    {
+      "t": 191.884,
+      "s": 1.15
+    },
+    {
+      "t": 192.353,
+      "s": 2.91
+    },
+    {
+      "t": 192.832,
+      "s": 2.1
+    },
+    {
+      "t": 193.291,
+      "s": 3.57
+    },
+    {
+      "t": 193.52,
+      "s": 3.71
+    },
+    {
+      "t": 193.76,
+      "s": 3.36
+    },
+    {
+      "t": 194.229,
+      "s": 2.86
+    },
+    {
+      "t": 194.688,
+      "s": 2.84
+    },
+    {
+      "t": 195.156,
+      "s": 2.5
+    },
+    {
+      "t": 195.595,
+      "s": 1.22
+    },
+    {
+      "t": 195.875,
+      "s": 0.88
+    },
+    {
+      "t": 196.094,
+      "s": 2.59
+    },
+    {
+      "t": 196.573,
+      "s": 1.68
+    },
+    {
+      "t": 196.803,
+      "s": 1.63
+    },
+    {
+      "t": 197.042,
+      "s": 3.14
+    },
+    {
+      "t": 197.511,
+      "s": 4.15
+    },
+    {
+      "t": 197.741,
+      "s": 1.04
+    },
+    {
+      "t": 197.97,
+      "s": 2.57
+    },
+    {
+      "t": 198.19,
+      "s": 1.02
+    },
+    {
+      "t": 198.439,
+      "s": 3.27
+    },
+    {
+      "t": 198.918,
+      "s": 3.73
+    },
+    {
+      "t": 199.187,
+      "s": 1.0
+    },
+    {
+      "t": 199.407,
+      "s": 1.37
+    },
+    {
+      "t": 199.856,
+      "s": 2.44
+    },
+    {
+      "t": 200.335,
+      "s": 2.7
+    },
+    {
+      "t": 200.554,
+      "s": 0.86
+    },
+    {
+      "t": 200.794,
+      "s": 3.07
+    },
+    {
+      "t": 201.023,
+      "s": 2.78
+    },
+    {
+      "t": 201.253,
+      "s": 4.82
+    },
+    {
+      "t": 201.722,
+      "s": 2.58
+    },
+    {
+      "t": 201.941,
+      "s": 1.15
+    },
+    {
+      "t": 202.19,
+      "s": 1.41
+    },
+    {
+      "t": 202.43,
+      "s": 3.24
+    },
+    {
+      "t": 202.659,
+      "s": 4.31
+    },
+    {
+      "t": 202.939,
+      "s": 1.07
+    },
+    {
+      "t": 203.298,
+      "s": 0.97
+    },
+    {
+      "t": 203.597,
+      "s": 2.96
+    },
+    {
+      "t": 204.046,
+      "s": 1.8
+    },
+    {
+      "t": 204.286,
+      "s": 1.74
+    },
+    {
+      "t": 204.525,
+      "s": 3.39
+    },
+    {
+      "t": 205.004,
+      "s": 2.96
+    },
+    {
+      "t": 205.473,
+      "s": 2.65
+    },
+    {
+      "t": 205.902,
+      "s": 1.95
+    },
+    {
+      "t": 206.141,
+      "s": 3.3
+    },
+    {
+      "t": 206.411,
+      "s": 4.38
+    },
+    {
+      "t": 206.67,
+      "s": 1.1
+    },
+    {
+      "t": 206.9,
+      "s": 1.1
+    },
+    {
+      "t": 207.339,
+      "s": 3.04
+    },
+    {
+      "t": 207.788,
+      "s": 1.19
+    },
+    {
+      "t": 208.047,
+      "s": 3.4
+    },
+    {
+      "t": 208.287,
+      "s": 3.9
+    },
+    {
+      "t": 208.526,
+      "s": 2.63
+    },
+    {
+      "t": 208.756,
+      "s": 3.91
+    },
+    {
+      "t": 208.985,
+      "s": 1.1
+    },
+    {
+      "t": 209.224,
+      "s": 3.02
+    },
+    {
+      "t": 209.464,
+      "s": 2.48
+    },
+    {
+      "t": 209.703,
+      "s": 4.51
+    },
+    {
+      "t": 210.162,
+      "s": 3.44
+    },
+    {
+      "t": 210.422,
+      "s": 1.4
+    },
+    {
+      "t": 210.641,
+      "s": 1.36
+    },
+    {
+      "t": 211.09,
+      "s": 2.99
+    },
+    {
+      "t": 211.589,
+      "s": 1.95
+    },
+    {
+      "t": 211.819,
+      "s": 1.39
+    },
+    {
+      "t": 212.038,
+      "s": 3.22
+    },
+    {
+      "t": 212.268,
+      "s": 2.45
+    },
+    {
+      "t": 212.507,
+      "s": 3.18
+    },
+    {
+      "t": 212.746,
+      "s": 1.13
+    },
+    {
+      "t": 212.966,
+      "s": 2.71
+    },
+    {
+      "t": 213.445,
+      "s": 2.69
+    },
+    {
+      "t": 213.684,
+      "s": 1.99
+    },
+    {
+      "t": 213.924,
+      "s": 2.8
+    },
+    {
+      "t": 214.143,
+      "s": 1.28
+    },
+    {
+      "t": 214.363,
+      "s": 1.18
+    },
+    {
+      "t": 214.612,
+      "s": 3.53
+    },
+    {
+      "t": 214.842,
+      "s": 3.07
+    },
+    {
+      "t": 215.321,
+      "s": 5.58
+    },
+    {
+      "t": 215.55,
+      "s": 2.1
+    },
+    {
+      "t": 215.79,
+      "s": 1.63
+    },
+    {
+      "t": 216.029,
+      "s": 3.9
+    },
+    {
+      "t": 216.249,
+      "s": 2.53
+    },
+    {
+      "t": 216.488,
+      "s": 3.22
+    },
+    {
+      "t": 216.717,
+      "s": 2.69
+    },
+    {
+      "t": 216.957,
+      "s": 2.39
+    },
+    {
+      "t": 217.206,
+      "s": 2.7
+    },
+    {
+      "t": 217.446,
+      "s": 1.8
+    },
+    {
+      "t": 217.665,
+      "s": 3.57
+    },
+    {
+      "t": 217.965,
+      "s": 1.25
+    },
+    {
+      "t": 218.204,
+      "s": 1.46
+    },
+    {
+      "t": 218.593,
+      "s": 3.16
+    },
+    {
+      "t": 219.292,
+      "s": 3.25
+    },
+    {
+      "t": 219.531,
+      "s": 3.87
+    },
+    {
+      "t": 219.771,
+      "s": 2.09
+    },
+    {
+      "t": 220.0,
+      "s": 3.29
+    },
+    {
+      "t": 220.239,
+      "s": 2.17
+    },
+    {
+      "t": 220.469,
+      "s": 3.59
+    },
+    {
+      "t": 220.958,
+      "s": 1.45
+    },
+    {
+      "t": 221.177,
+      "s": 2.5
+    },
+    {
+      "t": 221.407,
+      "s": 3.39
+    },
+    {
+      "t": 221.646,
+      "s": 3.07
+    },
+    {
+      "t": 221.896,
+      "s": 2.15
+    },
+    {
+      "t": 222.125,
+      "s": 3.25
+    },
+    {
+      "t": 222.355,
+      "s": 2.85
+    },
+    {
+      "t": 222.584,
+      "s": 1.28
+    },
+    {
+      "t": 222.824,
+      "s": 4.19
+    },
+    {
+      "t": 223.043,
+      "s": 4.03
+    },
+    {
+      "t": 223.263,
+      "s": 1.52
+    },
+    {
+      "t": 223.522,
+      "s": 4.26
+    },
+    {
+      "t": 223.761,
+      "s": 2.27
+    },
+    {
+      "t": 223.991,
+      "s": 2.6
+    },
+    {
+      "t": 224.23,
+      "s": 3.17
+    },
+    {
+      "t": 224.45,
+      "s": 2.13
+    },
+    {
+      "t": 224.689,
+      "s": 2.83
+    },
+    {
+      "t": 224.919,
+      "s": 2.26
+    },
+    {
+      "t": 225.158,
+      "s": 3.39
+    },
+    {
+      "t": 225.627,
+      "s": 2.77
+    },
+    {
+      "t": 226.106,
+      "s": 3.19
+    },
+    {
+      "t": 226.346,
+      "s": 1.31
+    },
+    {
+      "t": 226.565,
+      "s": 3.43
+    },
+    {
+      "t": 226.815,
+      "s": 0.88
+    },
+    {
+      "t": 227.044,
+      "s": 3.77
+    },
+    {
+      "t": 227.273,
+      "s": 2.21
+    },
+    {
+      "t": 227.513,
+      "s": 3.07
+    },
+    {
+      "t": 227.982,
+      "s": 2.73
+    },
+    {
+      "t": 228.201,
+      "s": 1.15
+    },
+    {
+      "t": 228.451,
+      "s": 2.86
+    },
+    {
+      "t": 228.68,
+      "s": 2.83
+    },
+    {
+      "t": 228.92,
+      "s": 2.84
+    },
+    {
+      "t": 229.159,
+      "s": 1.5
+    },
+    {
+      "t": 229.379,
+      "s": 3.49
+    },
+    {
+      "t": 229.598,
+      "s": 1.03
+    },
+    {
+      "t": 229.848,
+      "s": 4.1
+    },
+    {
+      "t": 230.317,
+      "s": 3.26
+    },
+    {
+      "t": 230.576,
+      "s": 2.37
+    },
+    {
+      "t": 230.815,
+      "s": 2.93
+    },
+    {
+      "t": 231.075,
+      "s": 3.46
+    },
+    {
+      "t": 231.334,
+      "s": 1.53
+    },
+    {
+      "t": 231.614,
+      "s": 3.05
+    },
+    {
+      "t": 231.893,
+      "s": 2.04
+    },
+    {
+      "t": 232.192,
+      "s": 2.67
+    },
+    {
+      "t": 232.442,
+      "s": 2.15
+    },
+    {
+      "t": 232.811,
+      "s": 3.12
+    },
+    {
+      "t": 233.12,
+      "s": 2.94
+    },
+    {
+      "t": 233.38,
+      "s": 1.25
+    },
+    {
+      "t": 233.609,
+      "s": 1.19
+    },
+    {
+      "t": 233.829,
+      "s": 3.72
+    },
+    {
+      "t": 234.288,
+      "s": 1.3
+    },
+    {
+      "t": 234.537,
+      "s": 3.06
+    },
+    {
+      "t": 234.776,
+      "s": 2.13
+    },
+    {
+      "t": 234.996,
+      "s": 1.05
+    },
+    {
+      "t": 235.225,
+      "s": 3.02
+    },
+    {
+      "t": 235.694,
+      "s": 2.53
+    },
+    {
+      "t": 235.934,
+      "s": 2.19
+    },
+    {
+      "t": 236.163,
+      "s": 3.23
+    },
+    {
+      "t": 236.403,
+      "s": 1.98
+    },
+    {
+      "t": 236.642,
+      "s": 1.9
+    },
+    {
+      "t": 236.872,
+      "s": 3.9
+    },
+    {
+      "t": 237.191,
+      "s": 1.22
+    },
+    {
+      "t": 237.6,
+      "s": 1.3
+    },
+    {
+      "t": 237.82,
+      "s": 3.69
+    },
+    {
+      "t": 238.737,
+      "s": 3.06
+    },
+    {
+      "t": 238.977,
+      "s": 3.22
+    },
+    {
+      "t": 239.216,
+      "s": 4.45
+    },
+    {
+      "t": 239.446,
+      "s": 1.49
+    },
+    {
+      "t": 239.675,
+      "s": 2.63
+    },
+    {
+      "t": 240.214,
+      "s": 2.17
+    },
+    {
+      "t": 240.623,
+      "s": 3.43
+    },
+    {
+      "t": 241.332,
+      "s": 1.69
+    },
+    {
+      "t": 241.551,
+      "s": 2.97
+    },
+    {
+      "t": 241.81,
+      "s": 1.8
+    },
+    {
+      "t": 242.03,
+      "s": 2.81
+    },
+    {
+      "t": 242.499,
+      "s": 3.74
+    },
+    {
+      "t": 242.728,
+      "s": 2.91
+    },
+    {
+      "t": 243.127,
+      "s": 2.31
+    },
+    {
+      "t": 243.427,
+      "s": 2.84
+    },
+    {
+      "t": 243.676,
+      "s": 2.28
+    },
+    {
+      "t": 243.906,
+      "s": 2.15
+    },
+    {
+      "t": 244.135,
+      "s": 3.15
+    },
+    {
+      "t": 244.375,
+      "s": 3.46
+    },
+    {
+      "t": 244.604,
+      "s": 1.43
+    },
+    {
+      "t": 244.844,
+      "s": 2.95
+    },
+    {
+      "t": 245.083,
+      "s": 1.78
+    },
+    {
+      "t": 245.312,
+      "s": 2.49
+    },
+    {
+      "t": 245.542,
+      "s": 2.34
+    },
+    {
+      "t": 246.021,
+      "s": 1.47
+    },
+    {
+      "t": 246.24,
+      "s": 4.02
+    },
+    {
+      "t": 246.48,
+      "s": 3.81
+    },
+    {
+      "t": 246.739,
+      "s": 1.44
+    },
+    {
+      "t": 247.178,
+      "s": 3.95
+    },
+    {
+      "t": 247.428,
+      "s": 2.61
+    },
+    {
+      "t": 247.787,
+      "s": 1.33
+    },
+    {
+      "t": 248.106,
+      "s": 2.2
+    },
+    {
+      "t": 248.326,
+      "s": 0.92
+    },
+    {
+      "t": 248.555,
+      "s": 1.51
+    },
+    {
+      "t": 248.775,
+      "s": 1.39
+    },
+    {
+      "t": 249.044,
+      "s": 2.39
+    },
+    {
+      "t": 249.992,
+      "s": 3.61
+    },
+    {
+      "t": 250.231,
+      "s": 2.72
+    },
+    {
+      "t": 250.471,
+      "s": 3.92
+    },
+    {
+      "t": 250.71,
+      "s": 1.48
+    },
+    {
+      "t": 250.93,
+      "s": 2.67
+    },
+    {
+      "t": 251.159,
+      "s": 1.58
+    },
+    {
+      "t": 251.389,
+      "s": 2.37
+    },
+    {
+      "t": 251.608,
+      "s": 2.26
+    },
+    {
+      "t": 251.868,
+      "s": 4.03
+    },
+    {
+      "t": 252.327,
+      "s": 1.47
+    },
+    {
+      "t": 252.576,
+      "s": 1.25
+    },
+    {
+      "t": 252.805,
+      "s": 2.62
+    },
+    {
+      "t": 253.065,
+      "s": 1.39
+    },
+    {
+      "t": 253.294,
+      "s": 2.03
+    },
+    {
+      "t": 253.514,
+      "s": 2.81
+    },
+    {
+      "t": 253.733,
+      "s": 3.42
+    },
+    {
+      "t": 254.003,
+      "s": 1.26
+    },
+    {
+      "t": 254.222,
+      "s": 4.15
+    },
+    {
+      "t": 254.681,
+      "s": 2.73
+    },
+    {
+      "t": 254.931,
+      "s": 1.34
+    },
+    {
+      "t": 255.16,
+      "s": 2.86
+    },
+    {
+      "t": 255.38,
+      "s": 2.38
+    },
+    {
+      "t": 255.619,
+      "s": 3.44
+    },
+    {
+      "t": 256.088,
+      "s": 3.07
+    },
+    {
+      "t": 256.547,
+      "s": 3.31
+    },
+    {
+      "t": 256.776,
+      "s": 1.4
+    },
+    {
+      "t": 256.996,
+      "s": 3.07
+    },
+    {
+      "t": 257.245,
+      "s": 2.7
+    },
+    {
+      "t": 257.485,
+      "s": 2.78
+    },
+    {
+      "t": 257.734,
+      "s": 2.85
+    },
+    {
+      "t": 257.964,
+      "s": 3.89
+    },
+    {
+      "t": 258.203,
+      "s": 3.29
+    },
+    {
+      "t": 258.433,
+      "s": 3.02
+    },
+    {
+      "t": 258.662,
+      "s": 3.52
+    },
+    {
+      "t": 258.892,
+      "s": 2.44
+    },
+    {
+      "t": 259.131,
+      "s": 4.43
+    },
+    {
+      "t": 259.371,
+      "s": 3.38
+    },
+    {
+      "t": 259.68,
+      "s": 1.48
+    },
+    {
+      "t": 260.069,
+      "s": 4.3
+    },
+    {
+      "t": 260.298,
+      "s": 2.56
+    },
+    {
+      "t": 260.548,
+      "s": 3.36
+    },
+    {
+      "t": 260.767,
+      "s": 4.07
+    },
+    {
+      "t": 261.007,
+      "s": 2.04
+    },
+    {
+      "t": 261.236,
+      "s": 1.46
+    },
+    {
+      "t": 261.476,
+      "s": 3.92
+    },
+    {
+      "t": 261.845,
+      "s": 2.27
+    },
+    {
+      "t": 262.184,
+      "s": 4.74
+    },
+    {
+      "t": 262.414,
+      "s": 3.6
+    },
+    {
+      "t": 262.643,
+      "s": 3.07
+    },
+    {
+      "t": 262.883,
+      "s": 1.41
+    },
+    {
+      "t": 263.122,
+      "s": 3.07
+    },
+    {
+      "t": 263.591,
+      "s": 2.9
+    },
+    {
+      "t": 263.83,
+      "s": 1.28
+    },
+    {
+      "t": 264.05,
+      "s": 4.09
+    },
+    {
+      "t": 264.299,
+      "s": 0.96
+    },
+    {
+      "t": 264.519,
+      "s": 3.59
+    },
+    {
+      "t": 264.998,
+      "s": 4.03
+    },
+    {
+      "t": 265.237,
+      "s": 2.24
+    },
+    {
+      "t": 265.467,
+      "s": 4.1
+    },
+    {
+      "t": 265.926,
+      "s": 2.94
+    },
+    {
+      "t": 266.175,
+      "s": 2.09
+    },
+    {
+      "t": 266.395,
+      "s": 2.44
+    },
+    {
+      "t": 266.624,
+      "s": 1.98
+    },
+    {
+      "t": 266.873,
+      "s": 3.44
+    },
+    {
+      "t": 267.342,
+      "s": 3.98
+    },
+    {
+      "t": 267.582,
+      "s": 1.17
+    },
+    {
+      "t": 267.811,
+      "s": 3.56
+    },
+    {
+      "t": 268.061,
+      "s": 1.12
+    },
+    {
+      "t": 268.28,
+      "s": 2.87
+    },
+    {
+      "t": 268.51,
+      "s": 1.67
+    },
+    {
+      "t": 268.739,
+      "s": 2.73
+    },
+    {
+      "t": 268.979,
+      "s": 3.14
+    },
+    {
+      "t": 269.208,
+      "s": 2.78
+    },
+    {
+      "t": 269.677,
+      "s": 2.72
+    },
+    {
+      "t": 269.917,
+      "s": 2.73
+    },
+    {
+      "t": 270.156,
+      "s": 3.3
+    },
+    {
+      "t": 270.395,
+      "s": 1.19
+    },
+    {
+      "t": 270.615,
+      "s": 3.33
+    },
+    {
+      "t": 270.844,
+      "s": 2.0
+    },
+    {
+      "t": 271.094,
+      "s": 2.18
+    },
+    {
+      "t": 271.323,
+      "s": 2.36
+    },
+    {
+      "t": 271.553,
+      "s": 2.67
+    },
+    {
+      "t": 271.792,
+      "s": 3.43
+    },
+    {
+      "t": 272.022,
+      "s": 3.9
+    },
+    {
+      "t": 272.251,
+      "s": 4.42
+    },
+    {
+      "t": 272.73,
+      "s": 2.32
+    },
+    {
+      "t": 272.99,
+      "s": 1.71
+    },
+    {
+      "t": 273.429,
+      "s": 3.99
+    },
+    {
+      "t": 273.648,
+      "s": 2.0
+    },
+    {
+      "t": 273.888,
+      "s": 3.14
+    },
+    {
+      "t": 274.337,
+      "s": 2.74
+    },
+    {
+      "t": 274.835,
+      "s": 4.01
+    },
+    {
+      "t": 275.085,
+      "s": 1.56
+    },
+    {
+      "t": 275.304,
+      "s": 3.9
+    },
+    {
+      "t": 275.793,
+      "s": 2.46
+    },
+    {
+      "t": 276.013,
+      "s": 0.88
+    },
+    {
+      "t": 276.252,
+      "s": 3.48
+    },
+    {
+      "t": 276.482,
+      "s": 2.44
+    },
+    {
+      "t": 276.711,
+      "s": 3.35
+    },
+    {
+      "t": 276.931,
+      "s": 2.14
+    },
+    {
+      "t": 277.18,
+      "s": 3.84
+    },
+    {
+      "t": 277.42,
+      "s": 2.11
+    },
+    {
+      "t": 277.649,
+      "s": 2.47
+    },
+    {
+      "t": 278.118,
+      "s": 3.2
+    },
+    {
+      "t": 278.337,
+      "s": 1.41
+    },
+    {
+      "t": 278.597,
+      "s": 2.61
+    },
+    {
+      "t": 279.066,
+      "s": 3.24
+    },
+    {
+      "t": 279.315,
+      "s": 2.0
+    },
+    {
+      "t": 279.754,
+      "s": 2.64
+    },
+    {
+      "t": 279.994,
+      "s": 2.8
+    },
+    {
+      "t": 280.223,
+      "s": 3.2
+    },
+    {
+      "t": 280.463,
+      "s": 2.63
+    },
+    {
+      "t": 280.922,
+      "s": 2.91
+    },
+    {
+      "t": 281.161,
+      "s": 1.08
+    },
+    {
+      "t": 281.4,
+      "s": 1.76
+    },
+    {
+      "t": 281.63,
+      "s": 2.61
+    },
+    {
+      "t": 281.869,
+      "s": 4.08
+    },
+    {
+      "t": 282.109,
+      "s": 2.26
+    },
+    {
+      "t": 282.328,
+      "s": 2.66
+    },
+    {
+      "t": 282.568,
+      "s": 1.95
+    },
+    {
+      "t": 282.807,
+      "s": 2.69
+    },
+    {
+      "t": 283.276,
+      "s": 1.31
+    },
+    {
+      "t": 283.506,
+      "s": 2.84
+    },
+    {
+      "t": 283.745,
+      "s": 3.43
+    },
+    {
+      "t": 283.965,
+      "s": 2.62
+    },
+    {
+      "t": 284.224,
+      "s": 3.59
+    },
+    {
+      "t": 284.683,
+      "s": 3.0
+    },
+    {
+      "t": 284.912,
+      "s": 1.16
+    },
+    {
+      "t": 285.142,
+      "s": 3.18
+    },
+    {
+      "t": 285.391,
+      "s": 1.66
+    },
+    {
+      "t": 285.611,
+      "s": 2.74
+    },
+    {
+      "t": 285.86,
+      "s": 1.4
+    },
+    {
+      "t": 286.329,
+      "s": 1.46
+    },
+    {
+      "t": 286.569,
+      "s": 2.68
+    },
+    {
+      "t": 286.788,
+      "s": 1.76
+    },
+    {
+      "t": 287.028,
+      "s": 1.26
+    },
+    {
+      "t": 287.297,
+      "s": 3.28
+    },
+    {
+      "t": 287.537,
+      "s": 3.03
+    },
+    {
+      "t": 287.876,
+      "s": 1.05
+    },
+    {
+      "t": 288.295,
+      "s": 0.72
+    },
+    {
+      "t": 288.544,
+      "s": 0.73
+    },
+    {
+      "t": 288.794,
+      "s": 0.87
+    },
+    {
+      "t": 289.193,
+      "s": 1.24
+    },
+    {
+      "t": 289.502,
+      "s": 3.34
+    },
+    {
+      "t": 289.851,
+      "s": 0.67
+    },
+    {
+      "t": 290.49,
+      "s": 1.23
+    },
+    {
+      "t": 290.739,
+      "s": 0.76
+    },
+    {
+      "t": 291.667,
+      "s": 0.75
+    },
+    {
+      "t": 292.395,
+      "s": 1.49
+    },
+    {
+      "t": 292.625,
+      "s": 0.6
+    },
+    {
+      "t": 293.383,
+      "s": 1.34
+    },
+    {
+      "t": 294.351,
+      "s": 1.6
+    },
+    {
+      "t": 295.828,
+      "s": 0.64
+    },
+    {
+      "t": 296.307,
+      "s": 1.08
+    },
+    {
+      "t": 296.785,
+      "s": 0.45
+    },
+    {
+      "t": 297.254,
+      "s": 1.21
+    },
+    {
+      "t": 298.202,
+      "s": 0.99
+    },
+    {
+      "t": 299.42,
+      "s": 0.45
+    },
+    {
+      "t": 299.649,
+      "s": 0.91
+    },
+    {
+      "t": 300.158,
+      "s": 1.56
+    },
+    {
+      "t": 301.106,
+      "s": 1.29
+    },
+    {
+      "t": 301.824,
+      "s": 0.66
+    },
+    {
+      "t": 302.093,
+      "s": 0.81
+    },
+    {
+      "t": 302.552,
+      "s": 1.57
+    }
+  ],
+  "production": {
+    "format": "H.264 / AAC-LC MP4",
+    "visuals": "AI 生成日系 2D 角色设定、角色动作原画和背景。Remotion 叠加分层运镜、局部脸部与衣物运动、步态原画、视差、雨、涟漪、灯光和纸船。",
+    "subtitles": "直接沿用项目内 lyrics.srt 的字符与时间戳；视频画面字幕按 30fps 显示。",
+    "music": "完整原曲，保持原速、顺序与声道；输出编码为兼容 MP4 的 AAC。",
+    "preview": {
+      "start": 0,
+      "end": 30,
+      "resolution": [
+        960,
+        540
+      ]
+    },
+    "cuts": "非结构边界镜头匹配邻近瞬态峰值，分段和歌词时间仍遵从字幕锚点。"
+  }
+}
