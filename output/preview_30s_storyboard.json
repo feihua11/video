@@ -1,0 +1,281 @@
+{
+  "title": "我不难过 · 门檐样片",
+  "source_audio": "song.mp3",
+  "time_unit": "seconds",
+  "source_window": {
+    "start": 13.14,
+    "end": 41.2
+  },
+  "duration": 28.06,
+  "fps": 30,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "lead": "lin",
+  "reference_files": {
+    "audio_analysis": "audio_analysis.json",
+    "song_structure": "song_structure.json",
+    "lyrics_timeline": "lyrics_timeline.json",
+    "style_guide": "style_guide.json",
+    "visual_direction": "visual_direction.md",
+    "character_profile": "characters/character_profile.json",
+    "character_sheet": "characters/character_sheet_main.png",
+    "expressions_sheet": "characters/expressions_sheet.png"
+  },
+  "subtitle_time_policy": "字幕逐句由歌词时间轴减去样片源起点，按首个不早于起止点的画格显示。",
+  "shots": [
+    {
+      "id": "S04",
+      "title": "街巷的距离",
+      "scene": "雨巷空镜。栏杆和暖窗倒影交代老公寓入口，石板接缝通向门檐。",
+      "character_state": "林在画外。",
+      "character_action": "檐口滴水击中倒影，涟漪掠过石缝。",
+      "camera": "低机位沿檐口短滑，雨丝、栏杆和远窗分层。",
+      "transition_in": {
+        "type": "occlusion_cut",
+        "duration_seconds": 0.0,
+        "description": "窗框擦过画边，切到室外檐口。"
+      },
+      "start": 0.0,
+      "end": 4.81,
+      "source_start": 13.14,
+      "source_end": 17.95,
+      "layer": "alley",
+      "implementation": "空景分层横移。近处檐水随机错开，远处蓝灰石巷低速移动。",
+      "movement": {
+        "kind": "environment_only"
+      },
+      "lyric_ids": [],
+      "frame_start": 0,
+      "frame_end_exclusive": 145
+    },
+    {
+      "id": "S05",
+      "title": "把信护住",
+      "scene": "门檐下的砖柱。雨从画面右侧吹进，路灯只照亮靠街一侧。",
+      "character_state": "半侧身，唇抿起，左侧发夹短暂见光。",
+      "character_action": "手把信封贴进胸前，肩膀稍缩，围巾末端被风拨起。",
+      "camera": "胸上侧近景，缓抬至眼线，随后停稳。",
+      "transition_in": {
+        "type": "match_cut",
+        "duration_seconds": 0.0,
+        "description": "水面暖色倒影匹配门檐灯。"
+      },
+      "start": 4.81,
+      "end": 8.71,
+      "source_start": 17.95,
+      "source_end": 21.85,
+      "layer": "shelter",
+      "implementation": "胸上侧近景。护住信时肩部内收，手臂随呼吸和围巾联动。",
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "lyric_ids": [],
+      "frame_start": 145,
+      "frame_end_exclusive": 262
+    },
+    {
+      "id": "S06",
+      "title": "跨进门檐",
+      "scene": "石板湿亮，门柱挨着干湿交界。保持暖窗在画右的空间关系。",
+      "character_state": "目光锁定门把，略迟疑后决定上前。",
+      "character_action": "由檐外跨一步，前脚踩实干石板，后脚收稳，肩和信封随后安定。",
+      "camera": "半身侧后短跟，门柱近景掠过速度快于后墙，收在停步。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "围巾尾端从上一镜延续，切到同向动作。"
+      },
+      "start": 8.71,
+      "end": 13.26,
+      "source_start": 21.85,
+      "source_end": 26.4,
+      "layer": "step",
+      "implementation": "一镜完成跨步与收脚。采用两条独立变形腿部及靴子、分区变形上身、三层景深、地面锚点及双脚接触阴影。",
+      "movement": {
+        "kind": "locomotion",
+        "start": 9.46,
+        "end": 11.06,
+        "mode": "半身侧后跨一步，收脚停稳",
+        "ground_anchor": "门檐内侧干石板接缝",
+        "pose_and_weight": "身体先前倾，前脚触地承重，后脚收稳，围巾晚半拍落下。",
+        "min_pass_if_unstable": "保留起势与停稳，用门柱、栏杆或石阶遮挡，跨接动作前后的两个稳定姿态。",
+        "source_start": 22.6,
+        "source_end": 24.2
+      },
+      "lyric_ids": [],
+      "frame_start": 262,
+      "frame_end_exclusive": 398
+    },
+    {
+      "id": "S07",
+      "title": "门前举手",
+      "scene": "旧公寓门前。林站在门外冷色处，手指够到门框附近。",
+      "character_state": "迟疑，手停在门前半拍。",
+      "character_action": "举手轻叩一次，手指停在门边，目光从门缝落到门把。",
+      "camera": "从信封特写缓仰到手和门缝，画面停留至起唱。",
+      "transition_in": {
+        "type": "occlusion_cut",
+        "duration_seconds": 0.0,
+        "description": "门柱遮住画面后切到近距离门框。"
+      },
+      "start": 13.26,
+      "end": 18.04,
+      "source_start": 26.4,
+      "source_end": 31.18,
+      "layer": "knock",
+      "implementation": "信封边暖光接到指节，轻敲一次，手随即回稳。",
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "lyric_ids": [],
+      "frame_start": 398,
+      "frame_end_exclusive": 542
+    },
+    {
+      "id": "S08",
+      "title": "又到门口",
+      "scene": "门框分开两种光。门开一条缝，门内人只露虚焦肩线。",
+      "character_state": "重回熟悉的位置，克制地抬眼。",
+      "character_action": "敲门的手收回身体一侧，脚留在原位。",
+      "camera": "从门内肩后看林，固定中近景。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "首句起唱时从门缝暖边切到对视轴线。"
+      },
+      "start": 18.04,
+      "end": 20.95,
+      "source_start": 31.18,
+      "source_end": 34.09,
+      "layer": "door",
+      "implementation": "门边剪影过肩。固定对视轴线，镜头缓推，起唱时切到门内机位。",
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "lyric_ids": [
+        1
+      ],
+      "frame_start": 542,
+      "frame_end_exclusive": 629
+    },
+    {
+      "id": "S09",
+      "title": "重复沉默",
+      "scene": "门把与门缝一冷一暖，林在边缘，门内肩线微转。",
+      "character_state": "想开口，目光短暂回避。",
+      "character_action": "嘴唇微分后合上，手指捏住信角。",
+      "camera": "门轴侧固定近景，将焦点从门内移到信角。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "沿用同一门框方向硬切。"
+      },
+      "start": 20.95,
+      "end": 24.14,
+      "source_start": 34.09,
+      "source_end": 37.28,
+      "layer": "quiet",
+      "implementation": "沿用同一轴线，构图稍收至信角和眼神，继续让雨线与边缘光提供细微运动。",
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "lyric_ids": [
+        2
+      ],
+      "frame_start": 629,
+      "frame_end_exclusive": 725
+    },
+    {
+      "id": "S10",
+      "title": "单方面的守候",
+      "scene": "屋檐滴水越过门槛，林手边的信封被一滴窗漏打湿。",
+      "character_state": "继续等回应，握信的拇指用力。",
+      "character_action": "拇指试图抹平湿角，停在皱痕上。",
+      "camera": "低视点手部特写，慢推至纸纤维。",
+      "transition_in": {
+        "type": "match_cut",
+        "duration_seconds": 0.0,
+        "description": "由上一镜的信角接入同位置特写。"
+      },
+      "start": 24.14,
+      "end": 28.06,
+      "source_start": 37.28,
+      "source_end": 41.2,
+      "layer": "letter",
+      "implementation": "压平湿信角。以拇指、纸张轻微弯曲和木门暖边表现等待。",
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "lyric_ids": [
+        3
+      ],
+      "frame_start": 725,
+      "frame_end_exclusive": 842
+    }
+  ],
+  "subtitles": [
+    {
+      "id": 1,
+      "text": "又站在你家的门口",
+      "start": 18.04,
+      "end": 20.95,
+      "source_start": 31.18,
+      "source_end": 34.09,
+      "uncertain": false,
+      "frame_start": 542,
+      "frame_end_exclusive": 629
+    },
+    {
+      "id": 2,
+      "text": "我们重复沉默",
+      "start": 20.95,
+      "end": 23.64,
+      "source_start": 34.09,
+      "source_end": 36.78,
+      "uncertain": false,
+      "frame_start": 629,
+      "frame_end_exclusive": 710
+    },
+    {
+      "id": 3,
+      "text": "这样子单方面的守候",
+      "start": 24.14,
+      "end": 27.34,
+      "source_start": 37.28,
+      "source_end": 40.48,
+      "uncertain": false,
+      "frame_start": 725,
+      "frame_end_exclusive": 821
+    }
+  ],
+  "motion_checks": {
+    "shot_id": "S06",
+    "foot_plants": "右脚 23.40 秒触地并锁定，左脚 24.10 秒收稳。",
+    "world_contacts": {
+      "left_start": [
+        539,
+        478
+      ],
+      "right_start": [
+        552,
+        476
+      ],
+      "right_landing": [
+        629,
+        465
+      ],
+      "left_landing": [
+        603,
+        470
+      ]
+    },
+    "camera": "同向短跟，按场景深度分配视差，停稳后停止跟拍。",
+    "moving_shadow": "每只脚使用独立接触阴影，随鞋底离地减淡，触地增强。",
+    "world_contacts_note": "960×540 布局坐标；角色和接触阴影在相同坐标系中加入场景横向偏移。时间均基于原曲。"
+  },
+  "output_file": "preview_30s.mp4",
+  "picture_frames": 842,
+  "encoded_duration_seconds": 28.066667
+}
