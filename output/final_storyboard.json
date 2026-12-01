@@ -1,0 +1,4834 @@
+{
+  "title": "我不难过",
+  "story_title": "把信交给河流",
+  "duration": 320.4,
+  "time_unit": "seconds",
+  "source_files": {
+    "audio_analysis": "audio_analysis.json",
+    "song_structure": "song_structure.json",
+    "lyrics_timeline": "lyrics_timeline.json",
+    "style_guide": "style_guide.json",
+    "visual_direction": "visual_direction.md",
+    "character_profile": "characters/character_profile.json",
+    "character_sheet": "characters/character_sheet_main.png",
+    "expressions_sheet": "characters/expressions_sheet.png"
+  },
+  "timing": {
+    "origin": "song.mp3 解码后 PCM 起点",
+    "interval_rule": "start 包含，end 不包含。镜头时间连续覆盖 0 到 320.4 秒。",
+    "subtitle_rule": "字幕使用原始校准起止，不随切点重启。visible_start 与 visible_end 是该句和镜头的交集，跨镜继续显示。无歌词为 []。",
+    "uncertain_rule": "保留原先的待复听标记。四个带不确定性的乐段边界置于镜头内，通过姿态、环境运动或亮度变化过渡。",
+    "beat_guidance": "约 64 BPM 宽拍留给呼吸与停顿，约 128 BPM 细分可用于手部动作和环境水纹。"
+  },
+  "style_summary": "雨夜河城，日系二维，细铅笔线和水彩纸纹。前段以冷靛蓝和局部暖窗建立距离，高潮转向河面反光，尾奏落到低对比桃灰晨光。",
+  "chapters": [
+    {
+      "name": "开端",
+      "start": 0,
+      "end": 31.18,
+      "story": "写信、护住信封，走到门前。"
+    },
+    {
+      "name": "发展",
+      "start": 31.18,
+      "end": 248.48,
+      "story": "听见关系的答案，从门廊退到河岸，将信纸折成船。"
+    },
+    {
+      "name": "高潮",
+      "start": 248.48,
+      "end": 292.17,
+      "story": "纸船触水，手指慢慢松开。朝下游望去，再抬眼看晨光。"
+    },
+    {
+      "name": "结尾",
+      "start": 292.17,
+      "end": 320.4,
+      "story": "给纸船和河面留出余韵，林转回自己的岸路。"
+    }
+  ],
+  "song_sections": [
+    {
+      "name": "前奏",
+      "start": 0,
+      "boundary_basis": "音频开始",
+      "boundary_uncertain": false,
+      "end": 31.18
+    },
+    {
+      "name": "主歌一",
+      "start": 31.18,
+      "boundary_basis": "歌词第1句起唱",
+      "boundary_uncertain": false,
+      "end": 61.12
+    },
+    {
+      "name": "预副歌一",
+      "start": 61.12,
+      "boundary_basis": "歌词第8句起唱",
+      "boundary_uncertain": false,
+      "end": 77.12
+    },
+    {
+      "name": "副歌一",
+      "start": 77.12,
+      "boundary_basis": "歌词第13句起唱",
+      "boundary_uncertain": false,
+      "end": 120.15
+    },
+    {
+      "name": "间奏",
+      "start": 120.15,
+      "boundary_basis": "歌词第28句收尾",
+      "boundary_uncertain": true,
+      "end": 135.62
+    },
+    {
+      "name": "主歌二",
+      "start": 135.62,
+      "boundary_basis": "歌词第29句起唱",
+      "boundary_uncertain": false,
+      "end": 149.71
+    },
+    {
+      "name": "预副歌二",
+      "start": 149.71,
+      "boundary_basis": "歌词第32句起唱",
+      "boundary_uncertain": true,
+      "end": 165.6
+    },
+    {
+      "name": "副歌二",
+      "start": 165.6,
+      "boundary_basis": "歌词第37句起唱",
+      "boundary_uncertain": false,
+      "end": 210.19
+    },
+    {
+      "name": "桥段",
+      "start": 210.19,
+      "boundary_basis": "歌词第53句起唱",
+      "boundary_uncertain": false,
+      "end": 232.44
+    },
+    {
+      "name": "预副歌再现",
+      "start": 232.44,
+      "boundary_basis": "歌词第63句起唱",
+      "boundary_uncertain": true,
+      "end": 248.48
+    },
+    {
+      "name": "最终副歌",
+      "start": 248.48,
+      "boundary_basis": "歌词第68句起唱",
+      "boundary_uncertain": false,
+      "end": 292.17
+    },
+    {
+      "name": "尾奏",
+      "start": 292.17,
+      "boundary_basis": "歌词第83句收尾",
+      "boundary_uncertain": true,
+      "end": 320.4
+    }
+  ],
+  "shot_count": 70,
+  "first_30_seconds": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07"
+  ],
+  "pilot": {
+    "start": 13.14,
+    "end": 41.2,
+    "duration": 28.06,
+    "shot_ids": [
+      "S04",
+      "S05",
+      "S06",
+      "S07",
+      "S08",
+      "S09",
+      "S10"
+    ],
+    "goal": "用一段无歌词雨巷、一次跨步、门口对视和前三条字幕验证节奏、角色一致性、空间移动及字幕连续性。",
+    "trims": "S10 在 41.20 秒处截断，结束在第 4 句起唱之前。",
+    "checks": [
+      "S06 逐帧检查前脚触地后的承重与后脚收稳，环境接缝稳定地提供落脚基准。",
+      "S06 的门柱、林、后墙分别呈现近、中、远景速度，短跟随停步收住。",
+      "S05–S08 检查左侧发夹、左眼下小痣、信封方向和同一盏灯的光向。",
+      "首句在歌曲绝对时间 31.18 秒进入，后续字幕保留原起止，样片末端保留第 3 句完整尾音。"
+    ],
+    "reuse": "S04–S10 复用已验收样片的绘制逻辑及原画，以全曲片时计算字幕。S10 的镜头构图维持到全片分镜出点。"
+  },
+  "motion_strategy": [
+    "将长期移动省略在有共同前景、视线或光位的相邻镜头之间。保留起势、落定、停住三个清楚时刻。",
+    "步行都采用半身、肩背或俯视短跟拍，每次一至两步，以石板接缝、栏杆或台阶固定落脚和身体支点。",
+    "动画先做脚触地、重心承移和收脚的关键姿势。脚承重时锁在地面参照点，按身体位置跟随摄影机，围巾和发尾稍后回摆。",
+    "分别制作近处门柱或栏杆、中景角色和远处街景。近景掠过更快，运动方向、接触阴影与地面反光都遵从同一透视。",
+    "位移难以稳定时，在起势和到达间以遮挡接切。保留观众可读的出发方向与落地位置。",
+    "人物外观以三视图和表情页为准。发夹与清晰小痣都在左侧，雨衣、围巾和信封跨镜连续。门内另一方以手或虚焦肩线呈现。"
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "title": "夜雨入窗",
+      "start": 0.0,
+      "end": 4.8,
+      "duration": 4.8,
+      "sections": [
+        "前奏"
+      ],
+      "lyrics": [],
+      "scene": "林的房间。窗玻璃挂雨，左侧台灯照亮信纸，桌角留出一把椅子的负空间。",
+      "character_state": "半身轮廓安静，视线落在纸上。",
+      "character_action": "笔尖悬停，呼吸轻带动围巾。",
+      "camera": "中远景平视，由窗侧向台灯缓推。",
+      "transition_in": {
+        "type": "fade_in",
+        "duration_seconds": 0.5,
+        "description": "由窗面灰蓝反光起画，灯晕逐渐显形。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "room",
+        "method": "intro",
+        "start_frame": 0,
+        "end_frame_exclusive": 144,
+        "camera_values": [
+          1.09,
+          1.15,
+          32.0,
+          4.0,
+          0.0,
+          7.0
+        ]
+      }
+    },
+    {
+      "id": "S02",
+      "title": "叠起未出口的话",
+      "start": 4.8,
+      "end": 8.8,
+      "duration": 4.0,
+      "sections": [
+        "前奏"
+      ],
+      "lyrics": [],
+      "scene": "同一张桌。信封、折痕和压纸石进入暖光带，窗雨留在虚焦区。",
+      "character_state": "专注，指节略绷紧。",
+      "character_action": "按住信纸对折，指腹压实信封口。",
+      "camera": "俯拍手部，跟随指腹横移少许，收在折痕。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "从灯下露出的信纸硬切入细节。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "envelope",
+        "method": "paper",
+        "start_frame": 144,
+        "end_frame_exclusive": 264,
+        "camera_values": [
+          1.08,
+          1.15,
+          -19.0,
+          19.0,
+          6.0,
+          -4.0
+        ]
+      }
+    },
+    {
+      "id": "S03",
+      "title": "窗内的眼神",
+      "start": 8.8,
+      "end": 13.14,
+      "duration": 4.34,
+      "sections": [
+        "前奏"
+      ],
+      "lyrics": [],
+      "scene": "台灯在左，玻璃反出林的半张脸。砖红围巾与深靛蓝衣领入画。",
+      "character_state": "迟疑，下颌微收。",
+      "character_action": "先看手上的信，再抬眼看窗外远处暖灯。",
+      "camera": "肩上近景固定，小幅移焦由信角落到左眼。",
+      "transition_in": {
+        "type": "match_cut",
+        "duration_seconds": 0.0,
+        "description": "信纸折痕与窗框斜边形状匹配切。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "roomFace",
+        "method": "look",
+        "start_frame": 264,
+        "end_frame_exclusive": 395,
+        "camera_values": [
+          1.04,
+          1.13,
+          6.0,
+          -14.0,
+          -9.0,
+          2.0
+        ]
+      }
+    },
+    {
+      "id": "S04",
+      "title": "街巷的距离",
+      "start": 13.14,
+      "end": 17.95,
+      "duration": 4.81,
+      "sections": [
+        "前奏"
+      ],
+      "lyrics": [],
+      "scene": "雨巷空镜。栏杆和暖窗倒影交代老公寓入口，石板接缝通向门檐。",
+      "character_state": "林在画外。",
+      "character_action": "檐口滴水击中倒影，涟漪掠过石缝。",
+      "camera": "低机位沿檐口短滑，雨丝、栏杆和远窗分层。",
+      "transition_in": {
+        "type": "occlusion_cut",
+        "duration_seconds": 0.0,
+        "description": "窗框擦过画边，切到室外檐口。"
+      },
+      "movement": {
+        "kind": "environment_only"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "alley",
+        "method": "pilot",
+        "start_frame": 395,
+        "end_frame_exclusive": 539,
+        "pilot_source_offset": 13.14
+      }
+    },
+    {
+      "id": "S05",
+      "title": "把信护住",
+      "start": 17.95,
+      "end": 21.85,
+      "duration": 3.9,
+      "sections": [
+        "前奏"
+      ],
+      "lyrics": [],
+      "scene": "门檐下的砖柱。雨从画面右侧吹进，路灯只照亮靠街一侧。",
+      "character_state": "半侧身，唇抿起，左侧发夹短暂见光。",
+      "character_action": "手把信封贴进胸前，肩膀稍缩，围巾末端被风拨起。",
+      "camera": "胸上侧近景，缓抬至眼线，随后停稳。",
+      "transition_in": {
+        "type": "match_cut",
+        "duration_seconds": 0.0,
+        "description": "水面暖色倒影匹配门檐灯。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "shelter",
+        "method": "pilot",
+        "start_frame": 539,
+        "end_frame_exclusive": 656,
+        "pilot_source_offset": 13.14
+      }
+    },
+    {
+      "id": "S06",
+      "title": "跨进门檐",
+      "start": 21.85,
+      "end": 26.4,
+      "duration": 4.55,
+      "sections": [
+        "前奏"
+      ],
+      "lyrics": [],
+      "scene": "石板湿亮，门柱挨着干湿交界。保持暖窗在画右的空间关系。",
+      "character_state": "目光锁定门把，略迟疑后决定上前。",
+      "character_action": "由檐外跨一步，前脚踩实干石板，后脚收稳，肩和信封随后安定。",
+      "camera": "半身侧后短跟，门柱近景掠过速度快于后墙，收在停步。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "围巾尾端从上一镜延续，切到同向动作。"
+      },
+      "movement": {
+        "kind": "locomotion",
+        "start": 22.6,
+        "end": 24.2,
+        "mode": "半身侧后跨一步，收脚停稳",
+        "ground_anchor": "门檐内侧干石板接缝",
+        "pose_and_weight": "身体先前倾，前脚触地承重，后脚收稳，围巾晚半拍落下。",
+        "min_pass_if_unstable": "保留起势与停稳，用门柱、栏杆或石阶遮挡，跨接动作前后的两个稳定姿态。"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "porch",
+        "method": "pilot",
+        "start_frame": 656,
+        "end_frame_exclusive": 792,
+        "pilot_source_offset": 13.14,
+        "stopped_pose_camera": "保留样片跨步与接触阴影。原曲 24.18 秒后人物站稳，摄影机对同一空间轻推约 2.6%，雨和围巾延续。"
+      }
+    },
+    {
+      "id": "S07",
+      "title": "门前举手",
+      "start": 26.4,
+      "end": 31.18,
+      "duration": 4.78,
+      "sections": [
+        "前奏"
+      ],
+      "lyrics": [],
+      "scene": "旧公寓门前。林站在门外冷色处，手指够到门框附近。",
+      "character_state": "迟疑，手停在门前半拍。",
+      "character_action": "举手轻叩一次，手指停在门边，目光从门缝落到门把。",
+      "camera": "从信封特写缓仰到手和门缝，画面停留至起唱。",
+      "transition_in": {
+        "type": "occlusion_cut",
+        "duration_seconds": 0.0,
+        "description": "门柱遮住画面后切到近距离门框。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "knock",
+        "method": "pilot",
+        "start_frame": 792,
+        "end_frame_exclusive": 936,
+        "pilot_source_offset": 13.14
+      }
+    },
+    {
+      "id": "S08",
+      "title": "又到门口",
+      "start": 31.18,
+      "end": 34.09,
+      "duration": 2.91,
+      "sections": [
+        "主歌一"
+      ],
+      "lyrics": [
+        {
+          "id": 1,
+          "text": "又站在你家的门口",
+          "start": 31.18,
+          "end": 34.09,
+          "visible_start": 31.18,
+          "visible_end": 34.09,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "门框分开两种光。门开一条缝，门内人只露虚焦肩线。",
+      "character_state": "重回熟悉的位置，克制地抬眼。",
+      "character_action": "敲门的手收回身体一侧，脚留在原位。",
+      "camera": "从门内肩后看林，固定中近景。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "首句起唱时从门缝暖边切到对视轴线。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [
+        {
+          "time": 31.18,
+          "action": "首句起唱，门缝切到林的脸。"
+        }
+      ],
+      "visual": {
+        "plate": "door",
+        "method": "pilot",
+        "start_frame": 936,
+        "end_frame_exclusive": 1023,
+        "pilot_source_offset": 13.14
+      }
+    },
+    {
+      "id": "S09",
+      "title": "重复沉默",
+      "start": 34.09,
+      "end": 37.28,
+      "duration": 3.19,
+      "sections": [
+        "主歌一"
+      ],
+      "lyrics": [
+        {
+          "id": 2,
+          "text": "我们重复沉默",
+          "start": 34.09,
+          "end": 36.78,
+          "visible_start": 34.09,
+          "visible_end": 36.78,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "门把与门缝一冷一暖，林在边缘，门内肩线微转。",
+      "character_state": "想开口，目光短暂回避。",
+      "character_action": "嘴唇微分后合上，手指捏住信角。",
+      "camera": "门轴侧固定近景，将焦点从门内移到信角。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "沿用同一门框方向硬切。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "door",
+        "method": "pilot",
+        "start_frame": 1023,
+        "end_frame_exclusive": 1119,
+        "pilot_source_offset": 13.14
+      }
+    },
+    {
+      "id": "S10",
+      "title": "单方面的守候",
+      "start": 37.28,
+      "end": 42.78,
+      "duration": 5.5,
+      "sections": [
+        "主歌一"
+      ],
+      "lyrics": [
+        {
+          "id": 3,
+          "text": "这样子单方面的守候",
+          "start": 37.28,
+          "end": 40.48,
+          "visible_start": 37.28,
+          "visible_end": 40.48,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        },
+        {
+          "id": 4,
+          "text": "还能多久",
+          "start": 41.2,
+          "end": 42.78,
+          "visible_start": 41.2,
+          "visible_end": 42.78,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "屋檐滴水越过门槛，林手边的信封被一滴窗漏打湿。",
+      "character_state": "继续等回应，握信的拇指用力。",
+      "character_action": "拇指试图抹平湿角，停在皱痕上。",
+      "camera": "低视点手部特写，慢推至纸纤维。",
+      "transition_in": {
+        "type": "match_cut",
+        "duration_seconds": 0.0,
+        "description": "由上一镜的信角接入同位置特写。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "letter",
+        "method": "pilot",
+        "start_frame": 1119,
+        "end_frame_exclusive": 1284,
+        "pilot_source_offset": 13.14
+      }
+    },
+    {
+      "id": "S11",
+      "title": "门里亮着灯",
+      "start": 42.78,
+      "end": 46.44,
+      "duration": 3.66,
+      "sections": [
+        "主歌一"
+      ],
+      "lyrics": [],
+      "scene": "主歌空拍。林肩后望入室内，桌上两只杯子，一只还冒热气。",
+      "character_state": "明白屋内已有安排，视线越过门内肩线。",
+      "character_action": "手垂到雨衣口袋旁，信封仍在手中。",
+      "camera": "肩后中近景，先清晰杯沿，再回焦门线。",
+      "transition_in": {
+        "type": "match_cut",
+        "duration_seconds": 0.0,
+        "description": "以湿纸反光切杯沿亮边。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "cups",
+        "method": "steam",
+        "start_frame": 1284,
+        "end_frame_exclusive": 1394,
+        "camera_values": [
+          1.06,
+          1.12,
+          12.0,
+          -8.0,
+          4.0,
+          -5.0
+        ]
+      }
+    },
+    {
+      "id": "S12",
+      "title": "听见答案",
+      "start": 46.44,
+      "end": 52.72,
+      "duration": 6.28,
+      "sections": [
+        "主歌一"
+      ],
+      "lyrics": [
+        {
+          "id": 5,
+          "text": "终于你开口向我诉说她有多温柔",
+          "start": 46.44,
+          "end": 52.63,
+          "visible_start": 46.44,
+          "visible_end": 52.63,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "林的脸在门边。室内只见杯子与虚焦的袖口，没有完整人脸。",
+      "character_state": "受伤但仍直视，听到描述后目光游移。",
+      "character_action": "一次克制眨眼，喉咙轻咽，指腹离开信封封口。",
+      "camera": "微推至脸的半侧，门灯在眼内留下小光点。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "起句时由暖杯切门外脸部。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "porchHurt",
+        "method": "look",
+        "start_frame": 1394,
+        "end_frame_exclusive": 1582,
+        "camera_values": [
+          1.07,
+          1.16,
+          4.0,
+          -29.0,
+          2.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "id": "S13",
+      "title": "还握着手",
+      "start": 52.72,
+      "end": 56.56,
+      "duration": 3.84,
+      "sections": [
+        "主歌一"
+      ],
+      "lyrics": [
+        {
+          "id": 6,
+          "text": "虽然你还握着我的手",
+          "start": 52.72,
+          "end": 55.97,
+          "visible_start": 52.72,
+          "visible_end": 55.97,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "门槛处俯看两只手。门内手短暂包住林空着的手，信在林另一手。",
+      "character_state": "僵了一下，仍让指尖相触。",
+      "character_action": "林的手指被握拢，随后松到半开，手腕保持原高度。",
+      "camera": "手部固定特写，浅焦保留袖口冷暖差。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "接上一镜指尖动作硬切。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "handHold",
+        "method": "touch",
+        "start_frame": 1582,
+        "end_frame_exclusive": 1697,
+        "camera_values": [
+          1.09,
+          1.18,
+          7.0,
+          -8.0,
+          12.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "id": "S14",
+      "title": "人在门外",
+      "start": 56.56,
+      "end": 61.12,
+      "duration": 4.56,
+      "sections": [
+        "主歌一"
+      ],
+      "lyrics": [
+        {
+          "id": 7,
+          "text": "但我已不在你心中",
+          "start": 56.56,
+          "end": 60.74,
+          "visible_start": 56.56,
+          "visible_end": 60.74,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "门内灯落向走廊，林的脸被门边阴影切去一半。",
+      "character_state": "意识到这次挽留没有改变答案，眼睑绷紧。",
+      "character_action": "从交握的手抬眼到对方虚焦肩部，再落回地面。",
+      "camera": "从手背上移到侧脸，收焦在左眼。",
+      "transition_in": {
+        "type": "match_cut",
+        "duration_seconds": 0.0,
+        "description": "保持相同手位与屏幕方向切入。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "porchHurt",
+        "method": "look",
+        "start_frame": 1697,
+        "end_frame_exclusive": 1834,
+        "camera_values": [
+          1.16,
+          1.26,
+          -18.0,
+          -27.0,
+          26.0,
+          34.0
+        ]
+      }
+    },
+    {
+      "id": "S15",
+      "title": "我真的懂",
+      "start": 61.12,
+      "end": 64.48,
+      "duration": 3.36,
+      "sections": [
+        "预副歌一"
+      ],
+      "lyrics": [
+        {
+          "id": 8,
+          "text": "我真的懂",
+          "start": 61.12,
+          "end": 64.33,
+          "visible_start": 61.12,
+          "visible_end": 64.33,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "门坎内外同框，林占冷色一侧，门内灯边留有呼吸空间。",
+      "character_state": "收敛，勉强点头回应。",
+      "character_action": "下巴轻点一次，鼻翼微动，扶信的手向胸前收。",
+      "camera": "平视近景停住，主要位移来自呼吸。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "预副歌起点切到静止脸部。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "door",
+        "method": "look",
+        "start_frame": 1834,
+        "end_frame_exclusive": 1935,
+        "camera_values": [
+          1.12,
+          1.05,
+          34.0,
+          10.0,
+          15.0,
+          -3.0
+        ]
+      }
+    },
+    {
+      "id": "S16",
+      "title": "把责备收回",
+      "start": 64.48,
+      "end": 68.68,
+      "duration": 4.2,
+      "sections": [
+        "预副歌一"
+      ],
+      "lyrics": [
+        {
+          "id": 9,
+          "text": "你不是喜新厌旧",
+          "start": 64.48,
+          "end": 67.86,
+          "visible_start": 64.48,
+          "visible_end": 67.86,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "门内暖区停在虚焦杯子，林在前景侧缘清楚。",
+      "character_state": "视线不再追对方，神情转为自省。",
+      "character_action": "眉间稍松，转眼看旧门锁上的磨痕。",
+      "camera": "半身侧面，擦着门框小幅横移。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "眼神引导切向门框内侧。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "cups",
+        "method": "steam",
+        "start_frame": 1935,
+        "end_frame_exclusive": 2061,
+        "camera_values": [
+          1.11,
+          1.16,
+          -8.0,
+          17.0,
+          9.0,
+          5.0
+        ]
+      }
+    },
+    {
+      "id": "S17",
+      "title": "没有赴成的约",
+      "start": 68.68,
+      "end": 73.39,
+      "duration": 4.71,
+      "sections": [
+        "预副歌一"
+      ],
+      "lyrics": [
+        {
+          "id": 10,
+          "text": "是我没有",
+          "start": 68.68,
+          "end": 71.31,
+          "visible_start": 68.68,
+          "visible_end": 71.31,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        },
+        {
+          "id": 11,
+          "text": "陪在你身边",
+          "start": 71.72,
+          "end": 73.39,
+          "visible_start": 71.72,
+          "visible_end": 73.39,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "短暂回忆。河岸长椅的暖灯下有一只冷掉的纸杯，林坐在椅端，另一位置留空。",
+      "character_state": "回忆中的林低头，盯着手里未拆的第二只杯盖。",
+      "character_action": "拇指揭杯盖一点，又按回原处。",
+      "camera": "略俯的半身静镜，明暗随经过的屋檐雨影缓变。",
+      "transition_in": {
+        "type": "dissolve",
+        "duration_seconds": 0.32,
+        "description": "暖窗亮斑叠成河岸灯斑，短叠化提示回忆。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "bench",
+        "method": "memory",
+        "start_frame": 2061,
+        "end_frame_exclusive": 2202,
+        "camera_values": [
+          1.11,
+          1.18,
+          29.0,
+          13.0,
+          5.0,
+          -9.0
+        ]
+      }
+    },
+    {
+      "id": "S18",
+      "title": "又回到门前",
+      "start": 73.39,
+      "end": 77.12,
+      "duration": 3.73,
+      "sections": [
+        "预副歌一"
+      ],
+      "lyrics": [
+        {
+          "id": 12,
+          "text": "当你寂寞时候",
+          "start": 73.39,
+          "end": 76.24,
+          "visible_start": 73.39,
+          "visible_end": 76.24,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "门锁暖光仍在原位，林袖口露出水珠。",
+      "character_state": "理解对方的孤独，眼眶开始湿润。",
+      "character_action": "从握手处松开力道，但手还留在原位。",
+      "camera": "近景缓拉开，门内外两个袖口在同一焦平面。",
+      "transition_in": {
+        "type": "match_cut",
+        "duration_seconds": 0.0,
+        "description": "杯盖圆边匹配门锁上缘，回到现在。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "handHold",
+        "method": "relax",
+        "start_frame": 2202,
+        "end_frame_exclusive": 2314,
+        "camera_values": [
+          1.15,
+          1.08,
+          -17.0,
+          4.0,
+          12.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "S19",
+      "title": "别再看着我",
+      "start": 77.12,
+      "end": 81.63,
+      "duration": 4.51,
+      "sections": [
+        "副歌一"
+      ],
+      "lyrics": [
+        {
+          "id": 13,
+          "text": "别再看着我",
+          "start": 77.12,
+          "end": 79.43,
+          "visible_start": 77.12,
+          "visible_end": 79.43,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        },
+        {
+          "id": 14,
+          "text": "说着你爱过",
+          "start": 79.43,
+          "end": 81.63,
+          "visible_start": 79.43,
+          "visible_end": 81.63,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "副歌一入口。门外略偏轴，暖灯留在背景，林的眼缘湿而清楚。",
+      "character_state": "回避凝视，忍住第一阵情绪。",
+      "character_action": "先眨眼，再把视线移向门外，只有颈部微转。",
+      "camera": "平视近景随目光偏移少许，保留视线留白。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "副歌宽拍硬切。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [
+        {
+          "time": 77.12,
+          "action": "副歌开始，切进湿润眼缘和移开的视线。"
+        }
+      ],
+      "visual": {
+        "plate": "porchHurt",
+        "method": "chorus",
+        "start_frame": 2314,
+        "end_frame_exclusive": 2449,
+        "camera_values": [
+          1.07,
+          1.21,
+          4.0,
+          -21.0,
+          4.0,
+          11.0
+        ]
+      }
+    },
+    {
+      "id": "S20",
+      "title": "稳住呼吸",
+      "start": 81.63,
+      "end": 85.06,
+      "duration": 3.43,
+      "sections": [
+        "副歌一"
+      ],
+      "lyrics": [
+        {
+          "id": 15,
+          "text": "别太伤痛",
+          "start": 82.08,
+          "end": 83.51,
+          "visible_start": 82.08,
+          "visible_end": 83.51,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        },
+        {
+          "id": 16,
+          "text": "我不难过",
+          "start": 83.51,
+          "end": 84.69,
+          "visible_start": 83.51,
+          "visible_end": 84.69,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "门旁木墙，明暗界线越过围巾；背景看得见对方的手。",
+      "character_state": "努力维持平静，嘴角轻绷。",
+      "character_action": "短吸气并抿唇，袖口挨住信角。",
+      "camera": "固定脸部近景，留出短停顿承接下一句。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "在上句收尾后硬切到同一侧光。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "door",
+        "method": "look",
+        "start_frame": 2449,
+        "end_frame_exclusive": 2552,
+        "camera_values": [
+          1.18,
+          1.23,
+          53.0,
+          60.0,
+          16.0,
+          27.0
+        ]
+      }
+    },
+    {
+      "id": "S21",
+      "title": "雨衣上的水线",
+      "start": 85.06,
+      "end": 86.9,
+      "duration": 1.84,
+      "sections": [
+        "副歌一"
+      ],
+      "lyrics": [
+        {
+          "id": 17,
+          "text": "这不算什么",
+          "start": 85.06,
+          "end": 86.52,
+          "visible_start": 85.06,
+          "visible_end": 86.52,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "门口背光边缘，雨衣肩头在冷光下形成水迹。",
+      "character_state": "心绪已起伏，脸部分在画外。",
+      "character_action": "拇指攥紧信封，围巾流苏被呼气带动。",
+      "camera": "从肩部慢移至手，背景暖灯不换侧。",
+      "transition_in": {
+        "type": "match_cut",
+        "duration_seconds": 0.0,
+        "description": "衣领深靛蓝上的高光匹配肩头。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "shelter",
+        "method": "rainEdge",
+        "start_frame": 2552,
+        "end_frame_exclusive": 2607,
+        "camera_values": [
+          1.23,
+          1.34,
+          21.0,
+          11.0,
+          -31.0,
+          -33.0
+        ]
+      }
+    },
+    {
+      "id": "S22",
+      "title": "眼泪落下来",
+      "start": 86.9,
+      "end": 91.17,
+      "duration": 4.27,
+      "sections": [
+        "副歌一"
+      ],
+      "lyrics": [
+        {
+          "id": 18,
+          "text": "只是为什么眼泪会流",
+          "start": 86.9,
+          "end": 89.78,
+          "visible_start": 86.9,
+          "visible_end": 89.78,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        },
+        {
+          "id": 19,
+          "text": "我也不懂",
+          "start": 89.78,
+          "end": 91.17,
+          "visible_start": 89.78,
+          "visible_end": 91.17,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "林半张脸靠着门框边，左眼下小痣与眼缘处于焦面。",
+      "character_state": "落泪，嘴角仍克制。",
+      "character_action": "一滴泪越过颊侧，林抬指到一半后停住。",
+      "camera": "固定极近景，从眼缘轻移焦到指尖，保持同侧泛光。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "随句首切到湿润眼缘。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [
+        {
+          "time": 86.9,
+          "action": "切入眼缘，眼泪在这一句内越过脸颊。"
+        }
+      ],
+      "visual": {
+        "plate": "porchHurt",
+        "method": "tear",
+        "start_frame": 2607,
+        "end_frame_exclusive": 2736,
+        "camera_values": [
+          1.23,
+          1.28,
+          -29.0,
+          -46.0,
+          14.0,
+          14.0
+        ]
+      }
+    },
+    {
+      "id": "S23",
+      "title": "让门缝合上",
+      "start": 91.17,
+      "end": 94.48,
+      "duration": 3.31,
+      "sections": [
+        "副歌一"
+      ],
+      "lyrics": [
+        {
+          "id": 20,
+          "text": "就让我走",
+          "start": 91.17,
+          "end": 93.96,
+          "visible_start": 91.17,
+          "visible_end": 93.96,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "门槛与林的半侧背影。两只手最后一次同框。",
+      "character_state": "下定决心，身体微转向街侧。",
+      "character_action": "手指分开，林收手转肩，门内的手退出暖光，门缝随即收窄。",
+      "camera": "肩上中近景，在原地跟半个转身后停住。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "切回先前的握手构图，同轴。"
+      },
+      "movement": {
+        "kind": "turn_in_place",
+        "details": "肩胯原地转向街侧，下一镜才离开门柱。"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "handHold",
+        "method": "relax",
+        "start_frame": 2736,
+        "end_frame_exclusive": 2835,
+        "camera_values": [
+          1.14,
+          1.22,
+          8.0,
+          10.0,
+          5.0,
+          -1.0
+        ]
+      }
+    },
+    {
+      "id": "S24",
+      "title": "门柱外侧",
+      "start": 94.48,
+      "end": 98.77,
+      "duration": 4.29,
+      "sections": [
+        "副歌一"
+      ],
+      "lyrics": [
+        {
+          "id": 21,
+          "text": "让我开始享受自由",
+          "start": 94.48,
+          "end": 98.39,
+          "visible_start": 94.48,
+          "visible_end": 98.39,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "檐下窄道到水边的出口，暖门在背景缩小。",
+      "character_state": "走开时仍低头，手把信护在胸前。",
+      "character_action": "离门后做一次短侧移，避开柱脚积水，落脚后站稳。",
+      "camera": "腰上侧后短跟，以近柱、中景林、远门三层视差连接空间。",
+      "transition_in": {
+        "type": "occlusion_cut",
+        "duration_seconds": 0.0,
+        "description": "暖灯边被门柱遮挡时切出。"
+      },
+      "movement": {
+        "kind": "locomotion",
+        "start": 95.06,
+        "end": 96.56,
+        "mode": "腰上侧后短跟，沿门柱侧移一步",
+        "ground_anchor": "柱脚外侧的无水石板",
+        "pose_and_weight": "先转髋再避开水洼，脚踏实后胸前信封才稳住。",
+        "min_pass_if_unstable": "保留起势与停稳，用门柱、栏杆或石阶遮挡，跨接动作前后的两个稳定姿态。"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "shelter",
+        "method": "turn",
+        "start_frame": 2835,
+        "end_frame_exclusive": 2964,
+        "camera_values": [
+          1.11,
+          1.17,
+          20.0,
+          45.0,
+          4.0,
+          20.0
+        ],
+        "adapted_blocking": "半身在门檐下转肩，再由遮挡切到临河窗边。过渡用出发方向与下一镜重接，脚步留在画外。"
+      }
+    },
+    {
+      "id": "S25",
+      "title": "留在窗里的影子",
+      "start": 98.77,
+      "end": 103.2,
+      "duration": 4.43,
+      "sections": [
+        "副歌一"
+      ],
+      "lyrics": [
+        {
+          "id": 22,
+          "text": "回忆很多",
+          "start": 98.77,
+          "end": 101.3,
+          "visible_start": 98.77,
+          "visible_end": 101.3,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        },
+        {
+          "id": 23,
+          "text": "你的影子也会充满我生活",
+          "start": 101.8,
+          "end": 106.15,
+          "visible_start": 101.8,
+          "visible_end": 103.2,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "林停在临河窗沿，窗面混着她的倒影和门灯的虚影。",
+      "character_state": "想回望，已经能稳住呼吸。",
+      "character_action": "把手搭上窗沿，眼睛顺玻璃反光往回看。",
+      "camera": "肩上静镜，焦点从玻璃水珠推至模糊暖影。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "从柱后冷光接到青灰窗面。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "window",
+        "method": "glass",
+        "start_frame": 2964,
+        "end_frame_exclusive": 3096,
+        "camera_values": [
+          1.07,
+          1.13,
+          17.0,
+          -4.0,
+          9.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "S26",
+      "title": "潮湿的回忆",
+      "start": 103.2,
+      "end": 107.12,
+      "duration": 3.92,
+      "sections": [
+        "副歌一"
+      ],
+      "lyrics": [
+        {
+          "id": 23,
+          "text": "你的影子也会充满我生活",
+          "start": 101.8,
+          "end": 106.15,
+          "visible_start": 103.2,
+          "visible_end": 106.15,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "回忆短镜。窗格倒影映在旧桌上，杯沿和门钥匙在同一暖色桌面。",
+      "character_state": "林在回忆画面的虚焦边缘，顿了一下。",
+      "character_action": "手指把一把备用钥匙推到桌边，停下。",
+      "camera": "俯视细节，几乎不动，窗外反光缓慢游过桌面。",
+      "transition_in": {
+        "type": "match_cut",
+        "duration_seconds": 0.0,
+        "description": "窗格倒影形状匹配切，暖色幅度略提高。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "cups",
+        "method": "memory",
+        "start_frame": 3096,
+        "end_frame_exclusive": 3214,
+        "camera_values": [
+          1.27,
+          1.31,
+          -29.0,
+          -16.0,
+          -27.0,
+          -39.0
+        ]
+      }
+    },
+    {
+      "id": "S27",
+      "title": "没有软下去",
+      "start": 107.12,
+      "end": 112.02,
+      "duration": 4.9,
+      "sections": [
+        "副歌一"
+      ],
+      "lyrics": [
+        {
+          "id": 24,
+          "text": "我并不懦弱",
+          "start": 107.12,
+          "end": 109.42,
+          "visible_start": 107.12,
+          "visible_end": 109.42,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        },
+        {
+          "id": 25,
+          "text": "你比谁都懂",
+          "start": 109.5,
+          "end": 111.66,
+          "visible_start": 109.5,
+          "visible_end": 111.66,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "现在的河栏前。林的身后留有已经走过的窗和门檐。",
+      "character_state": "独自站稳，肩膀略放松。",
+      "character_action": "掌心摊开，重新把打湿的信封夹好。",
+      "camera": "近景从贴栏的手推到胸前信封，末端停稳。",
+      "transition_in": {
+        "type": "match_cut",
+        "duration_seconds": 0.0,
+        "description": "钥匙离画位置匹配到摊开的掌心。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "letter",
+        "method": "paper",
+        "start_frame": 3214,
+        "end_frame_exclusive": 3361,
+        "camera_values": [
+          1.13,
+          1.21,
+          12.0,
+          -16.0,
+          3.0,
+          -6.0
+        ]
+      }
+    },
+    {
+      "id": "S28",
+      "title": "一盏灯的位置",
+      "start": 112.02,
+      "end": 117.09,
+      "duration": 5.07,
+      "sections": [
+        "副歌一"
+      ],
+      "lyrics": [
+        {
+          "id": 26,
+          "text": "虽然寂寞",
+          "start": 112.02,
+          "end": 113.43,
+          "visible_start": 112.02,
+          "visible_end": 113.43,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        },
+        {
+          "id": 27,
+          "text": "这会是我",
+          "start": 113.44,
+          "end": 115.5,
+          "visible_start": 113.44,
+          "visible_end": 115.5,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "河岸台面与低矮河栏同框，蓝灰水色中只有一条暖灯反射。",
+      "character_state": "孤独，望着水面上被雨打散的光。",
+      "character_action": "坐到栏边石台，手将信封平放膝头。",
+      "camera": "胸上微俯，随坐姿下摇一次，画面留给水面。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "从手掌切到石台与膝头同框。"
+      },
+      "movement": {
+        "kind": "posture_change",
+        "details": "屈膝坐到石台，座面承重后放低双手。"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "sit",
+        "method": "settle",
+        "start_frame": 3361,
+        "end_frame_exclusive": 3513,
+        "camera_values": [
+          1.1,
+          1.15,
+          33.0,
+          15.0,
+          3.0,
+          -18.0
+        ]
+      }
+    },
+    {
+      "id": "S29",
+      "title": "换一种说法",
+      "start": 117.09,
+      "end": 122.0,
+      "duration": 4.91,
+      "sections": [
+        "副歌一",
+        "间奏"
+      ],
+      "lyrics": [
+        {
+          "id": 28,
+          "text": "最后的宽容",
+          "start": 117.09,
+          "end": 120.15,
+          "visible_start": 117.09,
+          "visible_end": 120.15,
+          "uncertain": true,
+          "uncertain_start": false,
+          "uncertain_end": true
+        }
+      ],
+      "scene": "膝上特写。封口已湿，信纸仍能维持折痕。",
+      "character_state": "难过仍在，动作变得确定。",
+      "character_action": "揭开信封，把信纸捻出来，轻轻抚平。",
+      "camera": "俯拍手指顺折痕慢移，经过歌词尾音继续停留。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "切到同一方向的纸张，尾音过后自然过渡。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "unfold",
+        "method": "paper",
+        "start_frame": 3513,
+        "end_frame_exclusive": 3660,
+        "camera_values": [
+          1.07,
+          1.12,
+          8.0,
+          -12.0,
+          4.0,
+          12.0
+        ]
+      }
+    },
+    {
+      "id": "S30",
+      "title": "折出第一道棱",
+      "start": 122.0,
+      "end": 128.0,
+      "duration": 6.0,
+      "sections": [
+        "间奏"
+      ],
+      "lyrics": [],
+      "scene": "间奏。石台边低矮河栏作虚焦背景，纸的纹路和水珠可见。",
+      "character_state": "专注地坐着，气息趋缓。",
+      "character_action": "将纸两角对齐，压出船体第一道折痕。",
+      "camera": "固定斜俯特写，暖灯经水面反到纸边。",
+      "transition_in": {
+        "type": "match_cut",
+        "duration_seconds": 0.0,
+        "description": "用同一张纸的边线匹配入镜。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "folding",
+        "method": "paper",
+        "start_frame": 3660,
+        "end_frame_exclusive": 3840,
+        "camera_values": [
+          1.07,
+          1.15,
+          13.0,
+          -12.0,
+          3.0,
+          7.0
+        ]
+      }
+    },
+    {
+      "id": "S31",
+      "title": "河面留白",
+      "start": 128.0,
+      "end": 135.62,
+      "duration": 7.62,
+      "sections": [
+        "间奏"
+      ],
+      "lyrics": [],
+      "scene": "栏杆缝隙望向纯环境水面。远处暖窗被雨拆成细点。",
+      "character_state": "林坐在画框外。",
+      "character_action": "沉默留给雨滴、远处倒影和石边的小水流。",
+      "camera": "低角度缓滑，近栏杆快、远岸慢。",
+      "transition_in": {
+        "type": "match_cut",
+        "duration_seconds": 0.0,
+        "description": "纸上斜折痕匹配河面的细亮线。"
+      },
+      "movement": {
+        "kind": "environment_only"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "water",
+        "method": "stillWater",
+        "start_frame": 3840,
+        "end_frame_exclusive": 4069,
+        "camera_values": [
+          1.08,
+          1.13,
+          14.0,
+          -18.0,
+          3.0,
+          2.0
+        ]
+      }
+    },
+    {
+      "id": "S32",
+      "title": "答案的回声",
+      "start": 135.62,
+      "end": 141.69,
+      "duration": 6.07,
+      "sections": [
+        "主歌二"
+      ],
+      "lyrics": [
+        {
+          "id": 29,
+          "text": "终于你开口向我诉说她有多温柔",
+          "start": 135.62,
+          "end": 141.28,
+          "visible_start": 135.62,
+          "visible_end": 141.28,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "短暂回忆重返原门廊，同一门把和门内两杯水。",
+      "character_state": "回忆中听见同一句话时仍看向室内。",
+      "character_action": "林在左画缘慢慢垂眼，门内剪影微动。",
+      "camera": "门外过肩固定，焦点掠过杯沿又回门缝。",
+      "transition_in": {
+        "type": "match_cut",
+        "duration_seconds": 0.0,
+        "description": "主歌二首句由水面暖亮点接到门缝。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "cups",
+        "method": "memory",
+        "start_frame": 4069,
+        "end_frame_exclusive": 4251,
+        "camera_values": [
+          1.1,
+          1.17,
+          -4.0,
+          12.0,
+          12.0,
+          2.0
+        ]
+      }
+    },
+    {
+      "id": "S33",
+      "title": "过去的握手",
+      "start": 141.69,
+      "end": 145.4,
+      "duration": 3.71,
+      "sections": [
+        "主歌二"
+      ],
+      "lyrics": [
+        {
+          "id": 30,
+          "text": "虽然你还握着我的手",
+          "start": 141.69,
+          "end": 144.72,
+          "visible_start": 141.69,
+          "visible_end": 144.72,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "门槛回忆。一次短暂的手部接触，焦点在逐渐松开的指腹。",
+      "character_state": "回忆中的林想确认对方还在。",
+      "character_action": "指腹动一下，门内的手仍留在原地半拍。",
+      "camera": "掌心近景静置，略收景深。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "按原门轴切到曾经的握手位。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "handHold",
+        "method": "touch",
+        "start_frame": 4251,
+        "end_frame_exclusive": 4362,
+        "camera_values": [
+          1.07,
+          1.15,
+          -14.0,
+          12.0,
+          7.0,
+          7.0
+        ]
+      }
+    },
+    {
+      "id": "S34",
+      "title": "掌心剩下纸",
+      "start": 145.4,
+      "end": 150.0,
+      "duration": 4.6,
+      "sections": [
+        "主歌二",
+        "预副歌二"
+      ],
+      "lyrics": [
+        {
+          "id": 31,
+          "text": "但我已不在你心中",
+          "start": 145.4,
+          "end": 149.39,
+          "visible_start": 145.4,
+          "visible_end": 149.39,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        },
+        {
+          "id": 32,
+          "text": "我真的懂",
+          "start": 149.71,
+          "end": 152.66,
+          "visible_start": 149.71,
+          "visible_end": 150.0,
+          "uncertain": true,
+          "uncertain_start": true,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "回到河岸石台。林对面是一片空水，手上有半成形的纸船。",
+      "character_state": "看见落差，肩颈稍紧。",
+      "character_action": "拇指松开手中的纸边，再把折痕压平。",
+      "camera": "手部近景，先持平几秒再移焦至水光。",
+      "transition_in": {
+        "type": "match_cut",
+        "duration_seconds": 0.0,
+        "description": "掌心位匹配切，过去的手接现在的纸。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "unfold",
+        "method": "paper",
+        "start_frame": 4362,
+        "end_frame_exclusive": 4500,
+        "camera_values": [
+          1.13,
+          1.16,
+          18.0,
+          -7.0,
+          17.0,
+          7.0
+        ]
+      }
+    },
+    {
+      "id": "S35",
+      "title": "终于明白",
+      "start": 150.0,
+      "end": 157.12,
+      "duration": 7.12,
+      "sections": [
+        "预副歌二"
+      ],
+      "lyrics": [
+        {
+          "id": 32,
+          "text": "我真的懂",
+          "start": 149.71,
+          "end": 152.66,
+          "visible_start": 150.0,
+          "visible_end": 152.66,
+          "uncertain": true,
+          "uncertain_start": true,
+          "uncertain_end": false
+        },
+        {
+          "id": 33,
+          "text": "你不是喜新厌旧",
+          "start": 152.97,
+          "end": 156.4,
+          "visible_start": 152.97,
+          "visible_end": 156.4,
+          "uncertain": true,
+          "uncertain_start": false,
+          "uncertain_end": true
+        }
+      ],
+      "scene": "河栏侧近景。雨水流过林的左鬓，暖窗已退到远背景。",
+      "character_state": "不再为答案辩解，眉间逐渐放开。",
+      "character_action": "抬眼看对岸，点头很轻，像在回答自己。",
+      "camera": "稳住半身左侧构图，焦点不离脸。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "让预副歌起唱落在上一镜动作尾部，随后切脸。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "sit",
+        "method": "look",
+        "start_frame": 4500,
+        "end_frame_exclusive": 4714,
+        "camera_values": [
+          1.13,
+          1.17,
+          15.0,
+          24.0,
+          18.0,
+          21.0
+        ]
+      }
+    },
+    {
+      "id": "S36",
+      "title": "空过的位置",
+      "start": 157.12,
+      "end": 161.82,
+      "duration": 4.7,
+      "sections": [
+        "预副歌二"
+      ],
+      "lyrics": [
+        {
+          "id": 34,
+          "text": "是我没有",
+          "start": 157.12,
+          "end": 159.78,
+          "visible_start": 157.12,
+          "visible_end": 159.78,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        },
+        {
+          "id": 35,
+          "text": "陪在你身边",
+          "start": 160.16,
+          "end": 161.82,
+          "visible_start": 160.16,
+          "visible_end": 161.82,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "回忆中的河岸椅端。冷杯旁有一处空位，雨檐把光收在小范围内。",
+      "character_state": "回忆中的林意识到自己也错过陪伴。",
+      "character_action": "掌心悬在空位上方，停一下后收回膝上。",
+      "camera": "稍俯中近景慢推，给空座保留画幅空间。",
+      "transition_in": {
+        "type": "match_cut",
+        "duration_seconds": 0.0,
+        "description": "河栏横线与长椅木条匹配切。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "bench",
+        "method": "memory",
+        "start_frame": 4714,
+        "end_frame_exclusive": 4855,
+        "camera_values": [
+          1.22,
+          1.28,
+          -25.0,
+          -54.0,
+          5.0,
+          -3.0
+        ]
+      }
+    },
+    {
+      "id": "S37",
+      "title": "把过去放下",
+      "start": 161.82,
+      "end": 165.6,
+      "duration": 3.78,
+      "sections": [
+        "预副歌二"
+      ],
+      "lyrics": [
+        {
+          "id": 36,
+          "text": "当你寂寞时候",
+          "start": 161.82,
+          "end": 164.75,
+          "visible_start": 161.82,
+          "visible_end": 164.75,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "现在的石台，回忆中的长椅已不在轴线上。",
+      "character_state": "沉默接受这段关系结束。",
+      "character_action": "托起半折纸船看一眼，手肘仍贴身。",
+      "camera": "由空水微摇到纸，远灯虚焦稳定。",
+      "transition_in": {
+        "type": "match_cut",
+        "duration_seconds": 0.0,
+        "description": "以收回的手切回同位置手腕。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "folding",
+        "method": "paper",
+        "start_frame": 4855,
+        "end_frame_exclusive": 4968,
+        "camera_values": [
+          1.14,
+          1.18,
+          11.0,
+          -15.0,
+          -10.0,
+          -11.0
+        ]
+      }
+    },
+    {
+      "id": "S38",
+      "title": "不愿再解释",
+      "start": 165.6,
+      "end": 170.16,
+      "duration": 4.56,
+      "sections": [
+        "副歌二"
+      ],
+      "lyrics": [
+        {
+          "id": 37,
+          "text": "别再看着我",
+          "start": 165.6,
+          "end": 167.89,
+          "visible_start": 165.6,
+          "visible_end": 167.89,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        },
+        {
+          "id": 38,
+          "text": "说着你爱过",
+          "start": 167.89,
+          "end": 170.16,
+          "visible_start": 167.89,
+          "visible_end": 170.16,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "副歌二起。林转开脸，侧背后是河栏和一条门灯远影。",
+      "character_state": "眼眶湿，表情比第一次副歌更坦率。",
+      "character_action": "肩和下颌依次转向河，发尾随后晃一下。",
+      "camera": "胸上侧后短摆跟住转身，机位不跨视线轴。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "副歌第一句硬切，由手转到肩。"
+      },
+      "movement": {
+        "kind": "turn_in_place",
+        "details": "肩和下颌依次转向河面，双脚留在同一位置。"
+      },
+      "timed_actions": [
+        {
+          "time": 165.6,
+          "action": "第二遍副歌开始，肩部先转向河面。"
+        }
+      ],
+      "visual": {
+        "plate": "alleyFace",
+        "method": "wind",
+        "start_frame": 4968,
+        "end_frame_exclusive": 5105,
+        "camera_values": [
+          1.13,
+          1.24,
+          -9.0,
+          21.0,
+          0.0,
+          6.0
+        ]
+      }
+    },
+    {
+      "id": "S39",
+      "title": "平静的表面",
+      "start": 170.16,
+      "end": 175.44,
+      "duration": 5.28,
+      "sections": [
+        "副歌二"
+      ],
+      "lyrics": [
+        {
+          "id": 39,
+          "text": "别太伤痛",
+          "start": 170.5,
+          "end": 171.88,
+          "visible_start": 170.5,
+          "visible_end": 171.88,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        },
+        {
+          "id": 40,
+          "text": "我不难过",
+          "start": 171.88,
+          "end": 173.28,
+          "visible_start": 171.88,
+          "visible_end": 173.28,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        },
+        {
+          "id": 41,
+          "text": "这不算什么",
+          "start": 173.54,
+          "end": 175.09,
+          "visible_start": 173.54,
+          "visible_end": 175.09,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "对岸灰蓝光照出眉、眼与嘴唇，砖红围巾仍是唯一浓色。",
+      "character_state": "试着平静，唇边颤一下。",
+      "character_action": "闭眼短吸气，睁眼后抬起视线。",
+      "camera": "近景缓推，眉眼保持在稳定构图位置。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "转肩结尾切到正侧近景，眼线连续。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "riverTear",
+        "method": "look",
+        "start_frame": 5105,
+        "end_frame_exclusive": 5264,
+        "camera_values": [
+          1.16,
+          1.22,
+          -13.0,
+          -10.0,
+          12.0,
+          18.0
+        ]
+      }
+    },
+    {
+      "id": "S40",
+      "title": "确认自己在哭",
+      "start": 175.44,
+      "end": 179.63,
+      "duration": 4.19,
+      "sections": [
+        "副歌二"
+      ],
+      "lyrics": [
+        {
+          "id": 42,
+          "text": "只是为什么眼泪会流",
+          "start": 175.44,
+          "end": 178.23,
+          "visible_start": 175.44,
+          "visible_end": 178.23,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        },
+        {
+          "id": 43,
+          "text": "我也不懂",
+          "start": 178.23,
+          "end": 179.63,
+          "visible_start": 178.23,
+          "visible_end": 179.63,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "脸下缘、手背与围巾同框，河面在深处晃动。",
+      "character_state": "承认难过，嘴唇放松。",
+      "character_action": "拇指擦去脸上的一滴泪，掌背留有水痕。",
+      "camera": "跟着抬手的方向短上摇，随后回落到围巾。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "句首硬切，保持雨滴光向。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "riverTear",
+        "method": "wipe",
+        "start_frame": 5264,
+        "end_frame_exclusive": 5389,
+        "camera_values": [
+          1.3,
+          1.4,
+          0.0,
+          20.0,
+          17.0,
+          12.0
+        ]
+      }
+    },
+    {
+      "id": "S41",
+      "title": "换到石阶口",
+      "start": 179.63,
+      "end": 182.96,
+      "duration": 3.33,
+      "sections": [
+        "副歌二"
+      ],
+      "lyrics": [
+        {
+          "id": 44,
+          "text": "就让我走",
+          "start": 179.63,
+          "end": 182.51,
+          "visible_start": 179.63,
+          "visible_end": 182.51,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "河栏下有一段台阶，纸船夹在胸前。石台与台阶上下高度关系明确。",
+      "character_state": "站起后重新找稳重心，准备到水边。",
+      "character_action": "扶栏，从石台起身并站稳，下巴转向台阶口。",
+      "camera": "胸上后侧缓抬，栏杆掩住双脚，身体支点留在构图内。",
+      "transition_in": {
+        "type": "match_cut",
+        "duration_seconds": 0.0,
+        "description": "擦泪后的手切到抓栏的手。"
+      },
+      "movement": {
+        "kind": "posture_change",
+        "details": "扶栏起身，脚位固定，起身末端站稳。"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "stairLin",
+        "method": "rise",
+        "start_frame": 5389,
+        "end_frame_exclusive": 5489,
+        "camera_values": [
+          1.1,
+          1.14,
+          9.0,
+          -5.0,
+          6.0,
+          -9.0
+        ]
+      }
+    },
+    {
+      "id": "S42",
+      "title": "两步到栏边",
+      "start": 182.96,
+      "end": 187.12,
+      "duration": 4.16,
+      "sections": [
+        "副歌二"
+      ],
+      "lyrics": [
+        {
+          "id": 45,
+          "text": "让我开始享受自由",
+          "start": 182.96,
+          "end": 186.72,
+          "visible_start": 182.96,
+          "visible_end": 186.72,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "低矮河栏转角。灯和雨在石板上有明确透视线。",
+      "character_state": "情绪外放一点，脚步短而决定明确。",
+      "character_action": "扶栏侧身挪两步到转角，第一脚落地后再交接重心，第二脚落定时手握栏头。",
+      "camera": "胸至胯侧跟约两秒，近栏杆的立柱先掠过，远岸滞后，落步后停机。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "沿扶栏动作的方向切往转角。"
+      },
+      "movement": {
+        "kind": "locomotion",
+        "start": 183.42,
+        "end": 185.48,
+        "mode": "扶栏侧移两步",
+        "ground_anchor": "栏杆转角旁的两处石板接缝",
+        "pose_and_weight": "第一脚落地后转移重心，再收第二脚。林停稳时机位刹住。",
+        "min_pass_if_unstable": "保留起势与停稳，用门柱、栏杆或石阶遮挡，跨接动作前后的两个稳定姿态。"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "stairLin",
+        "method": "rail",
+        "start_frame": 5489,
+        "end_frame_exclusive": 5614,
+        "camera_values": [
+          1.14,
+          1.22,
+          -13.0,
+          23.0,
+          0.0,
+          20.0
+        ],
+        "adapted_blocking": "紧随扶栏的肩背移动，栏杆建立运动参照。身体先倾再稳，画框保留到位后的停顿。"
+      }
+    },
+    {
+      "id": "S43",
+      "title": "回忆从水上过",
+      "start": 187.12,
+      "end": 191.0,
+      "duration": 3.88,
+      "sections": [
+        "副歌二"
+      ],
+      "lyrics": [
+        {
+          "id": 46,
+          "text": "回忆很多",
+          "start": 187.12,
+          "end": 189.82,
+          "visible_start": 187.12,
+          "visible_end": 189.82,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        },
+        {
+          "id": 47,
+          "text": "你的影子也会充满我生活",
+          "start": 190.2,
+          "end": 194.83,
+          "visible_start": 190.2,
+          "visible_end": 191.0,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "林停在栏头，灯影在雨水里分合。",
+      "character_state": "回忆仍然很多，已经愿意让画面过去。",
+      "character_action": "低头看水，握栏的手自然松开一指。",
+      "camera": "由扶栏手背下倾到水面，固定看反光漂散。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "栏头的落手动作接入镜头。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "stairs",
+        "method": "stillWater",
+        "start_frame": 5614,
+        "end_frame_exclusive": 5730,
+        "camera_values": [
+          1.09,
+          1.15,
+          -11.0,
+          10.0,
+          3.0,
+          -5.0
+        ]
+      }
+    },
+    {
+      "id": "S44",
+      "title": "影子仍在生活里",
+      "start": 191.0,
+      "end": 195.59,
+      "duration": 4.59,
+      "sections": [
+        "副歌二"
+      ],
+      "lyrics": [
+        {
+          "id": 47,
+          "text": "你的影子也会充满我生活",
+          "start": 190.2,
+          "end": 194.83,
+          "visible_start": 191.0,
+          "visible_end": 194.83,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "窗、门与路灯的形状分布在同一片河面倒影，林的影子在边缘。",
+      "character_state": "林站在画外边缘，短暂凝视。",
+      "character_action": "水纹将影子分成两瓣，一片合回门灯边。",
+      "camera": "极低角度缓移，保持环境水流方向。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "雨圈越过画面中心时切到倒影。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "water",
+        "method": "reflect",
+        "start_frame": 5730,
+        "end_frame_exclusive": 5868,
+        "camera_values": [
+          1.08,
+          1.15,
+          17.0,
+          -5.0,
+          3.0,
+          7.0
+        ]
+      }
+    },
+    {
+      "id": "S45",
+      "title": "握住自己的力气",
+      "start": 195.59,
+      "end": 200.53,
+      "duration": 4.94,
+      "sections": [
+        "副歌二"
+      ],
+      "lyrics": [
+        {
+          "id": 48,
+          "text": "我并不懦弱",
+          "start": 195.59,
+          "end": 197.89,
+          "visible_start": 195.59,
+          "visible_end": 197.89,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        },
+        {
+          "id": 49,
+          "text": "你比谁都懂",
+          "start": 197.89,
+          "end": 200.19,
+          "visible_start": 197.89,
+          "visible_end": 200.19,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "林靠在栏头，风偏过湿润的发梢，路灯轮廓在左后。",
+      "character_state": "抬眼，表情比此前坚定，泪痕仍在。",
+      "character_action": "手指离开栏杆，把纸船复位到手心。",
+      "camera": "半身侧近景轻推，对焦在左眼到掌心之间。",
+      "transition_in": {
+        "type": "match_cut",
+        "duration_seconds": 0.0,
+        "description": "倒影中手的轮廓切到真实手背。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "sit",
+        "method": "look",
+        "start_frame": 5868,
+        "end_frame_exclusive": 6016,
+        "camera_values": [
+          1.22,
+          1.28,
+          20.0,
+          35.0,
+          24.0,
+          27.0
+        ]
+      }
+    },
+    {
+      "id": "S46",
+      "title": "自己的位置",
+      "start": 200.53,
+      "end": 205.4,
+      "duration": 4.87,
+      "sections": [
+        "副歌二"
+      ],
+      "lyrics": [
+        {
+          "id": 50,
+          "text": "虽然寂寞",
+          "start": 200.53,
+          "end": 201.89,
+          "visible_start": 200.53,
+          "visible_end": 201.89,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        },
+        {
+          "id": 51,
+          "text": "这会是我",
+          "start": 201.89,
+          "end": 204.83,
+          "visible_start": 201.89,
+          "visible_end": 204.83,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "贴近河栏立柱的暗侧，远处只有少量暖窗。",
+      "character_state": "允许停顿，接受独自站着。",
+      "character_action": "双手把船放到栏角，双臂松垂片刻。",
+      "camera": "中近景固定，利用远岸水雾和风替代机位运动。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "以垂下的肩接站姿，硬切。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "stairLin",
+        "method": "wind",
+        "start_frame": 6016,
+        "end_frame_exclusive": 6162,
+        "camera_values": [
+          1.09,
+          1.13,
+          10.0,
+          25.0,
+          4.0,
+          8.0
+        ]
+      }
+    },
+    {
+      "id": "S47",
+      "title": "最后一道折痕",
+      "start": 205.4,
+      "end": 210.19,
+      "duration": 4.79,
+      "sections": [
+        "副歌二"
+      ],
+      "lyrics": [
+        {
+          "id": 52,
+          "text": "最后的宽容",
+          "start": 205.4,
+          "end": 209.73,
+          "visible_start": 205.4,
+          "visible_end": 209.73,
+          "uncertain": true,
+          "uncertain_start": false,
+          "uncertain_end": true
+        }
+      ],
+      "scene": "河栏台面。纸船靠右，林的双手从暗处进入。",
+      "character_state": "温柔地把注意力给手上的事。",
+      "character_action": "捏紧船底，压住最后一道折痕，纸船成形。",
+      "camera": "斜俯细节慢推，尾音留在收手后的船上。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "对准纸折反光直接切入，动作收尾跨过尾音附近。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "folding",
+        "method": "paper",
+        "start_frame": 6162,
+        "end_frame_exclusive": 6306,
+        "camera_values": [
+          1.17,
+          1.24,
+          15.0,
+          0.0,
+          5.0,
+          15.0
+        ]
+      }
+    },
+    {
+      "id": "S48",
+      "title": "抱住这段感动",
+      "start": 210.19,
+      "end": 215.23,
+      "duration": 5.04,
+      "sections": [
+        "桥段"
+      ],
+      "lyrics": [
+        {
+          "id": 53,
+          "text": "抱紧我",
+          "start": 210.19,
+          "end": 211.39,
+          "visible_start": 210.19,
+          "visible_end": 211.39,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        },
+        {
+          "id": 54,
+          "text": "再抱紧我",
+          "start": 211.74,
+          "end": 213.31,
+          "visible_start": 211.74,
+          "visible_end": 213.31,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        },
+        {
+          "id": 55,
+          "text": "这一份感动",
+          "start": 213.65,
+          "end": 215.23,
+          "visible_start": 213.65,
+          "visible_end": 215.23,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "桥段开始。风从河面吹进衣领，脸侧和砖红围巾被柔弱反光轻托。",
+      "character_state": "难过转成留恋，眼神向内。",
+      "character_action": "把纸船托到胸口，另一手压住围巾，呼出一口气。",
+      "camera": "慢拉至胸上，跟着双手上抬一点后停稳。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "纸船被托起时切到胸前同一运动。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [
+        {
+          "time": 210.19,
+          "action": "桥段开始，纸船升到胸前。"
+        }
+      ],
+      "visual": {
+        "plate": "stairLin",
+        "method": "hold",
+        "start_frame": 6306,
+        "end_frame_exclusive": 6457,
+        "camera_values": [
+          1.24,
+          1.32,
+          -20.0,
+          -8.0,
+          -9.0,
+          -3.0
+        ]
+      }
+    },
+    {
+      "id": "S49",
+      "title": "留在胸口",
+      "start": 215.23,
+      "end": 220.85,
+      "duration": 5.62,
+      "sections": [
+        "桥段"
+      ],
+      "lyrics": [
+        {
+          "id": 56,
+          "text": "请你让我留在胸口",
+          "start": 215.23,
+          "end": 217.6,
+          "visible_start": 215.23,
+          "visible_end": 217.6,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        },
+        {
+          "id": 57,
+          "text": "别再说是你的错",
+          "start": 217.6,
+          "end": 220.85,
+          "visible_start": 217.6,
+          "visible_end": 220.85,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "林胸前，纸船边缘与湿围巾纹理几乎同焦。",
+      "character_state": "可惜，也愿意接纳这份感动。",
+      "character_action": "指腹沿纸边轻拂，逐渐放松抱紧的力。",
+      "camera": "固定手部特写，短移焦至下颌。",
+      "transition_in": {
+        "type": "match_cut",
+        "duration_seconds": 0.0,
+        "description": "船尖位置匹配切至手部。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "folding",
+        "method": "paper",
+        "start_frame": 6457,
+        "end_frame_exclusive": 6626,
+        "camera_values": [
+          1.1,
+          1.15,
+          17.0,
+          4.0,
+          -2.0,
+          10.0
+        ]
+      }
+    },
+    {
+      "id": "S50",
+      "title": "让责任散开",
+      "start": 220.85,
+      "end": 225.13,
+      "duration": 4.28,
+      "sections": [
+        "桥段"
+      ],
+      "lyrics": [
+        {
+          "id": 58,
+          "text": "爱到了尽头",
+          "start": 221.14,
+          "end": 222.72,
+          "visible_start": 221.14,
+          "visible_end": 222.72,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        },
+        {
+          "id": 59,
+          "text": "是非对错",
+          "start": 222.72,
+          "end": 223.78,
+          "visible_start": 222.72,
+          "visible_end": 223.78,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        },
+        {
+          "id": 60,
+          "text": "就让它随风",
+          "start": 224.0,
+          "end": 225.13,
+          "visible_start": 224.0,
+          "visible_end": 225.13,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "河栏右侧的风口。门灯已虚在远岸，局部亮点不触及脸的暗部。",
+      "character_state": "松动，结束相互责备的念头。",
+      "character_action": "林抬头，围巾尾被风托起，膝盖没有移动。",
+      "camera": "缓仰到半侧脸，沿视线留出对岸空间。",
+      "transition_in": {
+        "type": "match_cut",
+        "duration_seconds": 0.0,
+        "description": "纸边微动接到围巾随风抬起。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "alleyFace",
+        "method": "wind",
+        "start_frame": 6626,
+        "end_frame_exclusive": 6754,
+        "camera_values": [
+          1.15,
+          1.2,
+          13.0,
+          26.0,
+          6.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "S51",
+      "title": "顺流的方向",
+      "start": 225.13,
+      "end": 229.0,
+      "duration": 3.87,
+      "sections": [
+        "桥段"
+      ],
+      "lyrics": [
+        {
+          "id": 61,
+          "text": "忘了所有",
+          "start": 225.13,
+          "end": 228.49,
+          "visible_start": 225.13,
+          "visible_end": 228.49,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        },
+        {
+          "id": 62,
+          "text": "过得比你快活",
+          "start": 228.91,
+          "end": 232.44,
+          "visible_start": 228.91,
+          "visible_end": 229.0,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "俯视近岸，水流带走一片叶子，叶片穿过门灯倒影。",
+      "character_state": "林在画外，停下去抓回过去的冲动。",
+      "character_action": "环境让叶片顺流漂走，雨势略轻。",
+      "camera": "跟随叶片极慢横移，近水先行远岸后移。",
+      "transition_in": {
+        "type": "match_cut",
+        "duration_seconds": 0.0,
+        "description": "围巾尾端斜线匹配水面叶片。"
+      },
+      "movement": {
+        "kind": "environment_only"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "water",
+        "method": "leaf",
+        "start_frame": 6754,
+        "end_frame_exclusive": 6870,
+        "camera_values": [
+          1.13,
+          1.21,
+          -22.0,
+          -8.0,
+          5.0,
+          12.0
+        ]
+      }
+    },
+    {
+      "id": "S52",
+      "title": "留给对方的光",
+      "start": 229.0,
+      "end": 234.0,
+      "duration": 5.0,
+      "sections": [
+        "桥段",
+        "预副歌再现"
+      ],
+      "lyrics": [
+        {
+          "id": 62,
+          "text": "过得比你快活",
+          "start": 228.91,
+          "end": 232.44,
+          "visible_start": 229.0,
+          "visible_end": 232.44,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        },
+        {
+          "id": 63,
+          "text": "我真的懂",
+          "start": 232.44,
+          "end": 235.43,
+          "visible_start": 232.44,
+          "visible_end": 234.0,
+          "uncertain": true,
+          "uncertain_start": true,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "远岸的暖窗在河面仍亮，林的手和纸船出现在画面下方。",
+      "character_state": "平静祝愿，嘴角从紧绷松开。",
+      "character_action": "向远窗抬眼，随后把船托到栏杆上沿，随后收回胸前。",
+      "camera": "利用前景纸船推向背景暖窗，再回到指腹。",
+      "transition_in": {
+        "type": "match_cut",
+        "duration_seconds": 0.0,
+        "description": "叶片经过的暖亮斑匹配到远窗位置。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "stairs",
+        "method": "stillWater",
+        "start_frame": 6870,
+        "end_frame_exclusive": 7020,
+        "camera_values": [
+          1.11,
+          1.15,
+          14.0,
+          -3.0,
+          8.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "S53",
+      "title": "回到自己",
+      "start": 234.0,
+      "end": 240.08,
+      "duration": 6.08,
+      "sections": [
+        "预副歌再现"
+      ],
+      "lyrics": [
+        {
+          "id": 63,
+          "text": "我真的懂",
+          "start": 232.44,
+          "end": 235.43,
+          "visible_start": 234.0,
+          "visible_end": 235.43,
+          "uncertain": true,
+          "uncertain_start": true,
+          "uncertain_end": false
+        },
+        {
+          "id": 64,
+          "text": "你不是喜新厌旧",
+          "start": 235.84,
+          "end": 239.52,
+          "visible_start": 235.84,
+          "visible_end": 239.52,
+          "uncertain": true,
+          "uncertain_start": false,
+          "uncertain_end": true
+        }
+      ],
+      "scene": "沿河水位降低处的石阶前，林还在栏边，河的方向保持一致。",
+      "character_state": "理解落定，目光向下寻找安全位置。",
+      "character_action": "扶住石阶顶端栏杆，看了一级再看水面。",
+      "camera": "肩上俯看石阶，渗水线把纵深引到河面。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "跨过预副歌再现的起点后硬切到石阶。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "stairs",
+        "method": "tiltDown",
+        "start_frame": 7020,
+        "end_frame_exclusive": 7203,
+        "camera_values": [
+          1.11,
+          1.18,
+          -12.0,
+          4.0,
+          11.0,
+          -7.0
+        ]
+      }
+    },
+    {
+      "id": "S54",
+      "title": "抵达水边",
+      "start": 240.08,
+      "end": 244.76,
+      "duration": 4.68,
+      "sections": [
+        "预副歌再现"
+      ],
+      "lyrics": [
+        {
+          "id": 65,
+          "text": "是我没有",
+          "start": 240.08,
+          "end": 242.76,
+          "visible_start": 240.08,
+          "visible_end": 242.76,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        },
+        {
+          "id": 66,
+          "text": "陪在你身边",
+          "start": 243.1,
+          "end": 244.76,
+          "visible_start": 243.1,
+          "visible_end": 244.76,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "栏杆较低的一层，近石阶可见其干湿界与支点。",
+      "character_state": "谨慎，动作有意放慢。",
+      "character_action": "左手扶栏，先探低一级并落实，再收另一脚，半蹲稳住。",
+      "camera": "贴肩俯跟约两秒，下摇跟随身体重心，下一层石沿给出落脚基准。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "从看阶的视线硬切到同向跟拍。"
+      },
+      "movement": {
+        "kind": "locomotion",
+        "start": 240.65,
+        "end": 242.68,
+        "mode": "俯跟下一级台阶并收成半蹲",
+        "ground_anchor": "栏杆顶面与下一层石阶",
+        "pose_and_weight": "左手先着栏，前脚探低触地，再承重带后脚，最后屈膝收稳。",
+        "min_pass_if_unstable": "保留起势与停稳，用门柱、栏杆或石阶遮挡，跨接动作前后的两个稳定姿态。"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "stairLin",
+        "method": "descend",
+        "start_frame": 7203,
+        "end_frame_exclusive": 7343,
+        "camera_values": [
+          1.16,
+          1.22,
+          -9.0,
+          7.0,
+          2.0,
+          15.0
+        ],
+        "adapted_blocking": "用栏杆保持空间锚点，随肩线下移一级，按手扶、屈膝、停稳的顺序交接到水线近景。"
+      }
+    },
+    {
+      "id": "S55",
+      "title": "水边停住",
+      "start": 244.76,
+      "end": 248.48,
+      "duration": 3.72,
+      "sections": [
+        "预副歌再现"
+      ],
+      "lyrics": [
+        {
+          "id": 67,
+          "text": "当你寂寞时候",
+          "start": 244.76,
+          "end": 246.95,
+          "visible_start": 244.76,
+          "visible_end": 246.95,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "低石阶与近岸水面，晨雾开始抬高中灰。",
+      "character_state": "安静，等待手上的动作变得稳定。",
+      "character_action": "手肘支在膝上，放稳纸船到两掌之间。",
+      "camera": "低机位近景固定，水纹在画框底部前进。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "上一镜半蹲结束后，按纸船位置切近。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "touchWater",
+        "method": "hold",
+        "start_frame": 7343,
+        "end_frame_exclusive": 7455,
+        "camera_values": [
+          1.11,
+          1.18,
+          19.0,
+          8.0,
+          10.0,
+          5.0
+        ]
+      }
+    },
+    {
+      "id": "S56",
+      "title": "不必再解释",
+      "start": 248.48,
+      "end": 253.13,
+      "duration": 4.65,
+      "sections": [
+        "最终副歌"
+      ],
+      "lyrics": [
+        {
+          "id": 68,
+          "text": "别再看着我",
+          "start": 248.48,
+          "end": 250.82,
+          "visible_start": 248.48,
+          "visible_end": 250.82,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        },
+        {
+          "id": 69,
+          "text": "说着你爱过",
+          "start": 250.82,
+          "end": 253.13,
+          "visible_start": 250.82,
+          "visible_end": 253.13,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "最终副歌。林的肩后露出清晰的河道方向，远处暖窗不再占画面中心。",
+      "character_state": "神情坦然，头微低。",
+      "character_action": "指腹重新托稳船的两侧，下巴朝水线。",
+      "camera": "中近景慢推至手肩连线，河面留空间。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "副歌首句切到稍宽角度，延续蹲姿。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [
+        {
+          "time": 248.48,
+          "action": "最后一遍副歌开始，给下游留出空间。"
+        }
+      ],
+      "visual": {
+        "plate": "stairLin",
+        "method": "wind",
+        "start_frame": 7455,
+        "end_frame_exclusive": 7594,
+        "camera_values": [
+          1.11,
+          1.15,
+          10.0,
+          17.0,
+          6.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "S57",
+      "title": "剩下一滴泪",
+      "start": 253.13,
+      "end": 258.36,
+      "duration": 5.23,
+      "sections": [
+        "最终副歌"
+      ],
+      "lyrics": [
+        {
+          "id": 70,
+          "text": "别太伤痛",
+          "start": 253.71,
+          "end": 254.82,
+          "visible_start": 253.71,
+          "visible_end": 254.82,
+          "uncertain": true,
+          "uncertain_start": true,
+          "uncertain_end": false
+        },
+        {
+          "id": 71,
+          "text": "我不难过",
+          "start": 254.82,
+          "end": 256.24,
+          "visible_start": 254.82,
+          "visible_end": 256.24,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        },
+        {
+          "id": 72,
+          "text": "这不算什么",
+          "start": 256.54,
+          "end": 257.92,
+          "visible_start": 256.54,
+          "visible_end": 257.92,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "雨歇的蓝灰侧光里，微湿睫毛和左眼外侧小痣清晰。",
+      "character_state": "承认失落，能够放慢呼吸。",
+      "character_action": "眼睛短暂闭合，再睁开，泪痕停在脸颊。",
+      "camera": "固定脸部近景，亮部由真实水反光轻动。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "跟住低头轴线切近，等待下句。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "riverTear",
+        "method": "look",
+        "start_frame": 7594,
+        "end_frame_exclusive": 7751,
+        "camera_values": [
+          1.26,
+          1.32,
+          -7.0,
+          9.0,
+          13.0,
+          23.0
+        ]
+      }
+    },
+    {
+      "id": "S58",
+      "title": "纸船试水",
+      "start": 258.36,
+      "end": 262.57,
+      "duration": 4.21,
+      "sections": [
+        "最终副歌"
+      ],
+      "lyrics": [
+        {
+          "id": 73,
+          "text": "只是为什么眼泪会流",
+          "start": 258.36,
+          "end": 261.17,
+          "visible_start": 258.36,
+          "visible_end": 261.17,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        },
+        {
+          "id": 74,
+          "text": "我也不懂",
+          "start": 261.17,
+          "end": 262.57,
+          "visible_start": 261.17,
+          "visible_end": 262.57,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "镜头贴近石阶边缘，底部有一条浅水，船尖刚触水线。",
+      "character_state": "凝视水面，指节由紧转松。",
+      "character_action": "将船尖降到水面，指腹仍扶住船尾。",
+      "camera": "水线高度微推，稳定显示手、船、水三者关系。",
+      "transition_in": {
+        "type": "match_cut",
+        "duration_seconds": 0.0,
+        "description": "眼中水亮切到真实河水高光。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "touchWater",
+        "method": "touch",
+        "start_frame": 7751,
+        "end_frame_exclusive": 7878,
+        "camera_values": [
+          1.05,
+          1.14,
+          12.0,
+          16.0,
+          6.0,
+          -2.0
+        ]
+      }
+    },
+    {
+      "id": "S59",
+      "title": "结束追问",
+      "start": 262.57,
+      "end": 265.86,
+      "duration": 3.29,
+      "sections": [
+        "最终副歌"
+      ],
+      "lyrics": [
+        {
+          "id": 75,
+          "text": "不要再说",
+          "start": 262.57,
+          "end": 265.41,
+          "visible_start": 262.57,
+          "visible_end": 265.41,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "两只手托住纸船，画外没有对方。天光越过远岸一点点。",
+      "character_state": "停止等待解释，抬眼再垂。",
+      "character_action": "用另一手顺过船尾折角，把船口扶正。",
+      "camera": "短仰到半张脸再回手，完整保留连续动作。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "沿船尾指节动作硬切入近景。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "touchWater",
+        "method": "paper",
+        "start_frame": 7878,
+        "end_frame_exclusive": 7976,
+        "camera_values": [
+          1.21,
+          1.25,
+          39.0,
+          31.0,
+          9.0,
+          3.0
+        ]
+      }
+    },
+    {
+      "id": "S60",
+      "title": "让它浮稳",
+      "start": 265.86,
+      "end": 270.08,
+      "duration": 4.22,
+      "sections": [
+        "最终副歌"
+      ],
+      "lyrics": [
+        {
+          "id": 76,
+          "text": "或许这是最好的结果",
+          "start": 265.86,
+          "end": 269.48,
+          "visible_start": 265.86,
+          "visible_end": 269.48,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "近岸水面，纸船受第一阵水纹托起，鞋尖在石阶边缘出焦。",
+      "character_state": "耐心等待，保留一瞬留恋。",
+      "character_action": "掌心由托住改成只以两指扶尾，船在原处微摆。",
+      "camera": "水线固定特写，背景倒影自然向下游移。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "保持水面高度切到侧角度。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "touchWater",
+        "method": "floatHold",
+        "start_frame": 7976,
+        "end_frame_exclusive": 8103,
+        "camera_values": [
+          1.13,
+          1.18,
+          15.0,
+          3.0,
+          9.0,
+          13.0
+        ]
+      }
+    },
+    {
+      "id": "S61",
+      "title": "站在决定前",
+      "start": 270.08,
+      "end": 273.08,
+      "duration": 3.0,
+      "sections": [
+        "最终副歌"
+      ],
+      "lyrics": [
+        {
+          "id": 77,
+          "text": "现在分手",
+          "start": 270.08,
+          "end": 272.71,
+          "visible_start": 270.08,
+          "visible_end": 272.71,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "林低身侧影映在水里，石阶和河栏仍能指出来路。",
+      "character_state": "清醒，决定已成，呼吸平稳。",
+      "character_action": "做一次慢吐气，视线从船移到下游。",
+      "camera": "胸上侧近景由反光上摇，晨色从背后轻漫。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "水面暗影形状匹配到侧影。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "softDawn",
+        "method": "look",
+        "start_frame": 8103,
+        "end_frame_exclusive": 8193,
+        "camera_values": [
+          1.09,
+          1.15,
+          10.0,
+          -9.0,
+          0.0,
+          9.0
+        ]
+      }
+    },
+    {
+      "id": "S62",
+      "title": "手松开之前",
+      "start": 273.08,
+      "end": 278.57,
+      "duration": 5.49,
+      "sections": [
+        "最终副歌"
+      ],
+      "lyrics": [
+        {
+          "id": 78,
+          "text": "总好过你不爱我一拖再拖",
+          "start": 273.08,
+          "end": 277.99,
+          "visible_start": 273.08,
+          "visible_end": 277.99,
+          "uncertain": true,
+          "uncertain_start": false,
+          "uncertain_end": true
+        }
+      ],
+      "scene": "窄景深手部。船尾折线平平抵着指腹，暖色来自水面反光。",
+      "character_state": "最后一瞬的舍不得。",
+      "character_action": "中指先离开纸边，食指稍后才放开力道，船尾仍被轻触。",
+      "camera": "固定极近景，微微移焦到即将离开的指腹。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "由林的视线切回船尾，留足这一句。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "touchWater",
+        "method": "beforeRelease",
+        "start_frame": 8193,
+        "end_frame_exclusive": 8358,
+        "camera_values": [
+          1.17,
+          1.21,
+          25.0,
+          24.0,
+          7.0,
+          3.0
+        ]
+      }
+    },
+    {
+      "id": "S63",
+      "title": "松开你的手",
+      "start": 278.57,
+      "end": 280.91,
+      "duration": 2.34,
+      "sections": [
+        "最终副歌"
+      ],
+      "lyrics": [
+        {
+          "id": 79,
+          "text": "松开你的手",
+          "start": 278.57,
+          "end": 280.91,
+          "visible_start": 278.57,
+          "visible_end": 280.91,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "船尾和手指同框。指腹离开纸边时纸船获得水流推力。",
+      "character_state": "明确放手，手臂仍停在原处。",
+      "character_action": "食指离开船尾，纸船漂出一段；手指打开后留在原位半拍。",
+      "camera": "水线极近景，从指腹短跟到船，涟漪沿下游方向展开。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "用同画面中指腹离纸对应词句起点，轴线延续。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [
+        {
+          "time": 278.57,
+          "action": "「松开你的手」起唱，指腹离开船尾。"
+        }
+      ],
+      "visual": {
+        "plate": "water",
+        "method": "release",
+        "start_frame": 8358,
+        "end_frame_exclusive": 8428,
+        "camera_values": [
+          1.17,
+          1.13,
+          12.0,
+          1.0,
+          6.0,
+          1.0
+        ],
+        "boat_composite": "手部画稿在切点后半秒内转入水面，独立纸船从近似同一轮廓位置继续向下游移动，反射与涟漪随船。"
+      }
+    },
+    {
+      "id": "S64",
+      "title": "离岸",
+      "start": 280.91,
+      "end": 283.45,
+      "duration": 2.54,
+      "sections": [
+        "最终副歌"
+      ],
+      "lyrics": [
+        {
+          "id": 80,
+          "text": "离开你左右",
+          "start": 280.91,
+          "end": 283.07,
+          "visible_start": 280.91,
+          "visible_end": 283.07,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "纸船越过第一条暖色反射，林的手留在虚焦前景，随后出画。",
+      "character_state": "目送，肩膀无力感减轻。",
+      "character_action": "林缓慢收手，目光跟船，身体保持蹲姿。",
+      "camera": "从船侧缓跟，下游空间随远岸倒影拉宽。",
+      "transition_in": {
+        "type": "match_cut",
+        "duration_seconds": 0.0,
+        "description": "匹配纸船的速度和画面方向切到跟船。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "water",
+        "method": "followBoat",
+        "start_frame": 8428,
+        "end_frame_exclusive": 8504,
+        "camera_values": [
+          1.14,
+          1.2,
+          1.0,
+          -12.0,
+          1.0,
+          9.0
+        ]
+      }
+    },
+    {
+      "id": "S65",
+      "title": "转向晨光",
+      "start": 283.45,
+      "end": 287.59,
+      "duration": 4.14,
+      "sections": [
+        "最终副歌"
+      ],
+      "lyrics": [
+        {
+          "id": 81,
+          "text": "我向前走",
+          "start": 283.45,
+          "end": 284.85,
+          "visible_start": 283.45,
+          "visible_end": 284.85,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        },
+        {
+          "id": 82,
+          "text": "这会是我",
+          "start": 284.85,
+          "end": 287.59,
+          "visible_start": 284.85,
+          "visible_end": 287.59,
+          "uncertain": false,
+          "uncertain_start": false,
+          "uncertain_end": false
+        }
+      ],
+      "scene": "低石阶上的林起身，河栏平行延伸向画面右侧。",
+      "character_state": "肩颈松开，愿意回到自己的生活。",
+      "character_action": "扶栏起身，双脚留在同一阶，站稳后把脸转向晨光。",
+      "camera": "腰上固定先让角色在画内上升，再用小仰摇跟视线。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "从船的流向切到同向的视线。"
+      },
+      "movement": {
+        "kind": "posture_change",
+        "details": "扶栏起身，脚位固定，站稳后转脸。"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "dawnLin",
+        "method": "rise",
+        "start_frame": 8504,
+        "end_frame_exclusive": 8628,
+        "camera_values": [
+          1.13,
+          1.16,
+          19.0,
+          11.0,
+          8.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "S66",
+      "title": "真正的解脱",
+      "start": 287.59,
+      "end": 293.0,
+      "duration": 5.41,
+      "sections": [
+        "最终副歌",
+        "尾奏"
+      ],
+      "lyrics": [
+        {
+          "id": 83,
+          "text": "真正的解脱",
+          "start": 288.42,
+          "end": 292.17,
+          "visible_start": 288.42,
+          "visible_end": 292.17,
+          "uncertain": true,
+          "uncertain_start": false,
+          "uncertain_end": true
+        }
+      ],
+      "scene": "河岸背光侧脸。雾中的桃灰光只柔提亮雨衣边缘。",
+      "character_state": "释然，眼神柔和，几乎看不见的合唇浅笑。",
+      "character_action": "抬下巴，放松嘴角，发梢被风轻吹。",
+      "camera": "左侧近景缓拉，所有人物动作收于松开的肩线。",
+      "transition_in": {
+        "type": "match_cut",
+        "duration_seconds": 0.0,
+        "description": "肩背转头接左颊暖边，保持发夹朝向。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [
+        {
+          "time": 288.42,
+          "action": "「真正的解脱」起唱，肩颈逐渐放松。"
+        }
+      ],
+      "visual": {
+        "plate": "softDawn",
+        "method": "relief",
+        "start_frame": 8628,
+        "end_frame_exclusive": 8790,
+        "camera_values": [
+          1.19,
+          1.09,
+          15.0,
+          6.0,
+          5.0,
+          2.0
+        ]
+      }
+    },
+    {
+      "id": "S67",
+      "title": "河道变宽",
+      "start": 293.0,
+      "end": 299.0,
+      "duration": 6.0,
+      "sections": [
+        "尾奏"
+      ],
+      "lyrics": [],
+      "scene": "尾奏宽景。水面由深灰蓝过渡到浅灰桃，舟向桥下开阔处缓漂。",
+      "character_state": "林在画外站定。",
+      "character_action": "水面向下游走，晨雾揭出桥拱的轮廓。",
+      "camera": "低机位极慢拉远，近水纹、中船、远桥三层展开。",
+      "transition_in": {
+        "type": "dissolve",
+        "duration_seconds": 0.4,
+        "description": "在尾音之后由脸部晨光短叠化到水面同色高光。"
+      },
+      "movement": {
+        "kind": "environment_only"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "waterDawn",
+        "method": "downstream",
+        "start_frame": 8790,
+        "end_frame_exclusive": 8970,
+        "camera_values": [
+          1.18,
+          1.07,
+          7.0,
+          -4.0,
+          7.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "S68",
+      "title": "站在岸上",
+      "start": 299.0,
+      "end": 305.0,
+      "duration": 6.0,
+      "sections": [
+        "尾奏"
+      ],
+      "lyrics": [],
+      "scene": "河栏前景挡住膝下，林从背面看向已经很小的纸船。",
+      "character_state": "平静，双肩自然下垂。",
+      "character_action": "一只手从栏上松开，另一只手顺了顺围巾的流苏。",
+      "camera": "固定背影中远景，利用晨雾稀薄和水面缓动留白。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "从河水全景切到同方向背影，不改变船的航向。"
+      },
+      "movement": {
+        "kind": "local_gesture"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "dawnLin",
+        "method": "dawnWind",
+        "start_frame": 8970,
+        "end_frame_exclusive": 9150,
+        "camera_values": [
+          1.19,
+          1.16,
+          23.0,
+          18.0,
+          8.0,
+          5.0
+        ]
+      }
+    },
+    {
+      "id": "S69",
+      "title": "回到自己的岸",
+      "start": 305.0,
+      "end": 312.0,
+      "duration": 7.0,
+      "sections": [
+        "尾奏"
+      ],
+      "lyrics": [],
+      "scene": "岸边转角，仅见林肩背和栏杆。前方是柔和的晨光。",
+      "character_state": "已经松手，视线看向岸路。",
+      "character_action": "转身后朝岸路跨一小步并站稳，随后利用栏柱遮挡切离。",
+      "camera": "肩背短跟约两秒，以栏柱近景擦过带出林；远岸轮廓几乎静止。",
+      "transition_in": {
+        "type": "hard_cut",
+        "duration_seconds": 0.0,
+        "description": "从背影整理围巾的动作末端切到转身。"
+      },
+      "movement": {
+        "kind": "locomotion",
+        "start": 305.8,
+        "end": 307.55,
+        "mode": "肩背短跟，转向岸路并跨一步",
+        "ground_anchor": "河栏尽头的干石板",
+        "pose_and_weight": "转肩和转髋有先后，跨步结束后由栏柱遮挡切出。",
+        "min_pass_if_unstable": "保留起势与停稳，用门柱、栏杆或石阶遮挡，跨接动作前后的两个稳定姿态。"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "dawnLin",
+        "method": "turnHome",
+        "start_frame": 9150,
+        "end_frame_exclusive": 9360,
+        "camera_values": [
+          1.19,
+          1.26,
+          18.0,
+          -15.0,
+          5.0,
+          13.0
+        ],
+        "adapted_blocking": "固定膝上背影构图，以转肩和近柱掠过接到河道空镜。长距离位移由切点省略。"
+      }
+    },
+    {
+      "id": "S70",
+      "title": "雨已停",
+      "start": 312.0,
+      "end": 320.4,
+      "duration": 8.4,
+      "sections": [
+        "尾奏"
+      ],
+      "lyrics": [],
+      "scene": "晨雾中的河道空镜，船在远处随河道拉细，岸边有一圈最后的滴水纹。",
+      "character_state": "林在画外，情绪已归于安静。",
+      "character_action": "纸船继续漂出可辨范围，河面留下晨光与余波。",
+      "camera": "稳定远景留到曲终，让高光和水纹自然收束。",
+      "transition_in": {
+        "type": "match_cut",
+        "duration_seconds": 0.0,
+        "description": "栏柱遮挡接到河岸石柱，末尾留在自然天光。"
+      },
+      "movement": {
+        "kind": "environment_only"
+      },
+      "timed_actions": [],
+      "visual": {
+        "plate": "dawn",
+        "method": "outro",
+        "start_frame": 9360,
+        "end_frame_exclusive": 9612,
+        "camera_values": [
+          1.12,
+          1.06,
+          20.0,
+          -1.0,
+          2.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "source_audio": "song.mp3",
+  "audio_sha256": "6c15f19912205aaba03049b088a12c10b78bfed159722259f66843db65daff7b",
+  "fps": 30,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "picture_frames": 9612,
+  "subtitles": [
+    {
+      "id": 1,
+      "text": "又站在你家的门口",
+      "start": 31.18,
+      "end": 34.09,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 936,
+      "end_frame_exclusive": 1023
+    },
+    {
+      "id": 2,
+      "text": "我们重复沉默",
+      "start": 34.09,
+      "end": 36.78,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 1023,
+      "end_frame_exclusive": 1104
+    },
+    {
+      "id": 3,
+      "text": "这样子单方面的守候",
+      "start": 37.28,
+      "end": 40.48,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 1119,
+      "end_frame_exclusive": 1215
+    },
+    {
+      "id": 4,
+      "text": "还能多久",
+      "start": 41.2,
+      "end": 42.78,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 1236,
+      "end_frame_exclusive": 1284
+    },
+    {
+      "id": 5,
+      "text": "终于你开口向我诉说她有多温柔",
+      "start": 46.44,
+      "end": 52.63,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 1394,
+      "end_frame_exclusive": 1579
+    },
+    {
+      "id": 6,
+      "text": "虽然你还握着我的手",
+      "start": 52.72,
+      "end": 55.97,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 1582,
+      "end_frame_exclusive": 1680
+    },
+    {
+      "id": 7,
+      "text": "但我已不在你心中",
+      "start": 56.56,
+      "end": 60.74,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 1697,
+      "end_frame_exclusive": 1823
+    },
+    {
+      "id": 8,
+      "text": "我真的懂",
+      "start": 61.12,
+      "end": 64.33,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 1834,
+      "end_frame_exclusive": 1930
+    },
+    {
+      "id": 9,
+      "text": "你不是喜新厌旧",
+      "start": 64.48,
+      "end": 67.86,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 1935,
+      "end_frame_exclusive": 2036
+    },
+    {
+      "id": 10,
+      "text": "是我没有",
+      "start": 68.68,
+      "end": 71.31,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 2061,
+      "end_frame_exclusive": 2140
+    },
+    {
+      "id": 11,
+      "text": "陪在你身边",
+      "start": 71.72,
+      "end": 73.39,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 2152,
+      "end_frame_exclusive": 2202
+    },
+    {
+      "id": 12,
+      "text": "当你寂寞时候",
+      "start": 73.39,
+      "end": 76.24,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 2202,
+      "end_frame_exclusive": 2288
+    },
+    {
+      "id": 13,
+      "text": "别再看着我",
+      "start": 77.12,
+      "end": 79.43,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 2314,
+      "end_frame_exclusive": 2383
+    },
+    {
+      "id": 14,
+      "text": "说着你爱过",
+      "start": 79.43,
+      "end": 81.63,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 2383,
+      "end_frame_exclusive": 2449
+    },
+    {
+      "id": 15,
+      "text": "别太伤痛",
+      "start": 82.08,
+      "end": 83.51,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 2463,
+      "end_frame_exclusive": 2506
+    },
+    {
+      "id": 16,
+      "text": "我不难过",
+      "start": 83.51,
+      "end": 84.69,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 2506,
+      "end_frame_exclusive": 2541
+    },
+    {
+      "id": 17,
+      "text": "这不算什么",
+      "start": 85.06,
+      "end": 86.52,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 2552,
+      "end_frame_exclusive": 2596
+    },
+    {
+      "id": 18,
+      "text": "只是为什么眼泪会流",
+      "start": 86.9,
+      "end": 89.78,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 2607,
+      "end_frame_exclusive": 2694
+    },
+    {
+      "id": 19,
+      "text": "我也不懂",
+      "start": 89.78,
+      "end": 91.17,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 2694,
+      "end_frame_exclusive": 2736
+    },
+    {
+      "id": 20,
+      "text": "就让我走",
+      "start": 91.17,
+      "end": 93.96,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 2736,
+      "end_frame_exclusive": 2819
+    },
+    {
+      "id": 21,
+      "text": "让我开始享受自由",
+      "start": 94.48,
+      "end": 98.39,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 2835,
+      "end_frame_exclusive": 2952
+    },
+    {
+      "id": 22,
+      "text": "回忆很多",
+      "start": 98.77,
+      "end": 101.3,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 2964,
+      "end_frame_exclusive": 3039
+    },
+    {
+      "id": 23,
+      "text": "你的影子也会充满我生活",
+      "start": 101.8,
+      "end": 106.15,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 3054,
+      "end_frame_exclusive": 3185
+    },
+    {
+      "id": 24,
+      "text": "我并不懦弱",
+      "start": 107.12,
+      "end": 109.42,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 3214,
+      "end_frame_exclusive": 3283
+    },
+    {
+      "id": 25,
+      "text": "你比谁都懂",
+      "start": 109.5,
+      "end": 111.66,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 3285,
+      "end_frame_exclusive": 3350
+    },
+    {
+      "id": 26,
+      "text": "虽然寂寞",
+      "start": 112.02,
+      "end": 113.43,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 3361,
+      "end_frame_exclusive": 3403
+    },
+    {
+      "id": 27,
+      "text": "这会是我",
+      "start": 113.44,
+      "end": 115.5,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 3404,
+      "end_frame_exclusive": 3465
+    },
+    {
+      "id": 28,
+      "text": "最后的宽容",
+      "start": 117.09,
+      "end": 120.15,
+      "uncertain": true,
+      "uncertain_start": false,
+      "uncertain_end": true,
+      "start_frame": 3513,
+      "end_frame_exclusive": 3605
+    },
+    {
+      "id": 29,
+      "text": "终于你开口向我诉说她有多温柔",
+      "start": 135.62,
+      "end": 141.28,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 4069,
+      "end_frame_exclusive": 4239
+    },
+    {
+      "id": 30,
+      "text": "虽然你还握着我的手",
+      "start": 141.69,
+      "end": 144.72,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 4251,
+      "end_frame_exclusive": 4342
+    },
+    {
+      "id": 31,
+      "text": "但我已不在你心中",
+      "start": 145.4,
+      "end": 149.39,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 4362,
+      "end_frame_exclusive": 4482
+    },
+    {
+      "id": 32,
+      "text": "我真的懂",
+      "start": 149.71,
+      "end": 152.66,
+      "uncertain": true,
+      "uncertain_start": true,
+      "uncertain_end": false,
+      "start_frame": 4492,
+      "end_frame_exclusive": 4580
+    },
+    {
+      "id": 33,
+      "text": "你不是喜新厌旧",
+      "start": 152.97,
+      "end": 156.4,
+      "uncertain": true,
+      "uncertain_start": false,
+      "uncertain_end": true,
+      "start_frame": 4590,
+      "end_frame_exclusive": 4692
+    },
+    {
+      "id": 34,
+      "text": "是我没有",
+      "start": 157.12,
+      "end": 159.78,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 4714,
+      "end_frame_exclusive": 4794
+    },
+    {
+      "id": 35,
+      "text": "陪在你身边",
+      "start": 160.16,
+      "end": 161.82,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 4805,
+      "end_frame_exclusive": 4855
+    },
+    {
+      "id": 36,
+      "text": "当你寂寞时候",
+      "start": 161.82,
+      "end": 164.75,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 4855,
+      "end_frame_exclusive": 4943
+    },
+    {
+      "id": 37,
+      "text": "别再看着我",
+      "start": 165.6,
+      "end": 167.89,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 4968,
+      "end_frame_exclusive": 5037
+    },
+    {
+      "id": 38,
+      "text": "说着你爱过",
+      "start": 167.89,
+      "end": 170.16,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 5037,
+      "end_frame_exclusive": 5105
+    },
+    {
+      "id": 39,
+      "text": "别太伤痛",
+      "start": 170.5,
+      "end": 171.88,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 5115,
+      "end_frame_exclusive": 5157
+    },
+    {
+      "id": 40,
+      "text": "我不难过",
+      "start": 171.88,
+      "end": 173.28,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 5157,
+      "end_frame_exclusive": 5199
+    },
+    {
+      "id": 41,
+      "text": "这不算什么",
+      "start": 173.54,
+      "end": 175.09,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 5207,
+      "end_frame_exclusive": 5253
+    },
+    {
+      "id": 42,
+      "text": "只是为什么眼泪会流",
+      "start": 175.44,
+      "end": 178.23,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 5264,
+      "end_frame_exclusive": 5347
+    },
+    {
+      "id": 43,
+      "text": "我也不懂",
+      "start": 178.23,
+      "end": 179.63,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 5347,
+      "end_frame_exclusive": 5389
+    },
+    {
+      "id": 44,
+      "text": "就让我走",
+      "start": 179.63,
+      "end": 182.51,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 5389,
+      "end_frame_exclusive": 5476
+    },
+    {
+      "id": 45,
+      "text": "让我开始享受自由",
+      "start": 182.96,
+      "end": 186.72,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 5489,
+      "end_frame_exclusive": 5602
+    },
+    {
+      "id": 46,
+      "text": "回忆很多",
+      "start": 187.12,
+      "end": 189.82,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 5614,
+      "end_frame_exclusive": 5695
+    },
+    {
+      "id": 47,
+      "text": "你的影子也会充满我生活",
+      "start": 190.2,
+      "end": 194.83,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 5706,
+      "end_frame_exclusive": 5845
+    },
+    {
+      "id": 48,
+      "text": "我并不懦弱",
+      "start": 195.59,
+      "end": 197.89,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 5868,
+      "end_frame_exclusive": 5937
+    },
+    {
+      "id": 49,
+      "text": "你比谁都懂",
+      "start": 197.89,
+      "end": 200.19,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 5937,
+      "end_frame_exclusive": 6006
+    },
+    {
+      "id": 50,
+      "text": "虽然寂寞",
+      "start": 200.53,
+      "end": 201.89,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 6016,
+      "end_frame_exclusive": 6057
+    },
+    {
+      "id": 51,
+      "text": "这会是我",
+      "start": 201.89,
+      "end": 204.83,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 6057,
+      "end_frame_exclusive": 6145
+    },
+    {
+      "id": 52,
+      "text": "最后的宽容",
+      "start": 205.4,
+      "end": 209.73,
+      "uncertain": true,
+      "uncertain_start": false,
+      "uncertain_end": true,
+      "start_frame": 6162,
+      "end_frame_exclusive": 6292
+    },
+    {
+      "id": 53,
+      "text": "抱紧我",
+      "start": 210.19,
+      "end": 211.39,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 6306,
+      "end_frame_exclusive": 6342
+    },
+    {
+      "id": 54,
+      "text": "再抱紧我",
+      "start": 211.74,
+      "end": 213.31,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 6353,
+      "end_frame_exclusive": 6400
+    },
+    {
+      "id": 55,
+      "text": "这一份感动",
+      "start": 213.65,
+      "end": 215.23,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 6410,
+      "end_frame_exclusive": 6457
+    },
+    {
+      "id": 56,
+      "text": "请你让我留在胸口",
+      "start": 215.23,
+      "end": 217.6,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 6457,
+      "end_frame_exclusive": 6528
+    },
+    {
+      "id": 57,
+      "text": "别再说是你的错",
+      "start": 217.6,
+      "end": 220.85,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 6528,
+      "end_frame_exclusive": 6626
+    },
+    {
+      "id": 58,
+      "text": "爱到了尽头",
+      "start": 221.14,
+      "end": 222.72,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 6635,
+      "end_frame_exclusive": 6682
+    },
+    {
+      "id": 59,
+      "text": "是非对错",
+      "start": 222.72,
+      "end": 223.78,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 6682,
+      "end_frame_exclusive": 6714
+    },
+    {
+      "id": 60,
+      "text": "就让它随风",
+      "start": 224.0,
+      "end": 225.13,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 6720,
+      "end_frame_exclusive": 6754
+    },
+    {
+      "id": 61,
+      "text": "忘了所有",
+      "start": 225.13,
+      "end": 228.49,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 6754,
+      "end_frame_exclusive": 6855
+    },
+    {
+      "id": 62,
+      "text": "过得比你快活",
+      "start": 228.91,
+      "end": 232.44,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 6868,
+      "end_frame_exclusive": 6974
+    },
+    {
+      "id": 63,
+      "text": "我真的懂",
+      "start": 232.44,
+      "end": 235.43,
+      "uncertain": true,
+      "uncertain_start": true,
+      "uncertain_end": false,
+      "start_frame": 6974,
+      "end_frame_exclusive": 7063
+    },
+    {
+      "id": 64,
+      "text": "你不是喜新厌旧",
+      "start": 235.84,
+      "end": 239.52,
+      "uncertain": true,
+      "uncertain_start": false,
+      "uncertain_end": true,
+      "start_frame": 7076,
+      "end_frame_exclusive": 7186
+    },
+    {
+      "id": 65,
+      "text": "是我没有",
+      "start": 240.08,
+      "end": 242.76,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 7203,
+      "end_frame_exclusive": 7283
+    },
+    {
+      "id": 66,
+      "text": "陪在你身边",
+      "start": 243.1,
+      "end": 244.76,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 7293,
+      "end_frame_exclusive": 7343
+    },
+    {
+      "id": 67,
+      "text": "当你寂寞时候",
+      "start": 244.76,
+      "end": 246.95,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 7343,
+      "end_frame_exclusive": 7409
+    },
+    {
+      "id": 68,
+      "text": "别再看着我",
+      "start": 248.48,
+      "end": 250.82,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 7455,
+      "end_frame_exclusive": 7525
+    },
+    {
+      "id": 69,
+      "text": "说着你爱过",
+      "start": 250.82,
+      "end": 253.13,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 7525,
+      "end_frame_exclusive": 7594
+    },
+    {
+      "id": 70,
+      "text": "别太伤痛",
+      "start": 253.71,
+      "end": 254.82,
+      "uncertain": true,
+      "uncertain_start": true,
+      "uncertain_end": false,
+      "start_frame": 7612,
+      "end_frame_exclusive": 7645
+    },
+    {
+      "id": 71,
+      "text": "我不难过",
+      "start": 254.82,
+      "end": 256.24,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 7645,
+      "end_frame_exclusive": 7688
+    },
+    {
+      "id": 72,
+      "text": "这不算什么",
+      "start": 256.54,
+      "end": 257.92,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 7697,
+      "end_frame_exclusive": 7738
+    },
+    {
+      "id": 73,
+      "text": "只是为什么眼泪会流",
+      "start": 258.36,
+      "end": 261.17,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 7751,
+      "end_frame_exclusive": 7836
+    },
+    {
+      "id": 74,
+      "text": "我也不懂",
+      "start": 261.17,
+      "end": 262.57,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 7836,
+      "end_frame_exclusive": 7878
+    },
+    {
+      "id": 75,
+      "text": "不要再说",
+      "start": 262.57,
+      "end": 265.41,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 7878,
+      "end_frame_exclusive": 7963
+    },
+    {
+      "id": 76,
+      "text": "或许这是最好的结果",
+      "start": 265.86,
+      "end": 269.48,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 7976,
+      "end_frame_exclusive": 8085
+    },
+    {
+      "id": 77,
+      "text": "现在分手",
+      "start": 270.08,
+      "end": 272.71,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 8103,
+      "end_frame_exclusive": 8182
+    },
+    {
+      "id": 78,
+      "text": "总好过你不爱我一拖再拖",
+      "start": 273.08,
+      "end": 277.99,
+      "uncertain": true,
+      "uncertain_start": false,
+      "uncertain_end": true,
+      "start_frame": 8193,
+      "end_frame_exclusive": 8340
+    },
+    {
+      "id": 79,
+      "text": "松开你的手",
+      "start": 278.57,
+      "end": 280.91,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 8358,
+      "end_frame_exclusive": 8428
+    },
+    {
+      "id": 80,
+      "text": "离开你左右",
+      "start": 280.91,
+      "end": 283.07,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 8428,
+      "end_frame_exclusive": 8493
+    },
+    {
+      "id": 81,
+      "text": "我向前走",
+      "start": 283.45,
+      "end": 284.85,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 8504,
+      "end_frame_exclusive": 8546
+    },
+    {
+      "id": 82,
+      "text": "这会是我",
+      "start": 284.85,
+      "end": 287.59,
+      "uncertain": false,
+      "uncertain_start": false,
+      "uncertain_end": false,
+      "start_frame": 8546,
+      "end_frame_exclusive": 8628
+    },
+    {
+      "id": 83,
+      "text": "真正的解脱",
+      "start": 288.42,
+      "end": 292.17,
+      "uncertain": true,
+      "uncertain_start": false,
+      "uncertain_end": true,
+      "start_frame": 8653,
+      "end_frame_exclusive": 8766
+    }
+  ],
+  "delivery": {
+    "video": "final.mp4",
+    "cover": "cover.png",
+    "srt": "final_subtitles.srt",
+    "notes": "final_notes.md"
+  },
+  "encoding": {
+    "video": "H.264 / yuv420p / BT.709",
+    "audio": "AAC-LC / stereo / 44.1 kHz",
+    "duration_seconds": 320.4,
+    "caption_style": "烧录及独立 SRT"
+  }
+}
